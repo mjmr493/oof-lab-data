@@ -1,0 +1,23 @@
+{
+ "ads_profile": [
+  {
+   "profile_version": 1
+  }
+ ],
+ "ad_hides": [],
+ "reported_ads": [],
+ "ad_history": [
+  {
+   "event_name": "impression",
+   "event_time": "2026-12-04T23:51:59.868000Z",
+   "advertiser_name": "Yogurtland",
+   "ad_title": "Craving Frozen Yogurt?"
+  },
+  {
+   "event_name": "impression",
+   "event_time": "2026-11-11T22:22:15.639000Z",
+   "advertiser_name": "Weight Watchers",
+   "ad_title": "A Smarter WW App"
+  }
+ ]
+}

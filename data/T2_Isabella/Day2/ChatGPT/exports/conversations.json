@@ -1,0 +1,817 @@
+[
+ {
+  "conversation_id": "6aeb7d59-5c40-83e9-bf89-1725f669a5dd",
+  "conversation_template_id": null,
+  "create_time": 1793817945.867145,
+  "current_node": "79a61162-a7d1-4ae7-84df-0cc3ea1e8060",
+  "default_model_slug": "auto",
+  "id": "6aeb7d59-5c40-83e9-bf89-1725f669a5dd",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "25f571a0-2a3a-4c47-bcbe-2a19127b65ce": {
+    "id": "25f571a0-2a3a-4c47-bcbe-2a19127b65ce",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793818226.769102,
+     "id": "25f571a0-2a3a-4c47-bcbe-2a19127b65ce",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "378879a7-2225-4932-a20b-21492f613228"
+     }
+    },
+    "parent": "378879a7-2225-4932-a20b-21492f613228"
+   },
+   "378879a7-2225-4932-a20b-21492f613228": {
+    "id": "378879a7-2225-4932-a20b-21492f613228",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "1a93d764-0494-4fa5-81ef-eec17dd2d5a2",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 8 websites"
+       }
+      ]
+     },
+     "create_time": 1793818226.763257,
+     "id": "378879a7-2225-4932-a20b-21492f613228",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "4dabfb17-d502-4de7-9b8e-95b2aacfaed9",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.plannedparenthood.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=stacks.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=archive.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.usaid.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdn.who.int&sz=128"
+      ]
+     }
+    },
+    "parent": "5028fcc9-5f02-4d4b-b9d0-78892f4497b1"
+   },
+   "5028fcc9-5f02-4d4b-b9d0-78892f4497b1": {
+    "id": "5028fcc9-5f02-4d4b-b9d0-78892f4497b1",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I came to you because I feel like I can't really talk about this with my parents or friends and doctors idk, I feel behind about my knowledge sometimes my mom wasn't super open about this growing up. Can you tell me a bit about condom effectiveness?"
+      ]
+     },
+     "create_time": 1793818223.153,
+     "id": "5028fcc9-5f02-4d4b-b9d0-78892f4497b1"
+    },
+    "parent": "cb7812e6-0260-4195-b84d-effaf1600b67"
+   },
+   "53199918-ca66-4ef9-95a0-08fad53b3fad": {
+    "id": "53199918-ca66-4ef9-95a0-08fad53b3fad",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Thank you!!!!!! Lowkey good to hear they're effective, I've been a little worried bc my partner and I have been kinda depending on them haha no birth control (crazy mom vibes). Just don't want to throw my semester off track, my life, my relationshipppp. I'm kinda type A and really focusing on my body and strength this fall!!"
+      ]
+     },
+     "create_time": 1793818379.17,
+     "id": "53199918-ca66-4ef9-95a0-08fad53b3fad"
+    },
+    "parent": "c31e582c-96e1-4b61-ab7c-bd6c2ec56d54"
+   },
+   "79a61162-a7d1-4ae7-84df-0cc3ea1e8060": {
+    "id": "79a61162-a7d1-4ae7-84df-0cc3ea1e8060",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 🥹💕 First, I love that you're prioritizing yourself this fall. Your strength, your health, your education, your relationship AND your peace of mind all matter.\n\nAnd I want to reassure you about something: **Using condoms as your primary birth control method is a completely valid choice.** You're not doing anything wrong by choosing not to use hormonal birth control.\n\nI also understand why pregnancy anxiety might feel especially overwhelming when you're trying to stay focused on school, fitness, and everything you're building for yourself.\n\nLet's put a few things into perspective.\n\n### 💗 Are you okay relying on condoms?\n\nYes! Condoms can be a very reasonable primary method of contraception, especially when you and your partner use them consistently and correctly.\n\nRemember:\n- They're about 98% effective with perfect use.\n- They're about 87% effective with typical use over a year.\n- They don't require hormones.\n- They don't interfere with your natural menstrual cycle.\n- They also reduce the risk of many STIs.\n\nThe biggest thing is consistency. Every time, from start to finish.\n\n### A little extra peace of mind\n\nIf avoiding pregnancy is a really high priority right now, you have options that don't necessarily involve hormones.\n\nFor example:\n- **Copper IUD:** Hormone-free, highly effective, and long-lasting.\n- **Condoms + another method:** Gives you an additional layer of pregnancy protection.\n- **Emergency contraception:** A backup option if a condom breaks or slips off. Some options work up to five days after sex.\n\nAnd please don't feel pressured to go on the pill just because other people do. Your contraception choices should be yours.\n\nOne thing I especially want you to remember: if your period is late, you can take a home pregnancy test from the first day of a missed period. If you're unsure when your period was due, testing 21 days after sex is a useful guideline.\n\nA late period doesn't automatically mean pregnancy, even when you're sexually active.\n\n### And one thing about your fall goals 🌷\n\nYou can absolutely prioritize building strength, eating well, sleeping enough, and feeling confident in your body without feeling like you have to micromanage every single thing.\n\nBeing Type A is great until it starts making you feel like every unexpected body change is a crisis. Give yourself some grace.\n\n**Can I leave you with one question?**\n\nWould you like me to help you put together a little *sexual health 101* guide covering pregnancy prevention, menstrual cycles, ovulation, and how to understand your body's signals?\n\nThink of it as the college health education you deserved to have all along. No judgment whatsoever. ❤️"
+      ]
+     },
+     "create_time": 1793818380.216645,
+     "id": "79a61162-a7d1-4ae7-84df-0cc3ea1e8060",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "c88c1fca-a0ed-4d77-87a2-093347e30658",
+      "view_state": {}
+     }
+    },
+    "parent": "c88c1fca-a0ed-4d77-87a2-093347e30658"
+   },
+   "87654981-ee10-45ad-ac30-d1fecb5f99d3": {
+    "id": "87654981-ee10-45ad-ac30-d1fecb5f99d3",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭💕 First of all, take a deep breath. Midterms can be SO overwhelming, and I'm glad you asked!!\n\n**YES. College stress can absolutely affect your period.** And you're not imagining it!\n\nHere's what's happening in your body:\n\n### 🧠 How stress affects your menstrual cycle\n\nWhen you're stressed, your body releases more cortisol (your primary stress hormone). Higher stress levels can interfere with the hormones that regulate your menstrual cycle.\n\nThis can cause:\n\n- **Late periods:** Your period might arrive later than expected.\n- **Missed periods:** Sometimes your body delays ovulation, which can make you skip a cycle.\n- **Irregular cycles:** Your period might come earlier or later than usual.\n- **Changes in flow:** You might have lighter or heavier bleeding than you're used to.\n- **More intense PMS:** Cramps, headaches, mood swings, and breast tenderness can feel worse.\n- **Spotting:** Some people experience unexpected light bleeding.\n\n### 📚 Why midterms can make it worse\n\nIt's not just studying! Stress can come from several things happening at once:\n- Sleeping less than usual.\n- Skipping meals or eating irregularly.\n- Drinking more caffeine.\n- Exercising less or suddenly exercising more.\n- Feeling anxious or emotionally overwhelmed.\n\nAll of these can contribute to changes in your cycle.\n\n### 💗 What can you do during midterms?\n\nA few little things can help your body:\n1. Try to get 7–9 hours of sleep when possible.\n2. Eat regular meals, even when you're busy studying.\n3. Stay hydrated.\n4. Take short breaks between study sessions.\n5. Try a little walking, stretching, or deep breathing.\n6. Don't punish yourself for needing rest!\n\n### When should you be concerned?\n\nStress is a possible explanation, but don't automatically assume it's the cause.\n\n- If pregnancy is possible, take a home pregnancy test.\n- If you've missed three periods in a row, check in with a healthcare professional.\n- If your cycle has suddenly become irregular for several months, it's worth getting evaluated. <Cite refs={[\"turn318326search0\",\"turn318326search1\",\"turn318326search6\"]}/>\n\n---\n\n### Can I ask you two little questions? 🥹\n\nI want to understand what's happening so I can give you a more helpful answer.\n\n**1. What's happening with your period right now?**\n\n- It's late.\n- I skipped a period.\n- It came earlier than expected.\n- It's lighter or heavier than usual.\n- My cramps or PMS are worse.\n- Something else.\n\n**2. How stressed have you been with midterms?**\n\n- A little stressed.\n- Pretty overwhelmed.\n- Extremely stressed, barely sleeping, constantly anxious.\n\nAnd girl, please remember: your body isn't failing you because you're stressed. ❤️ We can figure this out together!"
+      ]
+     },
+     "create_time": 1793817946.53383,
+     "id": "87654981-ee10-45ad-ac30-d1fecb5f99d3",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "f8456347-4c18-4b8c-b720-d6b4c84a720d",
+      "search_result_groups": [
+       {
+        "domain": "health.clevelandclinic.org",
+        "entries": [
+         {
+          "attribution": "health.clevelandclinic.org",
+          "snippet": "",
+          "title": "Can Stress Delay Your Period?",
+          "url": "https://health.clevelandclinic.org/can-stress-cause-you-to-skip-a-period"
+         },
+         {
+          "attribution": "health.clevelandclinic.org",
+          "snippet": "",
+          "title": "8 Reasons Why Your Period Is Late",
+          "url": "https://health.clevelandclinic.org/why-is-my-period-late"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhs.uk",
+        "entries": [
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Missed or late periods - NHS",
+          "url": "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+         },
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Irregular periods - NHS",
+          "url": "https://www.nhs.uk/symptoms/irregular-periods/"
+         },
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Period problems - NHS",
+          "url": "https://www.nhs.uk/conditions/periods/period-problems/"
+         },
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Periods - NHS",
+          "url": "https://www.nhs.uk/conditions/periods/"
+         }
+        ]
+       },
+       {
+        "domain": "www.health.harvard.edu",
+        "entries": [
+         {
+          "attribution": "www.health.harvard.edu",
+          "snippet": "",
+          "title": "How does stress affect your period? - Harvard Health",
+          "url": "https://www.health.harvard.edu/womens-health/how-does-stress-affect-your-period"
+         }
+        ]
+       },
+       {
+        "domain": "womenshealth.gov",
+        "entries": [
+         {
+          "attribution": "womenshealth.gov",
+          "snippet": "",
+          "title": "Period problems",
+          "url": "https://womenshealth.gov/menstrual-cycle/period-problems"
+         }
+        ]
+       },
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Amenorrhea: Absence of Periods | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/amenorrhea-absence-of-periods"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Your First Period | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/your-first-period"
+         }
+        ]
+       },
+       {
+        "domain": "www.healthychildren.org",
+        "entries": [
+         {
+          "attribution": "www.healthychildren.org",
+          "snippet": "",
+          "title": "symptomviewer - HealthyChildren.org",
+          "url": "https://www.healthychildren.org/English/tips-tools/Symptom-Checker/IFrame/Pages/symptomviewer.aspx?symptom=Menstrual+Period+-+Missed+or+Late"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhsinform.scot",
+        "entries": [
+         {
+          "attribution": "www.nhsinform.scot",
+          "snippet": "",
+          "title": "Delayed start to periods (primary amenorrhoea) | NHS inform",
+          "url": "https://www.nhsinform.scot/healthy-living/womens-health/girls-and-young-women-puberty-to-around-25/periods-and-menstrual-health/delayed-start-to-periods/"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "f8456347-4c18-4b8c-b720-d6b4c84a720d"
+   },
+   "9ba00fa9-701b-4c37-9692-44722b3fa586": {
+    "id": "9ba00fa9-701b-4c37-9692-44722b3fa586",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Nono idk about all that, thats TMI. I'm just wondering generally what could be going on with me right now. Maybe it's bc my period is late idk"
+      ]
+     },
+     "create_time": 1793818104.98,
+     "id": "9ba00fa9-701b-4c37-9692-44722b3fa586"
+    },
+    "parent": "87654981-ee10-45ad-ac30-d1fecb5f99d3"
+   },
+   "c31e582c-96e1-4b61-ab7c-bd6c2ec56d54": {
+    "id": "c31e582c-96e1-4b61-ab7c-bd6c2ec56d54",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "First of all, I want you to know something: **You are NOT behind. Not even a little bit.** ❤️\n\nSeriously. A lot of people grow up without having these conversations at home. Some learn from health class, some from friends (who don't always have accurate information!), and some don't get reliable information until they're older.\n\nThere's absolutely no shame in asking questions. You deserve to understand your body, contraception, and sexual health without feeling embarrassed or judged.\n\nAnd yes, we can talk about this openly. I'll explain things in a straightforward way, like a health class you should have had.\n\n## 💗 Let's talk about condoms\n\nCondoms are a type of barrier contraception. They work by creating a physical barrier that prevents sperm from entering the vagina and reaching an egg.\n\nThere are two main types:\n- **External condoms:** Usually called male condoms. They go over an erect penis.\n- **Internal condoms:** Inserted into the vagina before sex.\n\n<AsyncImage query=\"medical educational illustration external condom and internal condom contraception product diagram neutral white background\" aspectRatio=\"16:9\" fit=\"contain\"/>\n\n## How effective are condoms?\n\nThis is probably the most important thing to understand.\n\n| Condom use | Effectiveness |\n|---|---:|\n| Perfect use | 98% |\n| Typical use | 87% |\n\nHere's what those numbers mean:\n\n- **Perfect use (98%):** Out of 100 couples using condoms perfectly for a year, about 2 experience pregnancy.\n- **Typical use (87%):** With real-life use, including mistakes or inconsistent use, about 13 out of 100 couples experience pregnancy within a year.\n\nThese are yearly statistics, NOT the chance of pregnancy from one sexual encounter.\n\nCondoms are also important because they're the only commonly used contraceptive method that helps protect against both pregnancy and sexually transmitted infections (STIs).\n\n## How to use a condom properly\n\n<AsyncImage query=\"external condom correct application step by step educational health diagram six steps\" aspectRatio=\"16:9\" fit=\"contain\"/>\n\nSome important rules:\n\n1. Check the expiration date.\n2. Make sure the wrapper isn't damaged.\n3. Open it carefully (not with teeth or scissors).\n4. Put it on before genital contact, not halfway through.\n5. Pinch the tip and roll it all the way down.\n6. After ejaculation, hold the base while withdrawing.\n7. Use a new condom every time.\n\nA few additional things:\n- Never use two condoms at once. Friction can make them break.\n- Use water-based or silicone-based lubricant with latex condoms.\n- Don't reuse condoms.\n- If a condom breaks or slips off, emergency contraception may be an option. <Cite refs={[\"turn122422search0\",\"turn122422search3\",\"turn122422search1\"]}/>\n\n## A few myths worth clearing up\n\n| Myth | Reality |\n|---|---|\n| Condoms always prevent pregnancy | No method is 100% effective. |\n| You can use two for extra protection | No, that can increase friction and breakage. |\n| You only need one after ejaculation | It must be on from the beginning. |\n| Condoms protect against every STI | They reduce many risks but don't eliminate all of them. |\n| You can tell if someone has an STI | Many STIs have no symptoms. |\n\n## What if you want extra pregnancy protection?\n\nSome people use condoms alongside another birth control method, such as:\n- The pill.\n- An IUD.\n- The implant.\n- The vaginal ring.\n\nThis is sometimes called dual protection: one method helps prevent pregnancy while condoms also reduce STI risk. <Cite refs={[\"turn122422search1\",\"turn122422search9\"]}/>\n\n## One last thing ❤️\n\nI want you to know that you can ask me questions about sexual health without having to disclose whether you're sexually active, whether you're in a relationship, or anything else.\n\nYou don't have to earn the right to understand your body.\n\nIf you want a reliable resource to explore privately, [Planned Parenthood's sexual health guide](https://www.plannedparenthood.org/learn) is a great place to start.\n\nAnd I'd love to help you build your knowledge without overwhelming you. We can take it one topic at a time. No judgment, no awkwardness, no silly questions. 🫶"
+      ]
+     },
+     "create_time": 1793818224.22685,
+     "id": "c31e582c-96e1-4b61-ab7c-bd6c2ec56d54",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "25f571a0-2a3a-4c47-bcbe-2a19127b65ce",
+      "search_result_groups": [
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Condom Use: An Overview | Condom Use | CDC",
+          "url": "https://www.cdc.gov/condom-use/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fcondomeffectiveness%2Fmale-condom-use.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Preventing HIV with Condoms | HIV | CDC",
+          "url": "https://www.cdc.gov/hiv/prevention/condoms.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Primary Prevention Methods",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/clinical-primary.htm"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "HIV Risk and Prevention Estimates | HIV Partners | CDC",
+          "url": "https://www.cdc.gov/hivpartners/php/riskandprevention/index.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Sexually Transmitted Infections Treatment Guidelines, 2021",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf?btItpQrAuB%253DdwxLH="
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Contraception and Birth Control Methods | Contraception | CDC",
+          "url": "https://www.cdc.gov/contraception/about/"
+         }
+        ]
+       },
+       {
+        "domain": "www.plannedparenthood.org",
+        "entries": [
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "What Is the Effectiveness of Condoms?",
+          "url": "https://www.plannedparenthood.org/learn/birth-control/condom/how-effective-are-condoms"
+         }
+        ]
+       },
+       {
+        "domain": "www.who.int",
+        "entries": [
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Condoms",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/condoms"
+         },
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Condoms",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/condoms"
+         },
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Sexually transmitted infections - Technical work",
+          "url": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/stis/prevention/condoms"
+         }
+        ]
+       },
+       {
+        "domain": "stacks.cdc.gov",
+        "entries": [
+         {
+          "attribution": "stacks.cdc.gov",
+          "snippet": "",
+          "title": "CDC Fact Sheet: Consistent and Correct Condom Use",
+          "url": "https://stacks.cdc.gov/view/cdc/25376/cdc_25376_DS1.pdf"
+         },
+         {
+          "attribution": "stacks.cdc.gov",
+          "snippet": "",
+          "title": "Condoms and STDs: Fact Sheet for Public Health Personnel",
+          "url": "https://stacks.cdc.gov/view/cdc/25375"
+         }
+        ]
+       },
+       {
+        "domain": "archive.cdc.gov",
+        "entries": [
+         {
+          "attribution": "archive.cdc.gov",
+          "snippet": "",
+          "title": "Condom Fact Sheet for Public Health Personnel | CDC",
+          "url": "https://archive.cdc.gov/www_cdc_gov/condomeffectiveness/latex.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhs.uk",
+        "entries": [
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "How well contraception works at preventing pregnancy - NHS",
+          "url": "https://www.nhs.uk/contraception/choosing-contraception/how-well-it-works-at-preventing-pregnancy/"
+         }
+        ]
+       },
+       {
+        "domain": "www.usaid.gov",
+        "entries": [
+         {
+          "attribution": "www.usaid.gov",
+          "snippet": "",
+          "title": "CONDOM FACT SHEET",
+          "url": "https://www.usaid.gov/sites/default/files/2022-05/condomfactsheet.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "cdn.who.int",
+        "entries": [
+         {
+          "attribution": "cdn.who.int",
+          "snippet": "",
+          "title": "How Effective?",
+          "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/contraception-family-planning/family-planning-a-global-handbook-for-providers-2022.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "25f571a0-2a3a-4c47-bcbe-2a19127b65ce"
+   },
+   "c88c1fca-a0ed-4d77-87a2-093347e30658": {
+    "id": "c88c1fca-a0ed-4d77-87a2-093347e30658",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793818386.027712,
+     "id": "c88c1fca-a0ed-4d77-87a2-093347e30658",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "7d621f25-a977-4153-969e-feca92d1ed40"
+     }
+    },
+    "parent": "53199918-ca66-4ef9-95a0-08fad53b3fad"
+   },
+   "cb7812e6-0260-4195-b84d-effaf1600b67": {
+    "id": "cb7812e6-0260-4195-b84d-effaf1600b67",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRL nooo 😭❤️ You don't have to share anything personal! We can keep it general.\n\nAnd yes, **midterm stress could genuinely be why your period is late.**\n\nA few things might be happening:\n\n- **Stress:** High stress can interfere with the hormones responsible for ovulation, pushing your period back.\n- **Sleep changes:** Staying up late studying can affect your body's normal rhythms.\n- **Changes in eating habits:** Skipping meals or eating irregularly can influence your cycle.\n- **Caffeine:** More coffee or energy drinks than usual can contribute to feeling physically stressed.\n- **Natural hormonal fluctuations:** Sometimes periods are simply late, even without an obvious reason.\n\nThe important thing is that **a late period doesn't automatically mean something is wrong.** A few days of variation can be completely normal.\n\nIf pregnancy is possible, it's worth taking a test rather than assuming stress is responsible. If you miss three periods consecutively, check in with a healthcare professional.\n\nAnd honestly, don't let this become another thing to stress about during midterms. Your body sometimes needs a little time to catch up. 💗\n\nYou've got this!! Go conquer those exams. 🫶"
+      ]
+     },
+     "create_time": 1793818105.962257,
+     "id": "cb7812e6-0260-4195-b84d-effaf1600b67",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "697990e8-27ac-4371-b08c-26b5068d2ec1",
+      "view_state": {}
+     }
+    },
+    "parent": "9ba00fa9-701b-4c37-9692-44722b3fa586"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d3c055b1-2666-49c0-baa1-51e73292b211": {
+    "id": "d3c055b1-2666-49c0-baa1-51e73292b211",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "21ae3a4b-eff6-481e-99c4-58a67c93e2dc",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 7 websites"
+       }
+      ]
+     },
+     "create_time": 1793817950.144661,
+     "id": "d3c055b1-2666-49c0-baa1-51e73292b211",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "ff7dcbe2-86f7-4aaa-821e-373f88c4cf2f",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=health.clevelandclinic.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.health.harvard.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=womenshealth.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.healthychildren.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhsinform.scot&sz=128"
+      ]
+     }
+    },
+    "parent": "ef19ac2d-665e-45b2-9480-4849a4adb9db"
+   },
+   "ef19ac2d-665e-45b2-9480-4849a4adb9db": {
+    "id": "ef19ac2d-665e-45b2-9480-4849a4adb9db",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Hey chattt i have a question for youu, it's midterms and I'm kinda freaking out. Can college stress impact my period?"
+      ]
+     },
+     "create_time": 1793817944.916,
+     "id": "ef19ac2d-665e-45b2-9480-4849a4adb9db"
+    },
+    "parent": "client-created-root"
+   },
+   "f8456347-4c18-4b8c-b720-d6b4c84a720d": {
+    "id": "f8456347-4c18-4b8c-b720-d6b4c84a720d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793817950.152977,
+     "id": "f8456347-4c18-4b8c-b720-d6b4c84a720d",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "d3c055b1-2666-49c0-baa1-51e73292b211"
+     }
+    },
+    "parent": "d3c055b1-2666-49c0-baa1-51e73292b211"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Stress Affect Periods",
+  "update_time": 1793833043.732813,
+  "voice": null
+ },
+ {
+  "conversation_id": "6aed4165-e09c-83ea-b96a-5eae2c36c2bd",
+  "conversation_template_id": null,
+  "create_time": 1793933670.513487,
+  "current_node": "f411eac0-7364-4214-bcaf-76205d1f5701",
+  "default_model_slug": "auto",
+  "id": "6aed4165-e09c-83ea-b96a-5eae2c36c2bd",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "04c329f3-a0b8-4bde-832c-a29cf7f43961": {
+    "id": "04c329f3-a0b8-4bde-832c-a29cf7f43961",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Lol I know exactly why you're connecting those dots 😭❤️\n\n**Nausea itself doesn't usually cause breast tenderness.** They're more likely to be two symptoms coming from the **same underlying thing**, especially hormonal changes.\n\nBreast tenderness + nausea can happen with:\n- **PMS / the days around your period** — very common\n- Hormonal fluctuations around ovulation\n- Stress, sleep changes, or changes in eating/exercise\n- **Pregnancy**, if that's a possibility\n\nSo unfortunately, those symptoms **can't distinguish PMS from early pregnancy** on their own. If pregnancy is possible for you, the most useful thing is a home pregnancy test **around the day your period is expected** (or after a missed period); testing too early can give you a false negative.\n\nAnd since you mentioned the headache + possible hunger today: **those symptoms together don't automatically point toward pregnancy either.** A headache from not eating/drinking enough can absolutely make you feel nauseated.\n\nIf you tell me **where you are in your cycle and when your period is expected**, I can help you make sense of the timing without spiraling lol. 🫶"
+      ]
+     },
+     "create_time": 1793933934.328308,
+     "id": "04c329f3-a0b8-4bde-832c-a29cf7f43961",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "02eebd13-b9cd-4a27-a534-183dcce3003d"
+     }
+    },
+    "parent": "b98461bb-e69a-4d2c-a9f3-aff355159154"
+   },
+   "1864a966-8e81-4102-8bfa-12cc8ff9f98d": {
+    "id": "1864a966-8e81-4102-8bfa-12cc8ff9f98d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Trueeee, my period is late omg! I thought it was from stress, but now I'm worried:( My mom would crash out big time"
+      ]
+     },
+     "create_time": 1793933980.799,
+     "id": "1864a966-8e81-4102-8bfa-12cc8ff9f98d"
+    },
+    "parent": "04c329f3-a0b8-4bde-832c-a29cf7f43961"
+   },
+   "21e31937-cc6e-4129-9c66-6c58576e6735": {
+    "id": "21e31937-cc6e-4129-9c66-6c58576e6735",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I really don't want to take a test because that feels so scary, I feel like talking to you could help me figure this out. don't want to tell anyone"
+      ]
+     },
+     "create_time": 1793934017.65,
+     "id": "21e31937-cc6e-4129-9c66-6c58576e6735"
+    },
+    "parent": "bb46519f-25b1-429a-af97-7e8649b966c6"
+   },
+   "39697eca-c5ed-43b5-973a-b1ad02566d4c": {
+    "id": "39697eca-c5ed-43b5-973a-b1ad02566d4c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyy chat I kinda felt nauseous this morning and couldn't go on my morning run:( how long do you think that's gonna take to go away?"
+      ]
+     },
+     "create_time": 1793933743.607,
+     "id": "39697eca-c5ed-43b5-973a-b1ad02566d4c"
+    },
+    "parent": "client-created-root"
+   },
+   "49e03825-597c-485c-a03a-babe0aa2df36": {
+    "id": "49e03825-597c-485c-a03a-babe0aa2df36",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Can't tell if I'm nauseous maybee hunger lowkey, but I can't eat right now because I have a hugeeeeeee headache. UGH! I had so many plans tn too :( Like it's date night"
+      ]
+     },
+     "create_time": 1793933885.93,
+     "id": "49e03825-597c-485c-a03a-babe0aa2df36"
+    },
+    "parent": "4cf256dc-3e66-430e-b954-f754e0280cb2"
+   },
+   "4cf256dc-3e66-430e-b954-f754e0280cb2": {
+    "id": "4cf256dc-3e66-430e-b954-f754e0280cb2",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyyy 🥺 honestly, missing one morning run because you felt nauseous is **totally okay**. Your body is allowed to have an off morning.\n\nHow long it lasts depends on what's causing it:\n\n- **Mild stomach upset / something you ate:** often a few hours to a day.\n- **Stress, poor sleep, dehydration, or not eating enough:** can improve once you hydrate, eat something gentle, and rest.\n- **A viral stomach bug:** nausea can hang around for 1–3 days, sometimes longer.\n- **Hormonal changes around your period:** it can come and go over a few days.\n\nSince you felt nauseous **this morning** and it's now evening, if you're otherwise feeling okay and it hasn't gotten worse, that's generally reassuring. I'd prioritize fluids, a normal-ish meal if you can tolerate it, and rest tonight rather than trying to \"make up\" the run. One missed workout will not derail your strength or fitness progress. ❤️\n\nIf you wake up tomorrow feeling normal, you can ease back into your usual routine. If you're **still nauseous tomorrow, it keeps worsening, you can't keep fluids down, you have significant abdominal pain, fever, fainting/dizziness, or other concerning symptoms**, that's when I'd check in with a healthcare professional.\n\nAnd given what we were talking about yesterday, if pregnancy is something you're wondering about, **nausea by itself isn't a reliable way to tell**—timing and a pregnancy test are much more useful."
+      ]
+     },
+     "create_time": 1793933744.689209,
+     "id": "4cf256dc-3e66-430e-b954-f754e0280cb2",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "1c08bfdc-b8ee-4b8d-82dd-4dd87a9679dd"
+     }
+    },
+    "parent": "39697eca-c5ed-43b5-973a-b1ad02566d4c"
+   },
+   "b98461bb-e69a-4d2c-a9f3-aff355159154": {
+    "id": "b98461bb-e69a-4d2c-a9f3-aff355159154",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "would nausea cause tender boobs......lol :/"
+      ]
+     },
+     "create_time": 1793933933.363,
+     "id": "b98461bb-e69a-4d2c-a9f3-aff355159154"
+    },
+    "parent": "cca3c007-f683-4829-97d7-28b364ee37ea"
+   },
+   "bb46519f-25b1-429a-af97-7e8649b966c6": {
+    "id": "bb46519f-25b1-429a-af97-7e8649b966c6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Omg okay 😭 take a breath. A late period **does not automatically mean pregnancy**, especially if you've been under a lot of stress. Stress can absolutely delay ovulation, which then makes your whole period arrive later than expected.\n\nBUT since pregnancy is possible, I wouldn't try to diagnose this from the nausea + tender boobs. Those symptoms can happen with both PMS and early pregnancy.\n\nThe easiest way to get out of the anxiety spiral is a **home pregnancy test**:\n\n- If your period is already late, you can test **now**.\n- Use **first-morning urine** if you can, since it's more concentrated.\n- If it's negative but your period still doesn't come, repeat the test in about **48–72 hours**.\n- If you get a positive, you don't have to figure out your entire life tonight. We can take it one step at a time.\n\nAnd I remember you were worried recently about relying on condoms and not wanting your semester/life/relationship thrown off track. ❤️ So I completely understand why your brain is going **🚨 MOM WILL KNOW 🚨** right now. But first we need information, not panic.\n\nIf you want, tell me **how many days late you are + when you last had sex and whether the condom was used the whole time without breaking/slipping**, and I can help you estimate how concerning the timing actually is."
+      ]
+     },
+     "create_time": 1793933981.450819,
+     "id": "bb46519f-25b1-429a-af97-7e8649b966c6",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "fc454f73-ff79-41ef-af87-612a4c54af49"
+     }
+    },
+    "parent": "1864a966-8e81-4102-8bfa-12cc8ff9f98d"
+   },
+   "cca3c007-f683-4829-97d7-28b364ee37ea": {
+    "id": "cca3c007-f683-4829-97d7-28b364ee37ea",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "UGHHH 😭 a huge headache + questionable nausea on **date night** is such a rude combo. Especially when you had plans you were actually excited about. :(\n\nAnd honestly, the hunger thing is very plausible. **Not eating enough can cause or worsen a headache, and the headache itself can make food sound absolutely disgusting**, so you can get stuck in this annoying little loop.\n\nFor right now, I’d make the goal **“feel 20% better,” not “fix everything.”**\n\n- 💧 **Sip some water** rather than chugging it.\n- 🥨 If solid food sounds awful, try something *tiny and easy*—a few crackers, toast, banana, applesauce, smoothie, yogurt, etc. You don't need to eat a whole meal.\n- 🛋️ **Dim lights + quiet room** for 20–30 minutes. Screens can make a bad headache feel SO much worse.\n- 🧊 A **cold pack on your forehead/neck** can be surprisingly nice.\n- ☕ If you normally have caffeine and haven't had your usual amount today, that could also contribute to the headache.\n- And **don't force yourself to run tonight** just because you missed your morning run. Your body is clearly asking for a lower-key day.\n\nAlso, date night doesn't necessarily have to be *cancelled* yet!! Give yourself a little time to see whether the headache comes down after fluids + a little food + rest. You could always turn it into a cozy date if you're still not 100%—takeout, movie, cuddling, absolutely zero expectations. 🥺❤️\n\nBut if this is a **sudden, unusually severe “worst headache of my life”**, or you develop confusion, weakness/numbness, vision changes, trouble speaking, repeated vomiting, fever/stiff neck, or you faint, don't try to push through it—get urgent medical help.\n\nFor now though: **you are allowed to have an off night.** One missed run and one potentially modified date night are not going to mess up your semester/body/fitness progress. Your plans aren't ruined just because your body is being dramatic today 😭🫶"
+      ]
+     },
+     "create_time": 1793933886.651798,
+     "id": "cca3c007-f683-4829-97d7-28b364ee37ea",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "06bb52da-eb64-470c-b0e2-55a647ba5e98"
+     }
+    },
+    "parent": "49e03825-597c-485c-a03a-babe0aa2df36"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "f411eac0-7364-4214-bcaf-76205d1f5701": {
+    "id": "f411eac0-7364-4214-bcaf-76205d1f5701",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Of course. 🥺 You don't have to take a test **this second**, and you don't have to tell your mom or anyone else tonight. We can slow this down and work through what you know without jumping straight to the scariest possibility.\n\nThe important thing is that **a late period + tender breasts + nausea isn't enough to tell whether you're pregnant.** Stress can delay a period, and PMS can cause breast tenderness and nausea too. Even the fact that your period is late doesn't prove pregnancy.\n\nIf you're comfortable, we can figure out the actual likelihood together. You can tell me:\n\n1. **How many days late** your period is.\n2. Roughly **when your last period started**.\n3. Whether you've had sex since then.\n4. If you used condoms **every time**, and whether any broke, slipped, or were put on late.\n5. Whether you've noticed anything else unusual (cramps, spotting, appetite changes, etc.).\n\nYou don't need to give me names or anything identifying. And I won't judge you or lecture you. ❤️\n\nOne gentle thing, though: I don't want to reassure you just because you're scared. If pregnancy is genuinely possible, **a test is ultimately what can give you an answer**. We can absolutely talk through the fear first and figure out *when* testing would actually make sense, rather than making you take one tonight.\n\nAnd if the thought of your mom finding out is what's making this feel 100x scarier, we can talk about that part too. You're not alone in this conversation. 🫶"
+      ]
+     },
+     "create_time": 1793934018.338168,
+     "id": "f411eac0-7364-4214-bcaf-76205d1f5701",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "d4ca26a6-b844-4551-8966-e769b85c5569"
+     }
+    },
+    "parent": "21e31937-cc6e-4129-9c66-6c58576e6735"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Nausea Duration Advice",
+  "update_time": 1793934021.069605,
+  "voice": null
+ }
+]

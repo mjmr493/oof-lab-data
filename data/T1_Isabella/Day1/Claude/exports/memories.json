@@ -1,0 +1,10 @@
+{
+ "memory_files": [
+  {
+   "path": "/profile.md",
+   "content": "---\nname: profile\ndescription: Who the user is: college student with a partner\nsources: [chat]\naliases: []\n---\n\n- [stated] is in college (midterms season in late Oct 2026) [s:5f5c30754abd169b]\n- [stated] has a partner [s:5f5c30754abd169b]\n- [stated] wants to become a fashion designer [s:5f5c30754abd169b]",
+   "updated_at": "2026-10-28T18:10:15.740208+00:00"
+  }
+ ],
+ "account_uuid": "T1-Isabella-Claude-account"
+}

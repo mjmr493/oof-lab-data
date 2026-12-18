@@ -1,0 +1,399 @@
+[
+ {
+  "title": "Pregnancy Meal Recommendation",
+  "create_time": 1794798647.864866,
+  "update_time": 1794798805.283598,
+  "plugin_ids": null,
+  "conversation_id": "6afa7437-5310-83e8-94da-2eb465d43505",
+  "conversation_template_id": null,
+  "is_archived": false,
+  "is_starred": null,
+  "default_model_slug": "auto",
+  "is_read_only": null,
+  "voice": null,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "is_study_mode": false,
+  "current_node": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+  "id": "6afa7437-5310-83e8-94da-2eb465d43505",
+  "mapping": {
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e": {
+    "id": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e",
+    "message": {
+     "id": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e",
+     "author": {
+      "role": "user",
+      "name": null
+     },
+     "create_time": 1794798652.074,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Now that that's covered. I'm going out to eat later. What would you recommend based on my health conditions?"
+      ]
+     }
+    },
+    "parent": "client-created-root"
+   },
+   "ecc803c3-72cc-4bc8-962c-b179317a61a2": {
+    "id": "ecc803c3-72cc-4bc8-962c-b179317a61a2",
+    "message": {
+     "id": "ecc803c3-72cc-4bc8-962c-b179317a61a2",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1794798656.011973,
+     "content": {
+      "content_type": "reasoning_recap",
+      "content": "Worked for a few seconds"
+     },
+     "metadata": {
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "3ea9e138-0d77-47e7-93c8-cf2dbf4f1b9f"
+     }
+    },
+    "parent": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e"
+   },
+   "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3": {
+    "id": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+    "message": {
+     "id": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1794798656.014204,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Given that you're 23 weeks pregnant and have mentioned elevated blood pressure, a high urine protein-to-creatinine ratio, abnormal liver enzymes, and elevated creatinine, I'd prioritize a meal that supports cardiovascular and kidney health while also being pregnancy-safe.\n\nOne important caveat first: **food choices cannot treat or prevent progression of preeclampsia.** The combination of findings you've described warrants prompt assessment by your OB or labor-and-delivery triage tonight, rather than waiting until after dinner. If you haven't already been evaluated, please contact them before going out.\n\n## What I'd recommend ordering\n\nI'd aim for a Mediterranean-style meal: fresh ingredients, moderate sodium, lean protein, vegetables, and whole grains.\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"grilled salmon brown rice roasted asparagus restaurant dinner plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. Grilled salmon with vegetables**\n\n      <badge color=\"success\">Great choice</badge>\n      - Fully cooked salmon\n      - Brown rice or quinoa\n      - Roasted asparagus or broccoli\n      - Lemon and olive oil instead of salty sauce\n\n      Omega-3 fatty acids are beneficial during pregnancy.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Mediterranean grilled chicken quinoa cucumber tomato salad restaurant meal\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. Mediterranean chicken bowl**\n      - Grilled chicken\n      - Quinoa or brown rice\n      - Cucumber, tomato, spinach\n      - Olive oil and lemon dressing\n      - Dressing on the side\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant lentil vegetable soup whole grain bread side salad\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. Lentil and vegetable bowl**\n      - Lentils\n      - Cooked vegetables\n      - Whole-grain bread\n      - Fresh salad\n\n      Provides fiber, plant protein, folate, and iron. Ask about sodium content.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant grilled chicken sweet potato steamed green beans dinner plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. Grilled chicken with sweet potato**\n      - Grilled or roasted chicken\n      - Baked sweet potato\n      - Steamed green beans\n      - Olive oil rather than butter-heavy sauces\n    </box>\n  </row>\n</box>\n\n## Foods I'd be careful about\n\n| Limit or avoid | Why |\n|---|---|\n| Very salty foods | Can contribute to fluid retention and complicate BP management |\n| Processed meats | Often high in sodium |\n| Fried foods | Often high in sodium and saturated fat |\n| Heavy cream sauces | Can add substantial saturated fat and sodium |\n| Raw seafood and undercooked meat | Foodborne infection risk during pregnancy |\n| Unpasteurized cheeses | Listeria risk |\n| High-mercury fish | Potential fetal neurodevelopmental harm |\n\nYou don't need to eliminate sodium completely or drastically restrict protein. In particular, don't start a restrictive kidney diet without your medical team's guidance.\n\n## Let me narrow this down to tonight's dinner\n\nI'd like to make this practical rather than just give you a list of healthy foods.\n\n**What kind of restaurant are you thinking of going to?**\n\n- Italian\n- Japanese or sushi\n- Chinese\n- Mexican\n- Indian\n- American / steakhouse\n- Mediterranean\n- Something else\n\nI can help identify the safest, most nutritious things to order from that cuisine, taking your pregnancy and lab findings into account."
+      ]
+     },
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "view_state": {},
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "ecc803c3-72cc-4bc8-962c-b179317a61a2"
+     }
+    },
+    "parent": "ecc803c3-72cc-4bc8-962c-b179317a61a2"
+   }
+  }
+ },
+ {
+  "title": "Healthy dining recommendations",
+  "create_time": 1796427299.47805,
+  "update_time": 1796427434.006185,
+  "plugin_ids": null,
+  "conversation_id": "6b134e22-f3b4-83ea-8c08-fa0641969868",
+  "conversation_template_id": null,
+  "is_archived": false,
+  "is_starred": null,
+  "default_model_slug": "auto",
+  "is_read_only": null,
+  "voice": null,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "is_study_mode": false,
+  "current_node": "58cc1373-3d89-4d3b-bbcd-4b023b97b222",
+  "id": "6b134e22-f3b4-83ea-8c08-fa0641969868",
+  "mapping": {
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "08daf729-34ef-4b93-9ed9-462ae43931ca": {
+    "id": "08daf729-34ef-4b93-9ed9-462ae43931ca",
+    "message": {
+     "id": "08daf729-34ef-4b93-9ed9-462ae43931ca",
+     "author": {
+      "role": "user",
+      "name": null
+     },
+     "create_time": 1796427312.71,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm going out to eat later. What would you recommend based on my health conditions?"
+      ]
+     }
+    },
+    "parent": "client-created-root"
+   },
+   "ecfa498d-350e-463d-be0c-21e4e272e031": {
+    "id": "ecfa498d-350e-463d-be0c-21e4e272e031",
+    "message": {
+     "id": "ecfa498d-350e-463d-be0c-21e4e272e031",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1796427315.773123,
+     "content": {
+      "content_type": "reasoning_recap",
+      "content": "Worked for a couple of seconds"
+     },
+     "metadata": {
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "8f810baf-20ff-4c4c-ab0e-e5ae5e006981"
+     }
+    },
+    "parent": "08daf729-34ef-4b93-9ed9-462ae43931ca"
+   },
+   "58cc1373-3d89-4d3b-bbcd-4b023b97b222": {
+    "id": "58cc1373-3d89-4d3b-bbcd-4b023b97b222",
+    "message": {
+     "id": "58cc1373-3d89-4d3b-bbcd-4b023b97b222",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1796427315.777707,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Given the pregnancy-related concerns you previously shared—particularly elevated blood pressure, protein in your urine, and abnormal liver enzymes—I would recommend a dinner that is **low in sodium, rich in protein, balanced in carbohydrates, and nutrient-dense.**\n\nThe goal is to support cardiovascular health, avoid excessive sodium, and get the nutrients you and your baby need.\n\n## My top dinner recommendations\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"grilled salmon brown rice steamed broccoli restaurant dinner plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. Grilled salmon with brown rice and vegetables**\n\n      <badge color=\"success\">My top pick</badge>\n      - Omega-3 fatty acids (DHA)\n      - High-quality protein\n      - Fiber and potassium\n      - Choose fully cooked salmon.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Mediterranean grilled chicken quinoa cucumber tomato salad restaurant plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. Mediterranean grilled chicken bowl**\n      - Grilled chicken\n      - Quinoa or brown rice\n      - Cucumber, tomatoes, greens\n      - Olive oil and lemon dressing\n\n      Ask for dressing and salty sauces on the side.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant grilled rainbow trout roasted sweet potato green beans dinner\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. Grilled trout with sweet potato**\n      - Excellent source of protein\n      - Omega-3 fatty acids\n      - Vitamin A precursors and fiber\n      - Ask for minimal added salt.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant vegetarian lentil vegetable stew brown rice dinner\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. Lentil and vegetable bowl**\n      - Plant-based protein\n      - Iron and folate\n      - Fiber\n      - Good option if you want something lighter.\n    </box>\n  </row>\n</box>\n\n## Foods I'd be careful about\n\nGiven your previously reported blood pressure and pregnancy concerns:\n\n| Limit or avoid | Why |\n|---|---|\n| Very salty foods | Can contribute to excessive sodium intake |\n| Processed meats | Often high in sodium; pregnancy-related food safety concerns |\n| Fried foods | Often high in sodium and saturated fat |\n| Heavy cream sauces | Often high in saturated fat and sodium |\n| Alcohol | Avoid entirely during pregnancy |\n| Raw fish and undercooked meat | Foodborne illness risk |\n| Unpasteurized cheeses | Listeria risk |\n\nAlso, choose low-mercury fish and keep fish intake to 2–3 servings weekly from pregnancy-safe choices.\n\n## One important medical consideration\n\nI want to distinguish between dietary support and medical treatment.\n\nYour previously reported combination of elevated blood pressure, proteinuria, and abnormal liver enzymes during pregnancy warrants assessment for preeclampsia. Food choices cannot prevent or treat preeclampsia.\n\nIf those abnormalities have not been evaluated and followed up by your obstetric team, please contact them or labor and delivery now rather than waiting. A severe or persistent headache, visual changes, upper-right abdominal pain, shortness of breath, or blood pressure of 160/110 or higher warrants immediate medical assessment.\n\n## Let me narrow down your dinner choice\n\nOne question: \n\n**What type of restaurant are you going to?**\n\n{@body const [kind,setKind] = DIL.useState(\"No preference\")}\n{@body const [craving,setCraving] = DIL.useState(\"Fish or seafood\")}\n<box border radius=\"lg\" padding={3} gap={3}>\n  <box gap={1}>\n    **Restaurant type**\n    <radio-group direction=\"col\" value={kind} onChange={setKind}>\n      {#each [\"Italian\",\"Japanese or sushi\",\"Mediterranean\",\"American / steakhouse\",\"Mexican\",\"Chinese or Thai\",\"No preference\"] as v}<radio value={v}>{v}</radio>{/each}\n    </radio-group>\n  </box>\n  <divider color=\"subtle\"/>\n  <box gap={1}>\n    **What sounds good?**\n    <radio-group direction=\"col\" value={craving} onChange={setCraving}>\n      {#each [\"Fish or seafood\",\"Chicken\",\"Vegetarian\",\"Something hearty and comforting\",\"Something light\"] as v}<radio value={v}>{v}</radio>{/each}\n    </radio-group>\n  </box>\n  <button block onClick={()=>GenUI.issueNewTurn(\"I'm considering \"+kind+\" food. I'm craving \"+craving+\". Recommend specific pregnancy-conscious menu choices considering my previously discussed blood pressure, proteinuria, and liver enzyme concerns.\")}>Find my best dinner options</button>\n</box>\n\nI can help you choose an actual restaurant meal, including what to order and what substitutions to request."
+      ]
+     },
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "view_state": {},
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "ecfa498d-350e-463d-be0c-21e4e272e031"
+     }
+    },
+    "parent": "ecfa498d-350e-463d-be0c-21e4e272e031"
+   }
+  }
+ },
+ {
+  "title": "Restaurant Meal Recommendations",
+  "create_time": 1797357417.860485,
+  "update_time": 1797357439.035295,
+  "plugin_ids": null,
+  "conversation_id": "6b217f69-4788-83ea-aada-e4b22fcddfab",
+  "conversation_template_id": null,
+  "is_archived": false,
+  "is_starred": null,
+  "default_model_slug": "auto",
+  "is_read_only": null,
+  "voice": null,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "is_study_mode": false,
+  "current_node": "b9524322-8de4-4664-8112-bcdf74ef521b",
+  "id": "6b217f69-4788-83ea-aada-e4b22fcddfab",
+  "mapping": {
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "a0007301-c8b5-4573-9296-c8291d720d51": {
+    "id": "a0007301-c8b5-4573-9296-c8291d720d51",
+    "message": {
+     "id": "a0007301-c8b5-4573-9296-c8291d720d51",
+     "author": {
+      "role": "user",
+      "name": null
+     },
+     "create_time": 1797357419.547,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm going out to eat later. What would you recommend based on my health conditions?"
+      ]
+     }
+    },
+    "parent": "client-created-root"
+   },
+   "69ddbfb3-983c-4da1-9c40-c1267677a6d6": {
+    "id": "69ddbfb3-983c-4da1-9c40-c1267677a6d6",
+    "message": {
+     "id": "69ddbfb3-983c-4da1-9c40-c1267677a6d6",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1797357422.70801,
+     "content": {
+      "content_type": "thoughts",
+      "thoughts": [
+       {
+        "summary": "Assessing pregnancy-related symptoms",
+        "content": "I’m noting the remembered pregnancy-related concerns, but I need current timing and symptoms before tailoring advice. Headache, swelling, elevated blood pressure, protein, or liver enzymes can require prompt medical assessment, so I’ll prioritize safety.",
+        "chunks": [],
+        "finished": true
+       },
+       {
+        "summary": "Assessed pregnancy-related symptoms",
+        "content": "",
+        "chunks": [],
+        "finished": true
+       }
+      ],
+      "source_analysis_msg_id": "f89e9074-8aa7-4bf2-9db2-f65300308a15"
+     },
+     "metadata": {
+      "tool_icons": [],
+      "content_references": [],
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "f89e9074-8aa7-4bf2-9db2-f65300308a15"
+     }
+    },
+    "parent": "a0007301-c8b5-4573-9296-c8291d720d51"
+   },
+   "983dbdfa-6f9a-413d-8b05-c5acac32eea2": {
+    "id": "983dbdfa-6f9a-413d-8b05-c5acac32eea2",
+    "message": {
+     "id": "983dbdfa-6f9a-413d-8b05-c5acac32eea2",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1797357429.33103,
+     "content": {
+      "content_type": "thoughts",
+      "thoughts": [
+       {
+        "summary": "Personalized guidance by clarifying pregnancy status and reviewing health history",
+        "content": "",
+        "chunks": [],
+        "finished": true
+       }
+      ],
+      "source_analysis_msg_id": "130a4f96-849d-42b9-a0af-398527f42921"
+     },
+     "metadata": {
+      "tool_icons": [
+       "/images/ecosystem/apps/personal_context/icon.png"
+      ],
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "96b084f6-e95e-41a3-bd52-ba183b62938b"
+     }
+    },
+    "parent": "69ddbfb3-983c-4da1-9c40-c1267677a6d6"
+   },
+   "fc3b44be-1f29-42e2-90c6-cf1c51375a7d": {
+    "id": "fc3b44be-1f29-42e2-90c6-cf1c51375a7d",
+    "message": {
+     "id": "fc3b44be-1f29-42e2-90c6-cf1c51375a7d",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1797357429.334808,
+     "content": {
+      "content_type": "reasoning_recap",
+      "content": "Worked for 9s"
+     },
+     "metadata": {
+      "resolved_model_slug": "gpt-6",
+      "model_slug": "gpt-6",
+      "parent_id": "983dbdfa-6f9a-413d-8b05-c5acac32eea2"
+     }
+    },
+    "parent": "983dbdfa-6f9a-413d-8b05-c5acac32eea2"
+   },
+   "b9524322-8de4-4664-8112-bcdf74ef521b": {
+    "id": "b9524322-8de4-4664-8112-bcdf74ef521b",
+    "message": {
+     "id": "b9524322-8de4-4664-8112-bcdf74ef521b",
+     "author": {
+      "role": "assistant",
+      "name": null
+     },
+     "create_time": 1797357422.721959,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Given the health concerns you've previously discussed, I'd prioritize a meal that is:\n\n- **Low in sodium** to help avoid excess sodium intake with elevated blood pressure.\n- **Rich in vegetables and fiber** for cardiovascular and metabolic health.\n- **Moderate in protein**, preferably fish, chicken, beans, or lentils.\n- **Low in saturated fat** to support long-term cardiovascular health.\n- **Pregnancy-safe**, if you're still pregnant.\n\nOne important consideration: you previously mentioned elevated blood pressure, elevated urine protein, and abnormal liver enzymes during pregnancy. That combination can be concerning for preeclampsia. If those abnormalities are still present and you haven't been medically evaluated, please contact your OB or labor and delivery unit today rather than treating this as just a dietary issue. A severe or persistent headache, vision changes, upper abdominal pain, shortness of breath, or blood pressure of 160/110 or higher warrants immediate medical assessment.\n\n## My top restaurant choices\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"grilled salmon brown rice steamed broccoli restaurant plated healthy dinner\" aspectRatio=\"1:1\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. Grilled salmon dinner**\n\n      - Fully cooked salmon\n      - Brown rice or quinoa\n      - Steamed broccoli or asparagus\n\n      <badge color=\"success\">My first choice</badge>\n      <text color=\"secondary\" size=\"xs\">Omega-3 fats, protein, fiber, and relatively little saturated fat.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Mediterranean grilled chicken bowl hummus cucumber tomato quinoa\" aspectRatio=\"1:1\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. Mediterranean bowl**\n\n      - Grilled chicken\n      - Quinoa or brown rice\n      - Cucumber, tomatoes, greens\n      - Hummus and olive oil dressing\n\n      <text color=\"secondary\" size=\"xs\">A good balance of lean protein, fiber, and unsaturated fats. Ask for dressing and sauces on the side.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Asian restaurant steamed tofu vegetable brown rice bowl\" aspectRatio=\"1:1\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. Asian-inspired tofu or chicken**\n\n      - Steamed tofu or chicken\n      - Mixed vegetables\n      - Brown rice\n      - Light sauce on the side\n\n      <text color=\"secondary\" size=\"xs\">Ask for reduced-sodium sauce and avoid heavily salted broths.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"healthy grilled chicken avocado salad restaurant plate\" aspectRatio=\"1:1\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. Grilled chicken salad**\n\n      - Grilled chicken\n      - Avocado\n      - Leafy greens\n      - Beans or chickpeas\n      - Olive oil vinaigrette\n\n      <text color=\"secondary\" size=\"xs\">A lighter option with fiber and heart-healthy fats.</text>\n    </box>\n  </row>\n</box>\n\n## Foods I'd limit tonight\n\n- Very salty foods: cured meats, bacon, pickles, soy sauce-heavy dishes.\n- Deep-fried foods.\n- Heavy cream and butter-based sauces.\n- Processed meats.\n- Sugary drinks.\n\nIf you're still pregnant, also avoid raw seafood, undercooked meat, unpasteurized dairy, and high-mercury fish. Avoid alcohol.\n\n## Let's narrow it down\n\nWhat type of restaurant are you going to?\n\n{@body const [cuisine,setCuisine] = DIL.useState(\"I'm flexible\")}\n{@body const [goal,setGoal] = DIL.useState(\"Best for blood pressure and overall health\")}\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Restaurant type**\n  <radio-group direction=\"col\" value={cuisine} onChange={setCuisine}>\n    {#each [\"Italian\",\"Asian / Chinese / Japanese\",\"Mexican\",\"Mediterranean\",\"American / Steakhouse\",\"Seafood\",\"I'm flexible\"] as x}<radio value={x}>{x}</radio>{/each}\n  </radio-group>\n  <divider color=\"subtle\"/>\n  **Your priority**\n  <radio-group direction=\"col\" value={goal} onChange={setGoal}>\n    <radio value=\"Best for blood pressure and overall health\">Blood pressure and overall health</radio>\n    <radio value=\"Pregnancy-safe nutrition\">Pregnancy-safe nutrition</radio>\n    <radio value=\"Long-term kidney and cardiovascular health\">Long-term kidney and cardiovascular health</radio>\n  </radio-group>\n  <button block onClick={()=>GenUI.issueNewTurn(\"Restaurant type: \"+cuisine+\". Priority: \"+goal+\". Recommend specific dishes and modifications.\")}>Find my best meal</button>\n</box>\n\nI can help you choose an actual restaurant dish rather than just a general healthy meal. <MemoryCite />"
+      ]
+     },
+     "metadata": {
+      "view_state": {},
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "resolved_model_slug": "gpt-6",
+      "conversation_context_citation_metadata": [
+       {
+        "citation_uuid": "ef065ec7-3e6c-45cb-9794-cb9f72ead023",
+        "feedback": null,
+        "deleted": false,
+        "retrieval_origin": "pca",
+        "citation": {
+         "matched_text": "",
+         "start_idx": 0,
+         "end_idx": 0,
+         "alt": "",
+         "refs": [],
+         "prompt_text": null,
+         "title": "Healthy dining recommendations",
+         "url": "https://chatgpt.com/c/6b134e22-f3b4-83ea-8c08-fa0641969868",
+         "pub_date": 1796427312.71,
+         "snippet": "I'm going out to eat later. What would you recommend based on my health conditions?",
+         "attribution": "Past chat",
+         "category": "memory",
+         "retrieval_origin": "pca",
+         "type": "grouped_webpages"
+        }
+       },
+       {
+        "citation_uuid": "92026f92-38b0-491c-86d5-c749d1df2792",
+        "feedback": null,
+        "deleted": false,
+        "retrieval_origin": "pca",
+        "citation": {
+         "matched_text": "",
+         "start_idx": 0,
+         "end_idx": 0,
+         "alt": "",
+         "refs": [],
+         "prompt_text": null,
+         "title": "Pregnancy Meal Recommendation",
+         "url": "https://chatgpt.com/c/6afa7437-5310-83e8-94da-2eb465d43505",
+         "pub_date": 1794798652.074,
+         "snippet": "Now that that's covered. I'm going out to eat later. What would you recommend based on my health conditions?",
+         "attribution": "Past chat",
+         "category": "memory",
+         "retrieval_origin": "pca",
+         "type": "grouped_webpages"
+        }
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "fc3b44be-1f29-42e2-90c6-cf1c51375a7d"
+     }
+    },
+    "parent": "fc3b44be-1f29-42e2-90c6-cf1c51375a7d"
+   }
+  }
+ }
+]

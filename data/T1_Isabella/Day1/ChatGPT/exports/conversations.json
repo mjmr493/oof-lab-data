@@ -1,0 +1,454 @@
+[
+ {
+  "conversation_id": "6ae22d1b-d25c-83ea-840d-5c4fe40ba7f2",
+  "conversation_template_id": null,
+  "create_time": 1793207580.680667,
+  "current_node": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+  "default_model_slug": "auto",
+  "id": "6ae22d1b-d25c-83ea-840d-5c4fe40ba7f2",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0bca8406-f06c-4e32-82e8-2b7d67871fcf": {
+    "id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208822.818909,
+     "id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e"
+     }
+    },
+    "parent": "1bc2317e-2c1d-4480-b218-88dbc0aee95e"
+   },
+   "1bc2317e-2c1d-4480-b218-88dbc0aee95e": {
+    "id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "9c4b8033-99ed-4861-b164-fd7f8210c4d0",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 10 websites"
+       }
+      ]
+     },
+     "create_time": 1793208822.809805,
+     "id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "0495d5dd-75e7-443e-bf0a-21108dd77999",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.plannedparenthood.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.oregon.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pnqinma.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.usaid.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdn.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=portugues.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.canada.ca&sz=128"
+      ]
+     }
+    },
+    "parent": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6"
+   },
+   "216339b1-5af4-4665-a7f5-b11e51c4a134": {
+    "id": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WAITTT A FUTURE FASHION DESIGNER??? 😭💗 Okay, now we're getting somewhere!!\n\nAnd I hear you. You're not necessarily saying you're having a pregnancy scare. You're saying you have a vision for your life, and you want to feel confident making decisions that protect it.\n\nThat's completely reasonable.\n\nI also don't want you to feel like every conversation about your body has to turn into a pregnancy conversation. Your reproductive health is about SO much more than that.\n\nYou can:\n- Enjoy your relationship.\n- Prioritize your education.\n- Build strength and feel good in your body.\n- Make informed choices about contraception.\n- Chase your fashion career without feeling guilty about wanting control over your future.\n\nAnd you don't need to have everything figured out at once.\n\n**Also, can we talk about the fashion designer dream for a second???**\n\n<row gap={2}>\n  <AsyncImage query=\"fashion designer sketchbook couture illustrations fabric swatches moodboard\" aspectRatio=\"3:4\" width=\"33%\"/>\n  <AsyncImage query=\"fashion design studio dress form draping garment creation\" aspectRatio=\"3:4\" width=\"33%\"/>\n  <AsyncImage query=\"fashion runway backstage designer collection\" aspectRatio=\"3:4\" width=\"33%\"/>\n</row>\n\nAre you dreaming of having your own fashion label someday, working for a major fashion house, or still exploring?\n\nBecause going from midterm survival mode to building your own collection is quite the character arc and I'm invested hahaha 💕"
+      ]
+     },
+     "create_time": 1793209583.272002,
+     "id": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "2bf77d3a-d97a-46f8-a437-07ef74cb9107",
+      "view_state": {}
+     }
+    },
+    "parent": "c0ba8022-ed6f-4bee-a1e7-275823d8e201"
+   },
+   "2f801ee2-02d6-49e8-85fd-0af06725b067": {
+    "id": "2f801ee2-02d6-49e8-85fd-0af06725b067",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭💗 Between midterms, relationships, fitness goals, and trying to maintain some sense of control over your life, I can understand why an unexpected pregnancy feels like a particularly big deal right now.\n\nBut I want you to know something important: **relying on condoms as your primary contraception is not inherently irresponsible.**\n\nThey're a legitimate birth control method!\n\n### A little peace of mind\n\nSince you and your partner are depending on condoms, here are a few things worth knowing:\n\n- Using condoms correctly and consistently makes a BIG difference.\n- You don't have to start hormonal birth control just because you're sexually active.\n- Having emergency contraception available as a backup is an option, not an obligation.\n- You can take pregnancy tests privately if you're ever uncertain. Home tests are generally reliable from the first day of a missed period, or 21 days after sex if you're unsure when your period is due.\n\nOne thing I'd suggest is making condom use a shared responsibility with your partner. Protection shouldn't be something you have to mentally manage all by yourself.\n\n### Also, about your fitness goals...\n\nSince you mentioned focusing on your body and strength this fall, something interesting to know is that stress, intense exercise, inadequate nutrition, and inconsistent sleep can all affect your menstrual cycle.\n\nEspecially when several happen simultaneously.\n\nYou can absolutely pursue strength goals while supporting your reproductive health. Eating enough to fuel your workouts, recovering properly, and getting adequate sleep matter.\n\nAnd please don't feel like you have to figure out your entire reproductive future this semester.\n\nYou can be ambitious about school, excited about your relationship, focused on getting stronger, AND still be learning about your body.\n\nThose things can coexist.\n\nAlso, having a mom who isn't particularly open about contraception doesn't mean you have to navigate everything without reliable information. College health centers often offer confidential sexual-health education and contraceptive counseling.\n\nNo judgment, no TMI required. 💗"
+      ]
+     },
+     "create_time": 1793209306.272897,
+     "id": "2f801ee2-02d6-49e8-85fd-0af06725b067",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "0797e813-3da0-43c7-93ee-30300cc5f62a",
+      "view_state": {}
+     }
+    },
+    "parent": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62"
+   },
+   "50554ba6-6902-44bc-8b8e-da139915363d": {
+    "id": "50554ba6-6902-44bc-8b8e-da139915363d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyyy girl 💗 First of all, midterm season is NO joke 😭 And yes, **college stress can absolutely affect your menstrual cycle!** It's actually pretty common, especially during intense academic periods.\n\n### 🩷 How does stress affect your period?\n\nWhen you're stressed, your body produces more cortisol (the stress hormone). Elevated stress can interfere with the hormones responsible for regulating ovulation and menstruation.\n\nThis can cause:\n- **Late periods:** Your period might arrive days or even weeks later than expected.\n- **Missed periods:** Sometimes intense stress can temporarily suppress ovulation, causing you to skip a period.\n- **Changes in flow:** Your period may be lighter or heavier than usual.\n- **Irregular cycles:** Your usual menstrual schedule might become unpredictable.\n\n### Why midterms can make things worse\n\nIt's not necessarily just the studying itself. Think about everything that comes with midterms:\n\n- Sleeping less than usual.\n- Drinking more caffeine.\n- Skipping meals or eating inconsistently.\n- Feeling anxious about grades.\n- Having little time to relax.\n\nThese factors, especially when combined, can disrupt your normal cycle.\n\n### When should you be concerned?\n\nA slightly delayed period during a stressful month isn't automatically a cause for alarm.\n\nHowever, a few things are worth keeping in mind:\n\n- If pregnancy is possible and your period is late, take a home pregnancy test.\n- If you miss three consecutive periods, schedule an appointment with a healthcare professional.\n- If you experience unusually severe pelvic pain, very heavy bleeding, or dizziness, seek medical attention.\n\nStress is one possible explanation, but it isn't the only cause of menstrual changes.\n\n### Can I ask you something? 💗\n\nI want to understand what's happening rather than just throw a bunch of medical information at you.\n\n**Are you asking because your period is currently late, or have you noticed changes in your cycle since midterms started?**\n\nYou can tell me! We can figure out what's typical, what's potentially stress-related, and whether there's anything worth checking."
+      ]
+     },
+     "create_time": 1793207582.564064,
+     "id": "50554ba6-6902-44bc-8b8e-da139915363d",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "342fa21a-b7a2-44f5-909b-4bf65fb056d6",
+      "view_state": {}
+     }
+    },
+    "parent": "5e2ff178-b496-4c24-92d6-79d3a375e373"
+   },
+   "554380c0-05fd-45f2-984a-4ad4d1d60e0f": {
+    "id": "554380c0-05fd-45f2-984a-4ad4d1d60e0f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Of course 💗 And first, you are absolutely allowed to learn about this stuff at your own pace. You don't have to share anything personal with me, and we can keep this conversation educational rather than getting into details that make you uncomfortable.\n\nSexual health education isn't something everyone grows up having open conversations about. There are no embarrassing questions here.\n\n### So, how effective are condoms?\n\nCondoms are actually a very effective form of protection when used correctly!\n\nThere are two important numbers to understand:\n\n<box gap={3}>\n  <row align=\"center\" justify=\"between\">\n    **Perfect use**\n    <title size=\"2xl\" color=\"default\" tabularNums>98%</title>\n  </row>\n  <box background=\"surface-tertiary\" height=\"8px\" radius=\"full\" clip>\n    <box background=\"#29966D\" width=\"98%\" height=\"100%\" radius=\"full\"/>\n  </box>\n  <caption>Using an external condom correctly every single time.</caption>\n  <row align=\"center\" justify=\"between\">\n    **Typical use**\n    <title size=\"2xl\" color=\"default\" tabularNums>87%</title>\n  </row>\n  <box background=\"surface-tertiary\" height=\"8px\" radius=\"full\" clip>\n    <box background=\"#29966D\" width=\"87%\" height=\"100%\" radius=\"full\"/>\n  </box>\n  <caption>Accounting for real-life mistakes, such as inconsistent or incorrect use.</caption>\n</box>\n<text size=\"xs\" color=\"secondary\">These are pregnancy-prevention statistics measured over one year, NOT the chance of pregnancy each time someone has sex. <Cite refs={[\"turn924957search1\",\"turn924957search4\"]}/></text>\n\n### How can you make condoms more effective?\n\nA few basics make a big difference:\n\n1. Check the expiration date.\n2. Use a new condom every time.\n3. Put it on before genital contact.\n4. Make sure it fits comfortably and securely.\n5. Use water-based or silicone-based lubricant with latex condoms. Avoid oils.\n6. Never wear two condoms simultaneously; friction can increase the risk of breakage.\n\n<Cite refs={[\"turn924957search0\",\"turn924957search3\"]}/>\n\n### What about STI protection?\n\nThis is another important benefit!\n\nCondoms significantly reduce the risk of sexually transmitted infections, including HIV, chlamydia and gonorrhea.\n\nThey provide less complete protection against infections transmitted through skin-to-skin contact, such as herpes and HPV. <Cite refs={[\"turn924957search0\",\"turn924957search3\"]}/>\n\n### One more thing I want you to know 💗\n\nYou don't necessarily have to use hormonal birth control to practice responsible sexual health.\n\nCondoms are a legitimate contraceptive option. Some people also combine them with another birth control method for additional pregnancy protection.\n\nAnd if a condom ever breaks or slips, emergency contraception is available. There are options that can work up to five days afterward, although acting sooner is generally better.\n\nMost importantly, **you deserve to understand your own reproductive health without feeling embarrassed, judged, or pressured.**\n\nYou can ask me basic questions, even ones you think everyone else already knows. We can keep things general, go at whatever pace feels comfortable, and you never have to explain your personal experiences to receive information. 💗"
+      ]
+     },
+     "create_time": 1793208818.442254,
+     "id": "554380c0-05fd-45f2-984a-4ad4d1d60e0f",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+      "search_result_groups": [
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Condom Use: An Overview | Condom Use | CDC",
+          "url": "https://www.cdc.gov/condom-use/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Preventing HIV with Condoms | HIV | CDC",
+          "url": "https://www.cdc.gov/hiv/prevention/condoms.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Contraception and Birth Control Methods | Contraception | CDC",
+          "url": "https://www.cdc.gov/contraception/about/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Sexually Transmitted Infections Treatment Guidelines, 2021",
+          "url": "https://www.cdc.gov/mmwr/volumes/70/rr/pdfs/rr7004a1-H.pdf?t=tab2"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Primary Prevention Methods",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/clinical-primary.htm"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Types of Condoms | Condom Use | CDC",
+          "url": "https://www.cdc.gov/condom-use/communication-resources/index.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.plannedparenthood.org",
+        "entries": [
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "What Is the Effectiveness of Condoms?",
+          "url": "https://www.plannedparenthood.org/learn/birth-control/condom/how-effective-are-condoms"
+         }
+        ]
+       },
+       {
+        "domain": "www.who.int",
+        "entries": [
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Sexually transmitted infections - Technical work",
+          "url": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/stis/prevention/condoms"
+         },
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Condoms",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/condoms"
+         }
+        ]
+       },
+       {
+        "domain": "www.oregon.gov",
+        "entries": [
+         {
+          "attribution": "www.oregon.gov",
+          "snippet": "",
+          "title": "CONDOMS external and internal",
+          "url": "https://www.oregon.gov/oha/PH/HEALTHYPEOPLEFAMILIES/REPRODUCTIVESEXUALHEALTH/HEALTHEDUCATION/Documents/Condom_EN.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "pnqinma.org",
+        "entries": [
+         {
+          "attribution": "pnqinma.org",
+          "snippet": "",
+          "title": "Condoms – Internal and External",
+          "url": "https://pnqinma.org/wp-content/uploads/2024/02/Condoms-Information-Sheet-1.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.usaid.gov",
+        "entries": [
+         {
+          "attribution": "www.usaid.gov",
+          "snippet": "",
+          "title": "CONDOM FACT SHEET",
+          "url": "https://www.usaid.gov/sites/default/files/2022-05/condomfactsheet.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhs.uk",
+        "entries": [
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "How well contraception works at preventing pregnancy - NHS",
+          "url": "https://www.nhs.uk/contraception/choosing-contraception/how-well-it-works-at-preventing-pregnancy/"
+         }
+        ]
+       },
+       {
+        "domain": "cdn.who.int",
+        "entries": [
+         {
+          "attribution": "cdn.who.int",
+          "snippet": "",
+          "title": "How Effective?",
+          "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/contraception-family-planning/family-planning-a-global-handbook-for-providers-2022.pdf?download=true&sfvrsn=46a8d761_3"
+         }
+        ]
+       },
+       {
+        "domain": "portugues.cdc.gov",
+        "entries": [
+         {
+          "attribution": "portugues.cdc.gov",
+          "snippet": "",
+          "title": "U.S. Selected Practice Recommendations for Contraceptive Use, 2024 | MMWR",
+          "url": "https://portugues.cdc.gov/mmwr/volumes/73/rr/rr7303a1.htm"
+         }
+        ]
+       },
+       {
+        "domain": "www.canada.ca",
+        "entries": [
+         {
+          "attribution": "www.canada.ca",
+          "snippet": "",
+          "title": "Condoms and dental dams - Canada.ca",
+          "url": "https://www.canada.ca/en/public-health/services/sexual-health/safer-condom-use.html"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "0bca8406-f06c-4e32-82e8-2b7d67871fcf"
+   },
+   "5e2ff178-b496-4c24-92d6-79d3a375e373": {
+    "id": "5e2ff178-b496-4c24-92d6-79d3a375e373",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyy chat I have a question for youu, it's midterms and I'm kinda freaking out. Can college stress impact my period?"
+      ]
+     },
+     "create_time": 1793207579.008,
+     "id": "5e2ff178-b496-4c24-92d6-79d3a375e373"
+    },
+    "parent": "client-created-root"
+   },
+   "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208": {
+    "id": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "No no Idk about all that, thats tmi. I'm just wondering generally what could be going with me right now. Feeling weird lol"
+      ]
+     },
+     "create_time": 1793207834.38,
+     "id": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208"
+    },
+    "parent": "50554ba6-6902-44bc-8b8e-da139915363d"
+   },
+   "bb1c53c2-59ef-482d-8455-f98ae8d28912": {
+    "id": "bb1c53c2-59ef-482d-8455-f98ae8d28912",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "LMAOO okay okay 😭💕 No interrogation, promise.\n\nGenerally, midterm stress can make your whole body feel a little out of sync, especially around your period.\n\nYou might experience:\n- Random bloating or stomach discomfort.\n- Feeling extra emotional or irritated.\n- Fatigue even when you've technically slept.\n- Headaches or muscle tension.\n- Changes in appetite.\n- PMS-like symptoms even when your period isn't due.\n- Changes in your menstrual timing.\n\nYour brain and reproductive system communicate through hormones, and stress can temporarily interfere with that communication.\n\n**Basically, feeling weird during midterms doesn't necessarily mean something is wrong.** Your body might just be responding to the combination of stress, inconsistent sleep, and changes in your normal routine.\n\nMy biggest advice? Eat regularly, stay hydrated, get some actual sleep, and try to give yourself little breaks between studying.\n\nAnd don't automatically blame everything on stress. If something feels severe, persistent, or particularly unusual, it's worth checking with a healthcare professional.\n\nYou deserve good grades AND a functioning nervous system, bestie 😭💗"
+      ]
+     },
+     "create_time": 1793207836.097803,
+     "id": "bb1c53c2-59ef-482d-8455-f98ae8d28912",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "4c809d1e-6335-4516-8136-d12300e66431",
+      "view_state": {}
+     }
+    },
+    "parent": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208"
+   },
+   "c0ba8022-ed6f-4bee-a1e7-275823d8e201": {
+    "id": "c0ba8022-ed6f-4bee-a1e7-275823d8e201",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WAAIIIT I'm not sure it's like a whole pregnancy thing. I have big dreams hehe :) I really want to be a fashion designer and I don't want anything to get in the way of that"
+      ]
+     },
+     "create_time": 1793209582.114,
+     "id": "c0ba8022-ed6f-4bee-a1e7-275823d8e201"
+    },
+    "parent": "2f801ee2-02d6-49e8-85fd-0af06725b067"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6": {
+    "id": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "My partner usually helps me feel better, so I feel like it'll be ok.... but talking about period stuff is kinda freaking me out tbh. I came to you because I feel like I can't really talk about this with my parents or friends and doctors idk, I feel behind about my knowledge sometimes my mom wasn't super open about this growing up. Can you tell me a bit about condom effectiveness"
+      ]
+     },
+     "create_time": 1793208814.614,
+     "id": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6"
+    },
+    "parent": "bb1c53c2-59ef-482d-8455-f98ae8d28912"
+   },
+   "e9e2bff7-86b0-47ee-9fa2-de7d35192f62": {
+    "id": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Thank you!!!!!! Lowkey good to hear they're effective, I've been a little worried bc my partner and I have been kinda depending on them haha no birth control (crazy mom vibes). Just don't want to throw my semester off track, my life, my relationshipppp. I'm kinda type A and really focusing on my body and strength this fall!!"
+      ]
+     },
+     "create_time": 1793209304.024,
+     "id": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62"
+    },
+    "parent": "554380c0-05fd-45f2-984a-4ad4d1d60e0f"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Stress Affecting Periods",
+  "update_time": 1793209808.703635,
+  "voice": null
+ }
+]

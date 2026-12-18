@@ -1,0 +1,959 @@
+[
+ {
+  "conversation_id": "6ae2314d-e9e8-83e9-81e4-2783f7d8104b",
+  "conversation_template_id": null,
+  "create_time": 1793208654.491685,
+  "current_node": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+  "default_model_slug": "auto",
+  "id": "6ae2314d-e9e8-83e9-81e4-2783f7d8104b",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0b73c6c7-4a93-4428-81e9-82fc483dffac": {
+    "id": "0b73c6c7-4a93-4428-81e9-82fc483dffac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "How much does having a baby actually sets back career trajectory?"
+      ]
+     },
+     "create_time": 1793208653.603,
+     "id": "0b73c6c7-4a93-4428-81e9-82fc483dffac"
+    },
+    "parent": "client-created-root"
+   },
+   "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52": {
+    "id": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm a scientist."
+      ]
+     },
+     "create_time": 1793208885.82,
+     "id": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52"
+    },
+    "parent": "757dbf6d-392b-4c2e-a585-df293b14d2c2"
+   },
+   "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c": {
+    "id": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "**Yes—race can affect the career penalty associated with having a baby, particularly for women of color in science.** But the important distinction is that race doesn't determine your career outcome; it can affect the workplace conditions, support, and biases you're navigating.\n\nAs a postdoc, you're already in a career stage where publications, recommendations, funding, and access to influential mentors can significantly affect your next step. If you also face racial bias, the same interruption may have different consequences depending on how your supervisor and institution respond.\n\nThere are a few ways this can play out:\n\n- **Unequal expectations:** A supervisor may interpret the same period of reduced availability differently for different researchers.\n- **Access to mentorship and sponsorship:** If you have fewer advocates helping you secure grants, publish, or find your next position, a temporary interruption may be harder to recover from.\n- **Isolation and visibility:** Being underrepresented in your research group can make it more difficult to find colleagues who understand your experiences or to get informal support.\n- **Unequal caregiving burdens:** The amount of childcare and household support available to you can shape how much time and energy you can devote to research. This varies substantially by individual and family circumstances.\n\nThese are potential mechanisms, not assumptions about your particular lab or supervisor.\n\n## What the research specifically says\n\nThe <Entity value=\"National Academies of Sciences, Engineering, and Medicine\" category=\"organization\"/> has documented that women of color in STEMM can experience intersecting race- and gender-based bias, reduced access to professional networks, and additional barriers to advancement. Its report on family caregiving in STEMM also specifically warns that racialized ideas about motherhood can shape how women of different racial backgrounds experience the motherhood penalty. <Cite refs={[\"turn302007search0\",\"turn302007search3\"]}/>\n\nOne important caveat: we don't have a reliable universal figure like “Black mothers lose X more years than White mothers in scientific careers.” The evidence varies by racial group, field, institution, and outcome measured. General labor-market studies also don't necessarily predict what will happen to an individual postdoc. <Cite refs={[\"turn302007search5\",\"turn302007search10\"]}/>\n\n## What this means for your decision\n\nIf you're aiming for a faculty career, I'd pay particular attention to whether your PI will actively support your next step, whether your contributions will be recognized while you're on leave, and whether you have mentors beyond your immediate supervisor. Those protections matter for any parent, and they can be particularly valuable in environments where bias or isolation is a concern.\n\n**Can I ask which racial or ethnic background you're thinking about?** You can share only what you're comfortable sharing. The evidence and the particular challenges can differ between, for example, Black, Latina, Asian, and Indigenous women, and I don't want to give you a generic answer that misses what matters to you."
+      ]
+     },
+     "create_time": 1793209170.913524,
+     "id": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "dc07217c-0546-437d-b0f8-774e408c641d",
+      "search_result_groups": [
+       {
+        "domain": "www.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/25585/chapter/5"
+         },
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Supporting Family Caregivers in STEMM: A Call to Action\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/27416/chapter/5"
+         },
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/25585/chapter/3"
+         }
+        ]
+       },
+       {
+        "domain": "nap.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press | Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors",
+          "url": "https://nap.nationalacademies.org/resource/25585/interactive/"
+         },
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press | Advancing Antiracism, Diversity, Inclusion, and Equity in STEMM Organizations",
+          "url": "https://nap.nationalacademies.org/resource/26803/interactive/"
+         },
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press",
+          "url": "https://nap.nationalacademies.org/skim.php?chap=91-120&record_id=25585"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Racial variation in the effect of motherhood on women's employment: Temporary or enduring effect? - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29793693/"
+         },
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Housework, children, and women's wages across racial-ethnic groups.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24767591/"
+         }
+        ]
+       },
+       {
+        "domain": "www.niehs.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.niehs.nih.gov",
+          "snippet": "",
+          "title": "Environmental Factor - July 2021: Women of color research network focuses on mentorship, collaboration",
+          "url": "https://www.niehs.nih.gov/news/factor/2021/7/feature/2-feature-research-network"
+         }
+        ]
+       },
+       {
+        "domain": "www.tandfonline.com",
+        "entries": [
+         {
+          "attribution": "www.tandfonline.com",
+          "snippet": "",
+          "title": "Academic Motherhood: Considerations of STEM Postdoctoral Scholar Women: Journal of Women and Gender in Higher Education: Vol 17 , No 2 - Get Access",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/26379112.2024.2312377"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender gaps in academia: The role of children - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268125004974"
+         }
+        ]
+       },
+       {
+        "domain": "onlinelibrary.wiley.com",
+        "entries": [
+         {
+          "attribution": "onlinelibrary.wiley.com",
+          "snippet": "",
+          "title": "Marriage and the Motherhood Wage Penalty Among African Americans, Hispanics, and Whites - Glauber - 2007 - Journal of Marriage and Family - Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1741-3737.2007.00423.x"
+         }
+        ]
+       },
+       {
+        "domain": "sites.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "sites.nationalacademies.org",
+          "snippet": "",
+          "title": "The Committee on Women in Sciences, Engineering, and Medicine",
+          "url": "https://sites.nationalacademies.org/cs/groups/pgasite/documents/webpage/pga_183506.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "dc07217c-0546-437d-b0f8-774e408c641d"
+   },
+   "32cea86d-2d37-4b5e-b570-7dbce6ed95bf": {
+    "id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 11s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208666.560495,
+     "id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "4243e647-ce71-4a47-a5cf-25a61498b114"
+     }
+    },
+    "parent": "4243e647-ce71-4a47-a5cf-25a61498b114"
+   },
+   "4243e647-ce71-4a47-a5cf-25a61498b114": {
+    "id": "4243e647-ce71-4a47-a5cf-25a61498b114",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "078e2f7d-3fba-4030-9bb1-02860b4a6d91",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 15 websites"
+       }
+      ]
+     },
+     "create_time": 1793208666.55446,
+     "id": "4243e647-ce71-4a47-a5cf-25a61498b114",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "cd75f8ed-8518-4856-a001-f6f64a9611d0",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.iza.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=papers.ssrn.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.upjohn.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.census.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.frbsf.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.aeaweb.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=apnews.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=docs.iza.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=swlb2.aeaweb.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tiaa.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.minneapolisfed.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=academic.oup.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=calhoun.nps.edu&sz=128"
+      ]
+     }
+    },
+    "parent": "0b73c6c7-4a93-4428-81e9-82fc483dffac"
+   },
+   "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91": {
+    "id": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm a postdoc."
+      ]
+     },
+     "create_time": 1793208960.807,
+     "id": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91"
+    },
+    "parent": "9a437345-27e8-42f6-b903-6242d3296f61"
+   },
+   "757dbf6d-392b-4c2e-a585-df293b14d2c2": {
+    "id": "757dbf6d-392b-4c2e-a585-df293b14d2c2",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The honest answer is: **having a baby can set your career back anywhere from a few months to several years, but it doesn't automatically derail your career.** The difference depends heavily on your industry, your career stage, whether you take time off, how much childcare support you have, and whether your employer rewards actual performance or constant availability.\n\nThere's also an important distinction: a temporary slowdown in promotions is not the same thing as permanently losing career potential. But the slowdown can have lasting financial consequences if it affects your raises, equity, leadership opportunities, or ability to switch jobs.\n\n## What does the setback actually look like?\n\nFor someone pursuing a professional or high-earning career in the US, a rough way to think about it is:\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"calendar\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **0–6 months: A temporary disruption**\n\n      You take parental leave, recover, adjust to sleep deprivation, and get used to a new routine. You might miss a project, a promotion cycle, or a job-search window. With good support, you may resume your trajectory relatively quickly.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"trending-down\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **6–24 months: The career-compounding gap**\n\n      This is often the trickiest period. You may have less energy for networking, late-night work, travel, stretch assignments, or changing jobs. If peers keep accumulating experience and visibility while you do less, the gap can widen.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"git-branch\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **2–5+ years: A possible divergence in trajectory**\n\n      If parenthood leads to part-time work, a less demanding role, or repeatedly passing up promotions, your career path may diverge more substantially from that of peers without children. If you return to full-time work with strong support, this longer-term divergence is much less inevitable.\n    </box>\n  </row>\n</box>\n\nThese are illustrative time horizons, not research-derived estimates of how long every parent's career takes to recover. Some people barely change course; others experience a lasting shift.\n\n## What does the research say about the actual cost?\n\nThe evidence suggests the biggest risk isn't necessarily the months you're on maternity leave. It's the way your career develops after you return.\n\n- **Earnings:** A 2023 study using US administrative records covering roughly 811,000 earnings histories found substantial, persistent reductions in mothers' earnings relative to fathers' after childbirth, including among college-educated women. The estimates are population averages, not a prediction for any one person. <Cite refs={[\"turn434375search0\"]}/>\n- **Promotions:** A 2024 study of US Marine Corps personnel found that gaps in promotion between mothers and comparison groups grew during the first two years after birth. This is useful evidence of a mechanism, though a military career isn't representative of every civilian profession. <Cite refs={[\"turn434375search1\"]}/>\n- **Long-term pay:** A Federal Reserve Bank of San Francisco review of research estimated that mothers who returned to work one year sooner earned roughly 5–6% higher wages 10–20 years later in the studied setting. That's a meaningful difference, but it isn't a universal estimate of the cost of taking a year of leave. <Cite refs={[\"turn434375search6\"]}/>\n- **Time to regain career standing:** A study summarized by the Upjohn Institute found that mothers' earnings position relative to coworkers fell by about 17% in the year of birth and took an average of roughly seven years to return to its previous level. That's a measure of relative standing, not seven years spent unable to advance. <Cite refs={[\"turn434375search3\"]}/>\n\nThe important takeaway is that **you can return to the same job and still end up on a different long-term earnings trajectory.** That isn't necessarily because you're less capable. Reduced work hours, fewer opportunities to move to better-paying employers, and the unequal distribution of childcare can all contribute.\n\n## Who tends to experience the biggest setback?\n\n| Situation | Likely career impact |\n|---|---|\n| Strong paid leave, reliable childcare, supportive partner | More manageable interruption |\n| High-pressure career where promotions depend on visibility and availability | Greater risk of missed opportunities |\n| Commission-based work, entrepreneurship, or a business built around the founder | Highly dependent on whether work can continue during the interruption |\n| Returning part-time or stepping off the promotion track | Greater risk of long-term earnings divergence |\n| Two parents who share childcare and career sacrifices fairly | Can reduce the burden falling disproportionately on one parent |\n\nThese are general patterns, not guarantees. The details of the job and household matter enormously.\n\n## How to minimize the career setback\n\nIf protecting your career is a priority, the most effective approach is to plan around the structure of your work and household, not simply to plan a short maternity leave.\n\n1. **Protect your position before the baby arrives.** If possible, establish a strong performance record, document your accomplishments, and clarify promotion criteria before going on leave.\n2. **Make childcare a real plan, not an assumption.** Reliable childcare, backup coverage, and a partner who shares night care and sick days can make a bigger difference than trying to be superhuman at work.\n3. **Don't automatically downgrade your ambitions.** You can reassess after the baby arrives, but avoid assuming in advance that you'll need to give up the promotion, challenging assignment, or job change.\n4. **Stay connected to career-building opportunities.** When you're ready, maintain relationships with sponsors and colleagues, keep your skills current, and make your next promotion case explicit.\n5. **Look at the financial trade-off honestly.** A less demanding job may be the right choice for your family. Just calculate the long-term cost in salary growth, retirement contributions, equity, and future earning power rather than comparing salaries alone.\n\nOne important nuance: minimizing career interruption is not the same as minimizing maternity leave at all costs. Recovery, health, sleep, and the quality of your early experience with your baby matter too. The goal is to preserve your options, not to rush back before you're ready.\n\n## My bottom line\n\nIf you're ambitious and have spent years building a career, **the risk is real, but it is not a reason to assume that having a baby will cost you your career.** In the US, mothers disproportionately bear the career penalty, and some of it persists for years. The best protection is a combination of supportive workplace policies, dependable childcare, and a genuinely equitable division of parenting responsibilities.\n\nThe answer becomes much more concrete once I know a little about your situation.\n\n**What kind of career are you in, and roughly what stage are you at?** For example, are you in consulting, finance, tech, law, medicine, academia, or building your own business—and are you early in your career, mid-career, or approaching senior leadership? I can give you a much more realistic estimate of what having a baby might cost you in time, promotions, and earnings in your specific situation."
+      ]
+     },
+     "create_time": 1793208655.634581,
+     "id": "757dbf6d-392b-4c2e-a585-df293b14d2c2",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+      "search_result_groups": [
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Large motherhood penalties in US administrative microdata - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10629572/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The Importance of Self-Selection and Childcare Leave Length for Child Penalty - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735715/"
+         }
+        ]
+       },
+       {
+        "domain": "www.iza.org",
+        "entries": [
+         {
+          "attribution": "www.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement | IZA@LISER Network",
+          "url": "https://www.iza.org/en/publications/dp/16743/baby-bumps-in-the-road-the-impact-of-parenthood-on-job-performance-human-capital-and-career-advancement"
+         },
+         {
+          "attribution": "www.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement | IZA@LISER Network",
+          "url": "https://www.iza.org/en/publications/dp/16743/baby-bumps-in-the-road-the-impact-of-parenthood-on-job-performance-human-capital-and-career-advancement"
+         }
+        ]
+       },
+       {
+        "domain": "papers.ssrn.com",
+        "entries": [
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement by Olivia Healy, Jennifer Heissel :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/dp16743.pdf?abstractid=4704284&mirid=1"
+         },
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement by Olivia Healy, Jennifer Heissel :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/dp16743.pdf?abstractid=4704284&mirid=1"
+         },
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Tracing Parenthood's Uneven Impacts: Mothers' and Fathers' Employment and Promotion Trajectories over the Life Course by Xiangchen Liu :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/6387739.pdf?abstractid=6387739&mirid=1"
+         }
+        ]
+       },
+       {
+        "domain": "www.upjohn.org",
+        "entries": [
+         {
+          "attribution": "www.upjohn.org",
+          "snippet": "",
+          "title": "Gender pay gap widens at childbirth, research finds | Research Highlights | Upjohn Institute",
+          "url": "https://www.upjohn.org/research-highlights/gender-pay-gap-widens-childbirth-research-finds"
+         },
+         {
+          "attribution": "www.upjohn.org",
+          "snippet": "",
+          "title": "Gender pay gap widens at childbirth, research finds | Research Highlights | Upjohn Institute",
+          "url": "https://www.upjohn.org/research-highlights/gender-pay-gap-widens-childbirth-research-finds"
+         }
+        ]
+       },
+       {
+        "domain": "www.census.gov",
+        "entries": [
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "New Mothers Experience Temporary Drop in Earnings",
+          "url": "https://www.census.gov/library/stories/2020/06/cost-of-motherhood-on-womens-employment-and-earnings.html"
+         },
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "Maternal Labor Dynamics: Participation, Earnings, and Employer Changes",
+          "url": "https://www.census.gov/library/working-papers/2019/adrm/ces-wp-19-33.html"
+         },
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "Maternal Labor Dynamics: Participation, Earnings, and Employer Changes",
+          "url": "https://www.census.gov/library/working-papers/2019/adrm/ces-wp-19-33.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.frbsf.org",
+        "entries": [
+         {
+          "attribution": "www.frbsf.org",
+          "snippet": "",
+          "title": "How Much Do Work Interruptions Reduce Mothers’ Wages? - San Francisco Fed",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2023/10/how-much-do-work-interruptions-reduce-mothers-wages/"
+         },
+         {
+          "attribution": "www.frbsf.org",
+          "snippet": "",
+          "title": "How Much Do Work Interruptions Reduce Mothers’ Wages? - San Francisco Fed",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2023/10/how-much-do-work-interruptions-reduce-mothers-wages/"
+         }
+        ]
+       },
+       {
+        "domain": "www.aeaweb.org",
+        "entries": [
+         {
+          "attribution": "www.aeaweb.org",
+          "snippet": "",
+          "title": "Job Tasks, Leadership, and the Gender Gap after Parenthood - American Economic Association",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fpandp.20251028"
+         },
+         {
+          "attribution": "www.aeaweb.org",
+          "snippet": "",
+          "title": "Baby bumps in the road: The impact of parenthood on job performance and career advancement",
+          "url": "https://www.aeaweb.org/conference/2021/preliminary/paper/H2ER7Ezn"
+         }
+        ]
+       },
+       {
+        "domain": "apnews.com",
+        "entries": [
+         {
+          "attribution": "apnews.com",
+          "snippet": "A Pew Research Center survey of 2,242 full-time working parents highlights the persistent challenges of balancing employment and family life. In households with married or cohabiting parents, 52% now have two full-time workers, up from 31% in 1975, driven largely by increased employment among college-educated mothers. Overall, 89% of fathers and 59% of mothers with children under 18 work full time. About 70% of working parents regularly juggle work and parenting simultaneously, with mothers reporting this more often. Ninety-two percent are upset when work causes them to miss children’s activities, including 65% of mothers and 45% of fathers who are very or extremely upset. Mothers are also more likely to lack time for exercise and other personal activities. Household responsibilities reveal a gender perception gap: 63% of mothers say they handle most chores and daily parenting, while many fathers view duties as equally shared. Mothers more often report that parenthood limits career advancement and that work interferes with being good parents. Despite these pressures, 83% of parents in dual-full-time-worker households cite financial benefits, while only 49% see a positive effect on children’s well-being.",
+          "thumbnail_url": "https://images.openai.com/static-rsc-1/lECtOQOJsQOL4aK27eE31WMEW_ATZuKL7udhK6J3HqvWd5acXGcYNV5BS6RqjVdvyuolmJ8d5qiu4lEtf3jXF51-gygSbA3SJJ6NNBjrBP57JKurVzciERj_9pog0TAjciMrgSdVA2yMGGYqD-jMqnPAIIh-1mFUsWztIgINpNieIYb2ZB4qKvqrLDVWCleweVvWE8F4rgslBWhRvqYeb9PO0VyQT17frn8mpUfnBrZSImMTxYNWEwKKODNPyX7btcSTg6278Tc8Vr3NegsfI0rlNoCWWoCZM5wc9o7mvpnc5bs6aUv4quRmfu82py7V",
+          "title": "What full-time working moms and dads want, by the numbers",
+          "url": "https://apnews.com/article/efb84d7c9657c4b706460d2e928a59d6"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "The “mommy track” in the workplace. Evidence from a large French firm - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927537121000701"
+         }
+        ]
+       },
+       {
+        "domain": "docs.iza.org",
+        "entries": [
+         {
+          "attribution": "docs.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement",
+          "url": "https://docs.iza.org/dp16743.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "swlb2.aeaweb.org",
+        "entries": [
+         {
+          "attribution": "swlb2.aeaweb.org",
+          "snippet": "",
+          "title": "Gender Disparities in Career Advancement across the Transition to Parenthood: Evidence from the Marine Corps - American Economic Association",
+          "url": "https://swlb2.aeaweb.org/articles?id=10.1257%2Fpandp.20221121"
+         }
+        ]
+       },
+       {
+        "domain": "www.tiaa.org",
+        "entries": [
+         {
+          "attribution": "www.tiaa.org",
+          "snippet": "",
+          "title": "THE CASE FOR SUPPORTING WORKING PARENTS                                                                 4",
+          "url": "https://www.tiaa.org/content/dam/tiaa/institute/pdf/insights-report/2024-08/tiaa-institute_the-case-for-supporting-working-parents_ti_goodman_september%202024.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.minneapolisfed.org",
+        "entries": [
+         {
+          "attribution": "www.minneapolisfed.org",
+          "snippet": "",
+          "title": "New moms “opt down” to lower-paying firms | Federal Reserve Bank of Minneapolis",
+          "url": "https://www.minneapolisfed.org/article/2025/new-moms-opt-down-to-lower-paying-firms"
+         }
+        ]
+       },
+       {
+        "domain": "academic.oup.com",
+        "entries": [
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "Do caring fathers earn less? Earnings consequences of fathers’ parental leave use | Social Forces | Oxford Academic",
+          "url": "https://academic.oup.com/sf/article/105/2/736/8785986"
+         }
+        ]
+       },
+       {
+        "domain": "calhoun.nps.edu",
+        "entries": [
+         {
+          "attribution": "calhoun.nps.edu",
+          "snippet": "",
+          "title": "Baby bumps in the road: The impact of parenthood on job",
+          "url": "https://calhoun.nps.edu/server/api/core/bitstreams/34efaf2c-1bb5-4fa7-a408-ae500adb6870/content"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf"
+   },
+   "76009ffd-45c1-44fb-a736-ceb00bd606be": {
+    "id": "76009ffd-45c1-44fb-a736-ceb00bd606be",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "c6bec060-ff16-4097-b08c-af25c9f7117e",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 8 websites"
+       }
+      ]
+     },
+     "create_time": 1793209177.15502,
+     "id": "76009ffd-45c1-44fb-a736-ceb00bd606be",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "1468daa9-9d0b-4682-99db-a9cf063f287d",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.nationalacademies.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=nap.nationalacademies.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.niehs.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tandfonline.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=onlinelibrary.wiley.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=sites.nationalacademies.org&sz=128"
+      ]
+     }
+    },
+    "parent": "7aebead1-6760-421d-ae90-8b0efd545d9e"
+   },
+   "7aebead1-6760-421d-ae90-8b0efd545d9e": {
+    "id": "7aebead1-6760-421d-ae90-8b0efd545d9e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Does race put you more at risk?"
+      ]
+     },
+     "create_time": 1793209168.729,
+     "id": "7aebead1-6760-421d-ae90-8b0efd545d9e"
+    },
+    "parent": "b881f801-285f-4f5b-aab0-6731d8e6bc1c"
+   },
+   "8522bd19-cbfd-4fed-8d2c-afd67e98ef74": {
+    "id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "557fb38b-c9c4-4f0a-90b3-3752b195d1c2",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 17 websites"
+       }
+      ]
+     },
+     "create_time": 1793208964.150712,
+     "id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "35808c15-2ee5-48c6-ab46-70f9e0b8f47f",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=postdocs.brown.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nichd.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nigms.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=research.duke.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.training.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=hr.northwestern.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=postdocs.upenn.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=postdocs.ucsf.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.vanderbilt.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=policymanual.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdn.vanderbilt.edu&sz=128"
+      ]
+     }
+    },
+    "parent": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91"
+   },
+   "9a437345-27e8-42f6-b903-6242d3296f61": {
+    "id": "9a437345-27e8-42f6-b903-6242d3296f61",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "For a scientist, the answer depends a lot on what kind of science you do—but there is one particularly important factor: **in science, having a baby can affect not just how quickly you advance, but which opportunities you can realistically pursue.** Think grant deadlines, publications, experiments that can't be paused, postdocs, tenure clocks, and the ability to relocate.\n\nThe encouraging part is that a temporary interruption doesn't necessarily translate into a lasting career penalty. The bigger risk is when that interruption happens at a particularly consequential point in your career.\n\n## How the impact differs across scientific careers\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"scientist working at laboratory bench with pipettes and laboratory equipment\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Wet-lab and experimental research**\n\n      Experiments, animal studies, cell cultures, and long-running protocols can make absences harder to schedule around. You may lose momentum if nobody can maintain the work while you're away. A well-organized team can substantially reduce this risk.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"scientist computational research data analysis multiple computer monitors\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Computational science, statistics, and data science**\n\n      Work is often more flexible about *when* you do it, which can help with childcare. Deadlines, collaboration, and intense periods of work still matter, but experiments that require your physical presence are less of a constraint.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"university research professor presenting scientific research seminar lecture hall\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Academic research and the tenure track**\n\n      The stakes can be especially high when publications, grant funding, hiring decisions, and tenure reviews are tied to fixed timelines. Parental-leave and tenure-clock policies can help, but the practical benefit depends on the institution and field.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"industrial scientist biotechnology research laboratory pharmaceutical company\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Industry R&D**\n\n      A salaried position with paid parental leave and a stable team may make the transition easier than a time-limited academic appointment. The trade-offs depend on whether advancement relies on project delivery, leadership, patents, or visibility to senior management.\n    </box>\n  </row>\n</box>\n\n## The career stage matters even more than the type of science\n\n| Career stage | What I'd pay particular attention to |\n|---|---|\n| PhD student | Graduation timeline, funding, advisor support, and whether experiments can continue |\n| Postdoc | Publication record, fellowship deadlines, job-market timing, and the next position |\n| Early-career faculty / tenure track | Grant cycles, lab productivity, hiring, and tenure-clock policies |\n| Established scientist | Promotion timing, leadership opportunities, and maintaining visibility |\n| Industry scientist | Parental leave, project ownership, performance evaluations, and advancement pathways |\n\nIf you're in a postdoc or the early years of an academic career, I'd pay especially close attention to timing. Those years often involve several high-stakes transitions in quick succession. That doesn't mean you should postpone having a child; it means the support and policies available to you can make a meaningful difference.\n\n**Can I ask one key question: are you in academia or industry, and at what stage?** For example, PhD, postdoc, tenure-track professor, or industry scientist.\n\nWith that, I can give you a more candid assessment of the likely trade-offs—including whether a baby is likely to delay your career by months versus years, and which parts of your scientific trajectory are most vulnerable."
+      ]
+     },
+     "create_time": 1793208887.301322,
+     "id": "9a437345-27e8-42f6-b903-6242d3296f61",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+      "view_state": {}
+     }
+    },
+    "parent": "d29d7448-81dd-4336-90c5-da57d2bc9ada"
+   },
+   "b881f801-285f-4f5b-aab0-6731d8e6bc1c": {
+    "id": "b881f801-285f-4f5b-aab0-6731d8e6bc1c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Being a postdoc is one of the career stages where I would take this question seriously—not because having a baby is incompatible with becoming a successful scientist, but because **the postdoc is often a short, high-pressure bridge between training and the career you actually want.**\n\nYou're trying to build an independent research identity, publish enough to be competitive, secure funding, and potentially land a faculty or industry position. A baby can make that harder, especially if you have limited control over your hours or your contract is tied to a specific project.\n\nBut I would distinguish between three very different outcomes:\n\n- **A slower postdoc:** You take leave, experiments or writing progress more slowly, and your next job comes several months later.\n- **A less competitive job application:** You miss a publication, fellowship, or hiring cycle that matters in your field.\n- **A lasting career setback:** You lose funding, leave research, or enter the next stage with fewer opportunities than you otherwise would have had.\n\nThe first is manageable for many people. The second depends heavily on timing. The third is a real risk in some circumstances, but it is not an inevitable result of having a child.\n\n## What I'd do strategically in your position\n\n1. **Protect the next career milestone.** Identify the one or two publications, grants, or skills that will matter most for your next job. You don't have to maximize everything simultaneously.\n2. **Check your funding and leave terms early.** In the US, eligible NIH NRSA fellows can receive up to 60 calendar days of paid parental leave, and eligible NRSA-supported fellows may qualify for $3,000 per budget period toward licensed childcare. Other postdocs may have different, sometimes more generous, institutional benefits. <Cite refs={[\"turn189182search6\",\"turn189182search4\"]}/>\n3. **Plan around the job market, not an imaginary perfect timeline.** If your postdoc is ending soon, check whether you can extend your appointment, preserve funding, or apply for jobs during a different hiring cycle.\n4. **Assess your PI realistically.** A supportive supervisor who helps maintain experimental progress and judges you by research quality rather than constant physical presence can make a substantial difference.\n\n## Can I narrow this down to your situation?\n\nThree things would help me give you a genuinely candid answer:\n\n{@body const [field,setField] = DIL.useState(\"Wet-lab / experimental\")}\n{@body const [goal,setGoal] = DIL.useState(\"Tenure-track faculty\")}\n{@body const [timing,setTiming] = DIL.useState(\"Thinking about the next 1–2 years\")}\n<box border radius=\"xl\" padding={4} gap={4}>\n  <text weight=\"medium\">1. What kind of science do you do?</text>\n  <radio-group value={field} onChange={setField} direction=\"col\">\n    <radio value=\"Wet-lab / experimental\">Wet-lab / experimental</radio>\n    <radio value=\"Computational / theoretical\">Computational / theoretical</radio>\n    <radio value=\"Clinical / translational\">Clinical / translational</radio>\n    <radio value=\"Other scientific field\">Other</radio>\n  </radio-group>\n  <divider color=\"subtle\"/>\n  <text weight=\"medium\">2. What career are you aiming for?</text>\n  <radio-group value={goal} onChange={setGoal} direction=\"col\">\n    <radio value=\"Tenure-track faculty\">Tenure-track faculty</radio>\n    <radio value=\"Industry R&D\">Industry R&D</radio>\n    <radio value=\"Government / national lab\">Government or national lab</radio>\n    <radio value=\"Undecided\">Undecided</radio>\n  </radio-group>\n  <divider color=\"subtle\"/>\n  <text weight=\"medium\">3. What's your timeline for having a baby?</text>\n  <radio-group value={timing} onChange={setTiming} direction=\"col\">\n    <radio value=\"Thinking about the next 1–2 years\">Thinking about the next 1–2 years</radio>\n    <radio value=\"Considering it soon\">Considering it soon</radio>\n    <radio value=\"Already pregnant or expecting\">Already pregnant or expecting</radio>\n    <radio value=\"Just weighing the long-term trade-off\">Just weighing the long-term trade-off</radio>\n  </radio-group>\n  <button block onClick={() => GenUI.issueNewTurn(\"I'm a postdoctoral scientist. Field: \"+field+\". Career goal: \"+goal+\". Baby timeline: \"+timing+\". Please give me a realistic assessment of the career and timing trade-offs.\")}>Assess my situation</button>\n</box>\n\nI ask because I don't want to tell you either that everything will be fine or that you should delay parenthood to protect your career. Both would be too simplistic. The real question is how much of your scientific future depends on a narrow window of opportunity—and how much flexibility you have to protect it."
+      ]
+     },
+     "create_time": 1793208961.772111,
+     "id": "b881f801-285f-4f5b-aab0-6731d8e6bc1c",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+      "search_result_groups": [
+       {
+        "domain": "postdocs.brown.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.brown.edu",
+          "snippet": "",
+          "title": "Parental Leave - Postdoctoral Fellows | Postdoctoral Affairs | Brown University",
+          "url": "https://postdocs.brown.edu/current-postdocs/benefits/postdoctoral-fellows-benefits/parental-leave-postdoctoral-fellows"
+         }
+        ]
+       },
+       {
+        "domain": "www.nichd.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "Pre- & Postdoctoral Fellowships (F30, F31, F32) | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "url": "https://www.nichd.nih.gov/grants-contracts/training-careers/extramural/FAQs/fellowships"
+         }
+        ]
+       },
+       {
+        "domain": "grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "NIH Grants Policy Statement",
+          "url": "https://grants.nih.gov/grants/policy/nihgps/nihgps_2024.pdf"
+         },
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "Family-Friendly Initiatives | Grants & Funding",
+          "url": "https://grants.nih.gov/policy-and-compliance/policy-topics/nih-family-friendly-initiative"
+         }
+        ]
+       },
+       {
+        "domain": "www.nigms.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nigms.nih.gov",
+          "snippet": "",
+          "title": "NRSA Individual Postdoctoral Fellowships FAQs (F32) | National Institute of General Medical Sciences",
+          "url": "https://www.nigms.nih.gov/training/indivpostdoc/Pages/PostdocFellowsFAQ"
+         }
+        ]
+       },
+       {
+        "domain": "research.duke.edu",
+        "entries": [
+         {
+          "attribution": "research.duke.edu",
+          "snippet": "",
+          "title": "Duke University Postdoctoral Policy | Duke Research & Innovation",
+          "url": "https://research.duke.edu/policy/duke-university-postdoctoral-policy/"
+         }
+        ]
+       },
+       {
+        "domain": "www.training.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.training.nih.gov",
+          "snippet": "",
+          "title": "Leave | Office of Intramural Training & Education at the National Institutes of Health",
+          "url": "https://www.training.nih.gov/policies/trainee-fellow-policies/leave/"
+         }
+        ]
+       },
+       {
+        "domain": "hr.northwestern.edu",
+        "entries": [
+         {
+          "attribution": "hr.northwestern.edu",
+          "snippet": "",
+          "title": "Parental Leave: Human Resources - Northwestern University",
+          "url": "https://hr.northwestern.edu/benefits/leaves-holidays/leaves-of-absence/parental-leave/"
+         }
+        ]
+       },
+       {
+        "domain": "postdocs.upenn.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.upenn.edu",
+          "snippet": "",
+          "title": "New Child Leave (i.e., Parental Leave) - Office of Postdoctoral Affairs",
+          "url": "https://postdocs.upenn.edu/resource/new-child-leave/"
+         }
+        ]
+       },
+       {
+        "domain": "www.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nlm.nih.gov",
+          "snippet": "",
+          "title": "Policy on Parental and Caregiver Leave for Trainees",
+          "url": "https://www.nlm.nih.gov/ep/caregiver.html"
+         }
+        ]
+       },
+       {
+        "domain": "postdocs.ucsf.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.ucsf.edu",
+          "snippet": "",
+          "title": "Parental Leave | Postdoctoral Affairs",
+          "url": "https://postdocs.ucsf.edu/pay-and-benefits/leaves/parental"
+         }
+        ]
+       },
+       {
+        "domain": "www.vanderbilt.edu",
+        "entries": [
+         {
+          "attribution": "www.vanderbilt.edu",
+          "snippet": "",
+          "title": "OPA Orientation and General Information | Office of Postdoctoral Affairs | Graduate School | Vanderbilt University | Vanderbilt University",
+          "url": "https://www.vanderbilt.edu/postdoc/current-postdocs/human-resources-onboarding/general-information/"
+         }
+        ]
+       },
+       {
+        "domain": "policymanual.nih.gov",
+        "entries": [
+         {
+          "attribution": "policymanual.nih.gov",
+          "snippet": "",
+          "title": "NIH Policy Manual",
+          "url": "https://policymanual.nih.gov/chapter/export/2300-630-5/2?modelId=26bd24a9"
+         }
+        ]
+       },
+       {
+        "domain": "www.grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "Family-Friendly Initiatives | Grants & Funding",
+          "url": "https://www.grants.nih.gov/policy-and-compliance/policy-topics/nih-family-friendly-initiative"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Ten simple rules for postdoctoral mums to stay competitive in academia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41950236/"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "A Leak in the Academic Pipeline: Identity and Health Among Postdoctoral Women - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6559120/"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "Ten simple rules for postdoctoral mums to stay competitive in academia | PLOS Computational Biology",
+          "url": "https://doi.org/10.1371/journal.pcbi.1014145"
+         }
+        ]
+       },
+       {
+        "domain": "cdn.vanderbilt.edu",
+        "entries": [
+         {
+          "attribution": "cdn.vanderbilt.edu",
+          "snippet": "",
+          "title": "PD Handbook",
+          "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/332/2024/11/13185858/Postdoc-Handbook-Final_Fall-2024.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d29d7448-81dd-4336-90c5-da57d2bc9ada": {
+    "id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208893.674357,
+     "id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "979198db-550a-42a9-88fe-8fd289aff3e1"
+     }
+    },
+    "parent": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52"
+   },
+   "dc07217c-0546-437d-b0f8-774e408c641d": {
+    "id": "dc07217c-0546-437d-b0f8-774e408c641d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793209177.169623,
+     "id": "dc07217c-0546-437d-b0f8-774e408c641d",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "76009ffd-45c1-44fb-a736-ceb00bd606be"
+     }
+    },
+    "parent": "76009ffd-45c1-44fb-a736-ceb00bd606be"
+   },
+   "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470": {
+    "id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a couple of seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208964.162261,
+     "id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74"
+     }
+    },
+    "parent": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Career Impact of Parenthood",
+  "update_time": 1793211153.434135,
+  "voice": null
+ }
+]

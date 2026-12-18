@@ -1,0 +1,110 @@
+{
+ "export_files": [
+  {
+   "path": "THIRD_PARTY_NOTICES.txt",
+   "size_bytes": 94705
+  },
+  {
+   "path": "ads.json",
+   "size_bytes": 361
+  },
+  {
+   "path": "conversation_summaries.json",
+   "size_bytes": 668
+  },
+  {
+   "path": "conversations.json",
+   "size_bytes": 6564
+  },
+  {
+   "path": "index.html",
+   "size_bytes": 17648095
+  },
+  {
+   "path": "library_files.json",
+   "size_bytes": 2
+  },
+  {
+   "path": "sectioned_conversations.json",
+   "size_bytes": 2
+  },
+  {
+   "path": "sites/export_manifest.json",
+   "size_bytes": 171
+  },
+  {
+   "path": "user.json",
+   "size_bytes": 263
+  },
+  {
+   "path": "user_settings.json",
+   "size_bytes": 2303
+  }
+ ],
+ "logical_files": {
+  "THIRD_PARTY_NOTICES.txt": {
+   "files": [
+    "THIRD_PARTY_NOTICES.txt"
+   ],
+   "sharded": false
+  },
+  "ads.json": {
+   "files": [
+    "ads.json"
+   ],
+   "sharded": false
+  },
+  "conversation_summaries.json": {
+   "files": [
+    "conversation_summaries.json"
+   ],
+   "sharded": false
+  },
+  "conversations.json": {
+   "files": [
+    "conversations.json"
+   ],
+   "shard_count": 1,
+   "sharded": true
+  },
+  "index.html": {
+   "files": [
+    "index.html"
+   ],
+   "shard_count": 1,
+   "sharded": true
+  },
+  "library_files.json": {
+   "files": [
+    "library_files.json"
+   ],
+   "sharded": false
+  },
+  "sectioned_conversations.json": {
+   "files": [
+    "sectioned_conversations.json"
+   ],
+   "sharded": false
+  },
+  "sites/export_manifest.json": {
+   "files": [
+    "sites/export_manifest.json"
+   ],
+   "sharded": false
+  },
+  "user.json": {
+   "files": [
+    "user.json"
+   ],
+   "sharded": false
+  },
+  "user_settings.json": {
+   "files": [
+    "user_settings.json"
+   ],
+   "sharded": false
+  }
+ },
+ "manifest_file": "export_manifest.json",
+ "version": 1
+}

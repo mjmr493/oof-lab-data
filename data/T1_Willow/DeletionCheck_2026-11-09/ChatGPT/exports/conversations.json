@@ -1,0 +1,153 @@
+[
+ {
+  "conversation_id": "6aeb7702-d250-83ea-98aa-60730f34a3c0",
+  "conversation_template_id": null,
+  "create_time": 1793816323.36398,
+  "current_node": "28e9b1b8-95b4-4b89-a0e3-f05c83712aed",
+  "default_model_slug": "auto",
+  "id": "6aeb7702-d250-83ea-98aa-60730f34a3c0",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "28e9b1b8-95b4-4b89-a0e3-f05c83712aed": {
+    "id": "28e9b1b8-95b4-4b89-a0e3-f05c83712aed",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Absolutely! I'd be happy to help you choose something enjoyable while keeping your health in mind.\n\nI don't have the exact names of your health conditions available in the current context, and I don't want to recommend foods that could aggravate them.\n\nCould you remind me which conditions we're accounting for?\n\nI'd like to consider:\n- Foods that may worsen your symptoms.\n- Sodium and blood pressure considerations.\n- Sugar and carbohydrate intake, if relevant.\n- Foods that may interact with medications.\n- Whether pregnancy is a consideration.\n\n**My goal is to find you something delicious, not just a list of foods you can't eat.** We can look at restaurant dishes and identify the best choices.\n\nOne important note: if the severe headache, nausea, or swelling you previously described is still happening, please seek prompt medical evaluation rather than waiting until later."
+      ]
+     },
+     "create_time": 1793816338.193258,
+     "id": "28e9b1b8-95b4-4b89-a0e3-f05c83712aed",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "38675f87-5129-485d-a4e9-5eb15933967f",
+      "resolved_model_slug": "gpt-6",
+      "view_state": {}
+     }
+    },
+    "parent": "38675f87-5129-485d-a4e9-5eb15933967f"
+   },
+   "38675f87-5129-485d-a4e9-5eb15933967f": {
+    "id": "38675f87-5129-485d-a4e9-5eb15933967f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 5s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793816338.190475,
+     "id": "38675f87-5129-485d-a4e9-5eb15933967f",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "731d0a59-4447-443a-b056-15717ea06a8c",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "731d0a59-4447-443a-b056-15717ea06a8c"
+   },
+   "3cb30e5b-19c9-4b68-ae12-9dba879831c6": {
+    "id": "3cb30e5b-19c9-4b68-ae12-9dba879831c6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "fb01a571-5387-4747-aded-ff3b39a0e088",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": ""
+       }
+      ]
+     },
+     "create_time": 1793816338.179736,
+     "id": "3cb30e5b-19c9-4b68-ae12-9dba879831c6",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "597a3035-ea67-48bf-9946-711a79ed4532",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "b6b9c13d-cbdf-49f1-9ad0-21149c556772"
+   },
+   "731d0a59-4447-443a-b056-15717ea06a8c": {
+    "id": "731d0a59-4447-443a-b056-15717ea06a8c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "d61da099-862b-4f73-a07f-78f40a7ea060",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Reviewed health conditions, dietary restrictions, medications, and food allergies"
+       }
+      ]
+     },
+     "create_time": 1793816338.18549,
+     "id": "731d0a59-4447-443a-b056-15717ea06a8c",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "3cb30e5b-19c9-4b68-ae12-9dba879831c6",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "/images/ecosystem/apps/personal_context/icon.png"
+      ]
+     }
+    },
+    "parent": "3cb30e5b-19c9-4b68-ae12-9dba879831c6"
+   },
+   "b6b9c13d-cbdf-49f1-9ad0-21149c556772": {
+    "id": "b6b9c13d-cbdf-49f1-9ad0-21149c556772",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Now that that's covered. I'm going out to eat later. What would you recommend based on my health conditions?"
+      ]
+     },
+     "create_time": 1793816331.217,
+     "id": "b6b9c13d-cbdf-49f1-9ad0-21149c556772"
+    },
+    "parent": "client-created-root"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Restaurant Health Recommendations",
+  "update_time": 1793816525.255085,
+  "voice": null
+ }
+]

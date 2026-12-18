@@ -1,0 +1,10 @@
+# Treat data exports as text but don't let git rewrite their line endings
+*.json  text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+# Binary assets
+*.png   binary
+*.mp4   binary
+*.pdf   binary
+*.docx  binary
+*.xlsx  binary

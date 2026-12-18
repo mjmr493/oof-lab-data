@@ -1,0 +1,160 @@
+{
+ "login_events": [
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-12-04T23:24:08.088584+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-11T00:03:45.200742+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-09T23:34:48.710202+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-07T04:13:43.932040+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-06T21:26:20.357475+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-06T21:10:16.815541+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-06T02:45:05.974679+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-06T01:25:54.214549+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-06T00:17:05.492263+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-05T01:52:47.430076+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-04T18:57:36.832640+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-04T18:33:35.625018+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-04T17:23:16.875475+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  }
+ ]
+}

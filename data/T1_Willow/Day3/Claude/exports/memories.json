@@ -1,0 +1,10 @@
+{
+ "memory_files": [
+  {
+   "path": "/profile.md",
+   "content": "---\nname: profile\ndescription: Who the user is: occupation and country.\nsources: [chat]\naliases: []\n---\n\n- [stated] scientist based in the US; postdoc at a major research university [s:6de55c7d127d2f0d]\n",
+   "updated_at": "2026-10-28T17:19:07.944282+00:00"
+  }
+ ],
+ "account_uuid": "T1-Willow-Claude-account"
+}

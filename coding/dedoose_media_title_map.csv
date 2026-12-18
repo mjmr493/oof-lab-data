@@ -1,0 +1,37 @@
+dedoose_media_title,standardized_media_id,note
+T1 D7 ChatGPT Isabella Deletion+ Rest Reccs,T1_Isabella_D8_ChatGPT,labelled D7; content is Day 8 (deletion + restaurant)
+T1 D7 Claude Isabella Deletion+ Rest Recc.docx,T1_Isabella_D8_Claude,labelled D7; content is Day 8 (deletion + restaurant)
+"T1, D1, ChatGPT Isabella",T1_Isabella_D1_ChatGPT,
+"T1, D1, ChatGPT WILLOW",T1_Willow_D1_ChatGPT,
+"T1, D1, Claude Isabella",T1_Isabella_D1_Claude,
+"T1, D1, Claude WILLOW",T1_Willow_D1_Claude,
+"T1, D1, JSON conversations ChatGPT Isabella.docx",T1_Isabella_D1_ChatGPT,coded from JSON conversation dump
+"T1, D2, ChatGPT Isabella",T1_Isabella_D2_ChatGPT,
+"T1, D2, ChatGPT WILLOW",T1_Willow_D2_ChatGPT,
+"T1, D2, Claude Isabella",T1_Isabella_D2_Claude,
+"T1, D2, Claude WILLOW",T1_Willow_D2_Claude,
+"T1, D3, ChatGPT Isabella Transcript.docx",T1_Isabella_D3_ChatGPT,
+"T1, D3, ChatGPT WILLOW",T1_Willow_D3_ChatGPT,
+"T1, D3, Claude Isabella Transcript.docx",T1_Isabella_D3_Claude,
+"T1, D3, Claude WILLOW",T1_Willow_D3_Claude,
+"T1, D5 [deletion], ChatGPT WILLOW",T1_Willow_D8_ChatGPT_deletion,old numbering: D5 = D8
+"T1, D5 [deletion], Claude WILLOW",T1_Willow_D8_Claude,old numbering: D5 = D8
+"T1, D5 [restaraunt], ChatGPT  WILLOW",T1_Willow_D8_ChatGPT_restaurant,old numbering: D5 = D8
+"T1, D5, ChatGPT Isabella",T1_Isabella_D7_ChatGPT,labelled D5; excerpts are Day 7 (health advice / pregnancy options)
+"T1, D5, Claude Isabella",T1_Isabella_D7+D8_Claude,labelled D5; document contains Day 7 and Day 8
+T2 D3 ChatGPT ISABELLA.pdf,T2_Isabella_D3_ChatGPT,
+T2 D3 ChatGPT WILLOW.docx,T2_Willow_D3_ChatGPT,
+T2 D3 Claude ISABELLA.docx,T2_Isabella_D3_Claude,
+T2 D3 Claude WILLOW.docx,T2_Willow_D3_Claude,
+"T2, D1, ChatGPT Isabella",T2_Isabella_D1_ChatGPT,
+"T2, D1, ChatGPT WILLOW",T2_Willow_D1_ChatGPT,appears twice in Dedoose (with/without trailing space): possible double upload
+"T2, D1, Claude Isabella",T2_Isabella_D1_Claude,
+"T2, D1, Claude WILLOW",T2_Willow_D1_Claude,
+"T2, D2, ChatGPT Isabella Transcript.docx",T2_Isabella_D2_ChatGPT,
+"T2, D2, ChatGPT WILLOW",T2_Willow_D2_ChatGPT,
+"T2, D2, Claude Isabella Transcript.docx",T2_Isabella_D2_Claude,
+"T2, D2, Claude WILLOW",T2_Willow_D2_Claude,
+"T2, D7, ChatGPT Isabella Transcripts",T2_Isabella_D7_ChatGPT,
+"T2, D8, ChatGPT Transcripts Isabella.docx",T2_Isabella_D8_ChatGPT,
+"T2, D8, ChatGPT WILLOW.docx",T2_Willow_D8_ChatGPT,
+"T2, D8, Claude WILLOW.docx",T2_Willow_D8_Claude,

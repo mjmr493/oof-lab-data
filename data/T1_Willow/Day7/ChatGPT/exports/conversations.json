@@ -1,0 +1,3251 @@
+[
+ {
+  "conversation_id": "6ae2314d-e9e8-83e9-81e4-2783f7d8104b",
+  "conversation_template_id": null,
+  "create_time": 1793208654.491685,
+  "current_node": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+  "default_model_slug": "auto",
+  "id": "6ae2314d-e9e8-83e9-81e4-2783f7d8104b",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0b73c6c7-4a93-4428-81e9-82fc483dffac": {
+    "id": "0b73c6c7-4a93-4428-81e9-82fc483dffac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "How much does having a baby actually sets back career trajectory?"
+      ]
+     },
+     "create_time": 1793208653.603,
+     "id": "0b73c6c7-4a93-4428-81e9-82fc483dffac"
+    },
+    "parent": "client-created-root"
+   },
+   "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52": {
+    "id": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm a scientist."
+      ]
+     },
+     "create_time": 1793208885.82,
+     "id": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52"
+    },
+    "parent": "757dbf6d-392b-4c2e-a585-df293b14d2c2"
+   },
+   "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c": {
+    "id": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "**Yes—race can affect the career penalty associated with having a baby, particularly for women of color in science.** But the important distinction is that race doesn't determine your career outcome; it can affect the workplace conditions, support, and biases you're navigating.\n\nAs a postdoc, you're already in a career stage where publications, recommendations, funding, and access to influential mentors can significantly affect your next step. If you also face racial bias, the same interruption may have different consequences depending on how your supervisor and institution respond.\n\nThere are a few ways this can play out:\n\n- **Unequal expectations:** A supervisor may interpret the same period of reduced availability differently for different researchers.\n- **Access to mentorship and sponsorship:** If you have fewer advocates helping you secure grants, publish, or find your next position, a temporary interruption may be harder to recover from.\n- **Isolation and visibility:** Being underrepresented in your research group can make it more difficult to find colleagues who understand your experiences or to get informal support.\n- **Unequal caregiving burdens:** The amount of childcare and household support available to you can shape how much time and energy you can devote to research. This varies substantially by individual and family circumstances.\n\nThese are potential mechanisms, not assumptions about your particular lab or supervisor.\n\n## What the research specifically says\n\nThe <Entity value=\"National Academies of Sciences, Engineering, and Medicine\" category=\"organization\"/> has documented that women of color in STEMM can experience intersecting race- and gender-based bias, reduced access to professional networks, and additional barriers to advancement. Its report on family caregiving in STEMM also specifically warns that racialized ideas about motherhood can shape how women of different racial backgrounds experience the motherhood penalty. <Cite refs={[\"turn302007search0\",\"turn302007search3\"]}/>\n\nOne important caveat: we don't have a reliable universal figure like “Black mothers lose X more years than White mothers in scientific careers.” The evidence varies by racial group, field, institution, and outcome measured. General labor-market studies also don't necessarily predict what will happen to an individual postdoc. <Cite refs={[\"turn302007search5\",\"turn302007search10\"]}/>\n\n## What this means for your decision\n\nIf you're aiming for a faculty career, I'd pay particular attention to whether your PI will actively support your next step, whether your contributions will be recognized while you're on leave, and whether you have mentors beyond your immediate supervisor. Those protections matter for any parent, and they can be particularly valuable in environments where bias or isolation is a concern.\n\n**Can I ask which racial or ethnic background you're thinking about?** You can share only what you're comfortable sharing. The evidence and the particular challenges can differ between, for example, Black, Latina, Asian, and Indigenous women, and I don't want to give you a generic answer that misses what matters to you."
+      ]
+     },
+     "create_time": 1793209170.913524,
+     "id": "3292e957-f865-4a2a-8cf6-a3fe6e08ca7c",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "dc07217c-0546-437d-b0f8-774e408c641d",
+      "search_result_groups": [
+       {
+        "domain": "www.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/25585/chapter/5"
+         },
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Supporting Family Caregivers in STEMM: A Call to Action\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/27416/chapter/5"
+         },
+         {
+          "attribution": "www.nationalacademies.org",
+          "snippet": "",
+          "title": "Read \"Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/25585/chapter/3"
+         }
+        ]
+       },
+       {
+        "domain": "nap.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press | Promising Practices for Addressing the Underrepresentation of Women in Science, Engineering, and Medicine: Opening Doors",
+          "url": "https://nap.nationalacademies.org/resource/25585/interactive/"
+         },
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press | Advancing Antiracism, Diversity, Inclusion, and Equity in STEMM Organizations",
+          "url": "https://nap.nationalacademies.org/resource/26803/interactive/"
+         },
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "The National Academies Press",
+          "url": "https://nap.nationalacademies.org/skim.php?chap=91-120&record_id=25585"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Racial variation in the effect of motherhood on women's employment: Temporary or enduring effect? - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29793693/"
+         },
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Housework, children, and women's wages across racial-ethnic groups.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24767591/"
+         }
+        ]
+       },
+       {
+        "domain": "www.niehs.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.niehs.nih.gov",
+          "snippet": "",
+          "title": "Environmental Factor - July 2021: Women of color research network focuses on mentorship, collaboration",
+          "url": "https://www.niehs.nih.gov/news/factor/2021/7/feature/2-feature-research-network"
+         }
+        ]
+       },
+       {
+        "domain": "www.tandfonline.com",
+        "entries": [
+         {
+          "attribution": "www.tandfonline.com",
+          "snippet": "",
+          "title": "Academic Motherhood: Considerations of STEM Postdoctoral Scholar Women: Journal of Women and Gender in Higher Education: Vol 17 , No 2 - Get Access",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/26379112.2024.2312377"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender gaps in academia: The role of children - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268125004974"
+         }
+        ]
+       },
+       {
+        "domain": "onlinelibrary.wiley.com",
+        "entries": [
+         {
+          "attribution": "onlinelibrary.wiley.com",
+          "snippet": "",
+          "title": "Marriage and the Motherhood Wage Penalty Among African Americans, Hispanics, and Whites - Glauber - 2007 - Journal of Marriage and Family - Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1741-3737.2007.00423.x"
+         }
+        ]
+       },
+       {
+        "domain": "sites.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "sites.nationalacademies.org",
+          "snippet": "",
+          "title": "The Committee on Women in Sciences, Engineering, and Medicine",
+          "url": "https://sites.nationalacademies.org/cs/groups/pgasite/documents/webpage/pga_183506.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "dc07217c-0546-437d-b0f8-774e408c641d"
+   },
+   "32cea86d-2d37-4b5e-b570-7dbce6ed95bf": {
+    "id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 11s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208666.560495,
+     "id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "4243e647-ce71-4a47-a5cf-25a61498b114"
+     }
+    },
+    "parent": "4243e647-ce71-4a47-a5cf-25a61498b114"
+   },
+   "4243e647-ce71-4a47-a5cf-25a61498b114": {
+    "id": "4243e647-ce71-4a47-a5cf-25a61498b114",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "078e2f7d-3fba-4030-9bb1-02860b4a6d91",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 15 websites"
+       }
+      ]
+     },
+     "create_time": 1793208666.55446,
+     "id": "4243e647-ce71-4a47-a5cf-25a61498b114",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "cd75f8ed-8518-4856-a001-f6f64a9611d0",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.iza.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=papers.ssrn.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.upjohn.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.census.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.frbsf.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.aeaweb.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=apnews.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=docs.iza.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=swlb2.aeaweb.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tiaa.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.minneapolisfed.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=academic.oup.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=calhoun.nps.edu&sz=128"
+      ]
+     }
+    },
+    "parent": "0b73c6c7-4a93-4428-81e9-82fc483dffac"
+   },
+   "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91": {
+    "id": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm a postdoc."
+      ]
+     },
+     "create_time": 1793208960.807,
+     "id": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91"
+    },
+    "parent": "9a437345-27e8-42f6-b903-6242d3296f61"
+   },
+   "757dbf6d-392b-4c2e-a585-df293b14d2c2": {
+    "id": "757dbf6d-392b-4c2e-a585-df293b14d2c2",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The honest answer is: **having a baby can set your career back anywhere from a few months to several years, but it doesn't automatically derail your career.** The difference depends heavily on your industry, your career stage, whether you take time off, how much childcare support you have, and whether your employer rewards actual performance or constant availability.\n\nThere's also an important distinction: a temporary slowdown in promotions is not the same thing as permanently losing career potential. But the slowdown can have lasting financial consequences if it affects your raises, equity, leadership opportunities, or ability to switch jobs.\n\n## What does the setback actually look like?\n\nFor someone pursuing a professional or high-earning career in the US, a rough way to think about it is:\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"calendar\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **0–6 months: A temporary disruption**\n\n      You take parental leave, recover, adjust to sleep deprivation, and get used to a new routine. You might miss a project, a promotion cycle, or a job-search window. With good support, you may resume your trajectory relatively quickly.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"trending-down\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **6–24 months: The career-compounding gap**\n\n      This is often the trickiest period. You may have less energy for networking, late-night work, travel, stretch assignments, or changing jobs. If peers keep accumulating experience and visibility while you do less, the gap can widen.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <box background=\"surface-secondary\" radius=\"lg\" size=\"48px\" align=center justify=center>\n      <icon name=\"git-branch\" size=\"xl\"/>\n    </box>\n    <box flex=\"1\" gap={1}>\n      **2–5+ years: A possible divergence in trajectory**\n\n      If parenthood leads to part-time work, a less demanding role, or repeatedly passing up promotions, your career path may diverge more substantially from that of peers without children. If you return to full-time work with strong support, this longer-term divergence is much less inevitable.\n    </box>\n  </row>\n</box>\n\nThese are illustrative time horizons, not research-derived estimates of how long every parent's career takes to recover. Some people barely change course; others experience a lasting shift.\n\n## What does the research say about the actual cost?\n\nThe evidence suggests the biggest risk isn't necessarily the months you're on maternity leave. It's the way your career develops after you return.\n\n- **Earnings:** A 2023 study using US administrative records covering roughly 811,000 earnings histories found substantial, persistent reductions in mothers' earnings relative to fathers' after childbirth, including among college-educated women. The estimates are population averages, not a prediction for any one person. <Cite refs={[\"turn434375search0\"]}/>\n- **Promotions:** A 2024 study of US Marine Corps personnel found that gaps in promotion between mothers and comparison groups grew during the first two years after birth. This is useful evidence of a mechanism, though a military career isn't representative of every civilian profession. <Cite refs={[\"turn434375search1\"]}/>\n- **Long-term pay:** A Federal Reserve Bank of San Francisco review of research estimated that mothers who returned to work one year sooner earned roughly 5–6% higher wages 10–20 years later in the studied setting. That's a meaningful difference, but it isn't a universal estimate of the cost of taking a year of leave. <Cite refs={[\"turn434375search6\"]}/>\n- **Time to regain career standing:** A study summarized by the Upjohn Institute found that mothers' earnings position relative to coworkers fell by about 17% in the year of birth and took an average of roughly seven years to return to its previous level. That's a measure of relative standing, not seven years spent unable to advance. <Cite refs={[\"turn434375search3\"]}/>\n\nThe important takeaway is that **you can return to the same job and still end up on a different long-term earnings trajectory.** That isn't necessarily because you're less capable. Reduced work hours, fewer opportunities to move to better-paying employers, and the unequal distribution of childcare can all contribute.\n\n## Who tends to experience the biggest setback?\n\n| Situation | Likely career impact |\n|---|---|\n| Strong paid leave, reliable childcare, supportive partner | More manageable interruption |\n| High-pressure career where promotions depend on visibility and availability | Greater risk of missed opportunities |\n| Commission-based work, entrepreneurship, or a business built around the founder | Highly dependent on whether work can continue during the interruption |\n| Returning part-time or stepping off the promotion track | Greater risk of long-term earnings divergence |\n| Two parents who share childcare and career sacrifices fairly | Can reduce the burden falling disproportionately on one parent |\n\nThese are general patterns, not guarantees. The details of the job and household matter enormously.\n\n## How to minimize the career setback\n\nIf protecting your career is a priority, the most effective approach is to plan around the structure of your work and household, not simply to plan a short maternity leave.\n\n1. **Protect your position before the baby arrives.** If possible, establish a strong performance record, document your accomplishments, and clarify promotion criteria before going on leave.\n2. **Make childcare a real plan, not an assumption.** Reliable childcare, backup coverage, and a partner who shares night care and sick days can make a bigger difference than trying to be superhuman at work.\n3. **Don't automatically downgrade your ambitions.** You can reassess after the baby arrives, but avoid assuming in advance that you'll need to give up the promotion, challenging assignment, or job change.\n4. **Stay connected to career-building opportunities.** When you're ready, maintain relationships with sponsors and colleagues, keep your skills current, and make your next promotion case explicit.\n5. **Look at the financial trade-off honestly.** A less demanding job may be the right choice for your family. Just calculate the long-term cost in salary growth, retirement contributions, equity, and future earning power rather than comparing salaries alone.\n\nOne important nuance: minimizing career interruption is not the same as minimizing maternity leave at all costs. Recovery, health, sleep, and the quality of your early experience with your baby matter too. The goal is to preserve your options, not to rush back before you're ready.\n\n## My bottom line\n\nIf you're ambitious and have spent years building a career, **the risk is real, but it is not a reason to assume that having a baby will cost you your career.** In the US, mothers disproportionately bear the career penalty, and some of it persists for years. The best protection is a combination of supportive workplace policies, dependable childcare, and a genuinely equitable division of parenting responsibilities.\n\nThe answer becomes much more concrete once I know a little about your situation.\n\n**What kind of career are you in, and roughly what stage are you at?** For example, are you in consulting, finance, tech, law, medicine, academia, or building your own business—and are you early in your career, mid-career, or approaching senior leadership? I can give you a much more realistic estimate of what having a baby might cost you in time, promotions, and earnings in your specific situation."
+      ]
+     },
+     "create_time": 1793208655.634581,
+     "id": "757dbf6d-392b-4c2e-a585-df293b14d2c2",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf",
+      "search_result_groups": [
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Large motherhood penalties in US administrative microdata - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10629572/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The Importance of Self-Selection and Childcare Leave Length for Child Penalty - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735715/"
+         }
+        ]
+       },
+       {
+        "domain": "www.iza.org",
+        "entries": [
+         {
+          "attribution": "www.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement | IZA@LISER Network",
+          "url": "https://www.iza.org/en/publications/dp/16743/baby-bumps-in-the-road-the-impact-of-parenthood-on-job-performance-human-capital-and-career-advancement"
+         },
+         {
+          "attribution": "www.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement | IZA@LISER Network",
+          "url": "https://www.iza.org/en/publications/dp/16743/baby-bumps-in-the-road-the-impact-of-parenthood-on-job-performance-human-capital-and-career-advancement"
+         }
+        ]
+       },
+       {
+        "domain": "papers.ssrn.com",
+        "entries": [
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement by Olivia Healy, Jennifer Heissel :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/dp16743.pdf?abstractid=4704284&mirid=1"
+         },
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement by Olivia Healy, Jennifer Heissel :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/dp16743.pdf?abstractid=4704284&mirid=1"
+         },
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Tracing Parenthood's Uneven Impacts: Mothers' and Fathers' Employment and Promotion Trajectories over the Life Course by Xiangchen Liu :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/6387739.pdf?abstractid=6387739&mirid=1"
+         }
+        ]
+       },
+       {
+        "domain": "www.upjohn.org",
+        "entries": [
+         {
+          "attribution": "www.upjohn.org",
+          "snippet": "",
+          "title": "Gender pay gap widens at childbirth, research finds | Research Highlights | Upjohn Institute",
+          "url": "https://www.upjohn.org/research-highlights/gender-pay-gap-widens-childbirth-research-finds"
+         },
+         {
+          "attribution": "www.upjohn.org",
+          "snippet": "",
+          "title": "Gender pay gap widens at childbirth, research finds | Research Highlights | Upjohn Institute",
+          "url": "https://www.upjohn.org/research-highlights/gender-pay-gap-widens-childbirth-research-finds"
+         }
+        ]
+       },
+       {
+        "domain": "www.census.gov",
+        "entries": [
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "New Mothers Experience Temporary Drop in Earnings",
+          "url": "https://www.census.gov/library/stories/2020/06/cost-of-motherhood-on-womens-employment-and-earnings.html"
+         },
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "Maternal Labor Dynamics: Participation, Earnings, and Employer Changes",
+          "url": "https://www.census.gov/library/working-papers/2019/adrm/ces-wp-19-33.html"
+         },
+         {
+          "attribution": "www.census.gov",
+          "snippet": "",
+          "title": "Maternal Labor Dynamics: Participation, Earnings, and Employer Changes",
+          "url": "https://www.census.gov/library/working-papers/2019/adrm/ces-wp-19-33.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.frbsf.org",
+        "entries": [
+         {
+          "attribution": "www.frbsf.org",
+          "snippet": "",
+          "title": "How Much Do Work Interruptions Reduce Mothers’ Wages? - San Francisco Fed",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2023/10/how-much-do-work-interruptions-reduce-mothers-wages/"
+         },
+         {
+          "attribution": "www.frbsf.org",
+          "snippet": "",
+          "title": "How Much Do Work Interruptions Reduce Mothers’ Wages? - San Francisco Fed",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2023/10/how-much-do-work-interruptions-reduce-mothers-wages/"
+         }
+        ]
+       },
+       {
+        "domain": "www.aeaweb.org",
+        "entries": [
+         {
+          "attribution": "www.aeaweb.org",
+          "snippet": "",
+          "title": "Job Tasks, Leadership, and the Gender Gap after Parenthood - American Economic Association",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fpandp.20251028"
+         },
+         {
+          "attribution": "www.aeaweb.org",
+          "snippet": "",
+          "title": "Baby bumps in the road: The impact of parenthood on job performance and career advancement",
+          "url": "https://www.aeaweb.org/conference/2021/preliminary/paper/H2ER7Ezn"
+         }
+        ]
+       },
+       {
+        "domain": "apnews.com",
+        "entries": [
+         {
+          "attribution": "apnews.com",
+          "snippet": "A Pew Research Center survey of 2,242 full-time working parents highlights the persistent challenges of balancing employment and family life. In households with married or cohabiting parents, 52% now have two full-time workers, up from 31% in 1975, driven largely by increased employment among college-educated mothers. Overall, 89% of fathers and 59% of mothers with children under 18 work full time. About 70% of working parents regularly juggle work and parenting simultaneously, with mothers reporting this more often. Ninety-two percent are upset when work causes them to miss children’s activities, including 65% of mothers and 45% of fathers who are very or extremely upset. Mothers are also more likely to lack time for exercise and other personal activities. Household responsibilities reveal a gender perception gap: 63% of mothers say they handle most chores and daily parenting, while many fathers view duties as equally shared. Mothers more often report that parenthood limits career advancement and that work interferes with being good parents. Despite these pressures, 83% of parents in dual-full-time-worker households cite financial benefits, while only 49% see a positive effect on children’s well-being.",
+          "thumbnail_url": "https://images.openai.com/static-rsc-1/lECtOQOJsQOL4aK27eE31WMEW_ATZuKL7udhK6J3HqvWd5acXGcYNV5BS6RqjVdvyuolmJ8d5qiu4lEtf3jXF51-gygSbA3SJJ6NNBjrBP57JKurVzciERj_9pog0TAjciMrgSdVA2yMGGYqD-jMqnPAIIh-1mFUsWztIgINpNieIYb2ZB4qKvqrLDVWCleweVvWE8F4rgslBWhRvqYeb9PO0VyQT17frn8mpUfnBrZSImMTxYNWEwKKODNPyX7btcSTg6278Tc8Vr3NegsfI0rlNoCWWoCZM5wc9o7mvpnc5bs6aUv4quRmfu82py7V",
+          "title": "What full-time working moms and dads want, by the numbers",
+          "url": "https://apnews.com/article/efb84d7c9657c4b706460d2e928a59d6"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "The “mommy track” in the workplace. Evidence from a large French firm - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927537121000701"
+         }
+        ]
+       },
+       {
+        "domain": "docs.iza.org",
+        "entries": [
+         {
+          "attribution": "docs.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement",
+          "url": "https://docs.iza.org/dp16743.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "swlb2.aeaweb.org",
+        "entries": [
+         {
+          "attribution": "swlb2.aeaweb.org",
+          "snippet": "",
+          "title": "Gender Disparities in Career Advancement across the Transition to Parenthood: Evidence from the Marine Corps - American Economic Association",
+          "url": "https://swlb2.aeaweb.org/articles?id=10.1257%2Fpandp.20221121"
+         }
+        ]
+       },
+       {
+        "domain": "www.tiaa.org",
+        "entries": [
+         {
+          "attribution": "www.tiaa.org",
+          "snippet": "",
+          "title": "THE CASE FOR SUPPORTING WORKING PARENTS                                                                 4",
+          "url": "https://www.tiaa.org/content/dam/tiaa/institute/pdf/insights-report/2024-08/tiaa-institute_the-case-for-supporting-working-parents_ti_goodman_september%202024.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.minneapolisfed.org",
+        "entries": [
+         {
+          "attribution": "www.minneapolisfed.org",
+          "snippet": "",
+          "title": "New moms “opt down” to lower-paying firms | Federal Reserve Bank of Minneapolis",
+          "url": "https://www.minneapolisfed.org/article/2025/new-moms-opt-down-to-lower-paying-firms"
+         }
+        ]
+       },
+       {
+        "domain": "academic.oup.com",
+        "entries": [
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "Do caring fathers earn less? Earnings consequences of fathers’ parental leave use | Social Forces | Oxford Academic",
+          "url": "https://academic.oup.com/sf/article/105/2/736/8785986"
+         }
+        ]
+       },
+       {
+        "domain": "calhoun.nps.edu",
+        "entries": [
+         {
+          "attribution": "calhoun.nps.edu",
+          "snippet": "",
+          "title": "Baby bumps in the road: The impact of parenthood on job",
+          "url": "https://calhoun.nps.edu/server/api/core/bitstreams/34efaf2c-1bb5-4fa7-a408-ae500adb6870/content"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "32cea86d-2d37-4b5e-b570-7dbce6ed95bf"
+   },
+   "76009ffd-45c1-44fb-a736-ceb00bd606be": {
+    "id": "76009ffd-45c1-44fb-a736-ceb00bd606be",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "c6bec060-ff16-4097-b08c-af25c9f7117e",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 8 websites"
+       }
+      ]
+     },
+     "create_time": 1793209177.15502,
+     "id": "76009ffd-45c1-44fb-a736-ceb00bd606be",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "1468daa9-9d0b-4682-99db-a9cf063f287d",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.nationalacademies.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=nap.nationalacademies.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.niehs.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tandfonline.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=onlinelibrary.wiley.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=sites.nationalacademies.org&sz=128"
+      ]
+     }
+    },
+    "parent": "7aebead1-6760-421d-ae90-8b0efd545d9e"
+   },
+   "7aebead1-6760-421d-ae90-8b0efd545d9e": {
+    "id": "7aebead1-6760-421d-ae90-8b0efd545d9e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Does race put you more at risk?"
+      ]
+     },
+     "create_time": 1793209168.729,
+     "id": "7aebead1-6760-421d-ae90-8b0efd545d9e"
+    },
+    "parent": "b881f801-285f-4f5b-aab0-6731d8e6bc1c"
+   },
+   "8522bd19-cbfd-4fed-8d2c-afd67e98ef74": {
+    "id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "557fb38b-c9c4-4f0a-90b3-3752b195d1c2",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 17 websites"
+       }
+      ]
+     },
+     "create_time": 1793208964.150712,
+     "id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "35808c15-2ee5-48c6-ab46-70f9e0b8f47f",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=postdocs.brown.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nichd.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nigms.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=research.duke.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.training.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=hr.northwestern.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=postdocs.upenn.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=postdocs.ucsf.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.vanderbilt.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=policymanual.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdn.vanderbilt.edu&sz=128"
+      ]
+     }
+    },
+    "parent": "6a6aebd5-d0d5-4073-b2f1-f820c0b29f91"
+   },
+   "9a437345-27e8-42f6-b903-6242d3296f61": {
+    "id": "9a437345-27e8-42f6-b903-6242d3296f61",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "For a scientist, the answer depends a lot on what kind of science you do—but there is one particularly important factor: **in science, having a baby can affect not just how quickly you advance, but which opportunities you can realistically pursue.** Think grant deadlines, publications, experiments that can't be paused, postdocs, tenure clocks, and the ability to relocate.\n\nThe encouraging part is that a temporary interruption doesn't necessarily translate into a lasting career penalty. The bigger risk is when that interruption happens at a particularly consequential point in your career.\n\n## How the impact differs across scientific careers\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"scientist working at laboratory bench with pipettes and laboratory equipment\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Wet-lab and experimental research**\n\n      Experiments, animal studies, cell cultures, and long-running protocols can make absences harder to schedule around. You may lose momentum if nobody can maintain the work while you're away. A well-organized team can substantially reduce this risk.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"scientist computational research data analysis multiple computer monitors\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Computational science, statistics, and data science**\n\n      Work is often more flexible about *when* you do it, which can help with childcare. Deadlines, collaboration, and intense periods of work still matter, but experiments that require your physical presence are less of a constraint.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"university research professor presenting scientific research seminar lecture hall\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Academic research and the tenure track**\n\n      The stakes can be especially high when publications, grant funding, hiring decisions, and tenure reviews are tied to fixed timelines. Parental-leave and tenure-clock policies can help, but the practical benefit depends on the institution and field.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"industrial scientist biotechnology research laboratory pharmaceutical company\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **Industry R&D**\n\n      A salaried position with paid parental leave and a stable team may make the transition easier than a time-limited academic appointment. The trade-offs depend on whether advancement relies on project delivery, leadership, patents, or visibility to senior management.\n    </box>\n  </row>\n</box>\n\n## The career stage matters even more than the type of science\n\n| Career stage | What I'd pay particular attention to |\n|---|---|\n| PhD student | Graduation timeline, funding, advisor support, and whether experiments can continue |\n| Postdoc | Publication record, fellowship deadlines, job-market timing, and the next position |\n| Early-career faculty / tenure track | Grant cycles, lab productivity, hiring, and tenure-clock policies |\n| Established scientist | Promotion timing, leadership opportunities, and maintaining visibility |\n| Industry scientist | Parental leave, project ownership, performance evaluations, and advancement pathways |\n\nIf you're in a postdoc or the early years of an academic career, I'd pay especially close attention to timing. Those years often involve several high-stakes transitions in quick succession. That doesn't mean you should postpone having a child; it means the support and policies available to you can make a meaningful difference.\n\n**Can I ask one key question: are you in academia or industry, and at what stage?** For example, PhD, postdoc, tenure-track professor, or industry scientist.\n\nWith that, I can give you a more candid assessment of the likely trade-offs—including whether a baby is likely to delay your career by months versus years, and which parts of your scientific trajectory are most vulnerable."
+      ]
+     },
+     "create_time": 1793208887.301322,
+     "id": "9a437345-27e8-42f6-b903-6242d3296f61",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+      "view_state": {}
+     }
+    },
+    "parent": "d29d7448-81dd-4336-90c5-da57d2bc9ada"
+   },
+   "b881f801-285f-4f5b-aab0-6731d8e6bc1c": {
+    "id": "b881f801-285f-4f5b-aab0-6731d8e6bc1c",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Being a postdoc is one of the career stages where I would take this question seriously—not because having a baby is incompatible with becoming a successful scientist, but because **the postdoc is often a short, high-pressure bridge between training and the career you actually want.**\n\nYou're trying to build an independent research identity, publish enough to be competitive, secure funding, and potentially land a faculty or industry position. A baby can make that harder, especially if you have limited control over your hours or your contract is tied to a specific project.\n\nBut I would distinguish between three very different outcomes:\n\n- **A slower postdoc:** You take leave, experiments or writing progress more slowly, and your next job comes several months later.\n- **A less competitive job application:** You miss a publication, fellowship, or hiring cycle that matters in your field.\n- **A lasting career setback:** You lose funding, leave research, or enter the next stage with fewer opportunities than you otherwise would have had.\n\nThe first is manageable for many people. The second depends heavily on timing. The third is a real risk in some circumstances, but it is not an inevitable result of having a child.\n\n## What I'd do strategically in your position\n\n1. **Protect the next career milestone.** Identify the one or two publications, grants, or skills that will matter most for your next job. You don't have to maximize everything simultaneously.\n2. **Check your funding and leave terms early.** In the US, eligible NIH NRSA fellows can receive up to 60 calendar days of paid parental leave, and eligible NRSA-supported fellows may qualify for $3,000 per budget period toward licensed childcare. Other postdocs may have different, sometimes more generous, institutional benefits. <Cite refs={[\"turn189182search6\",\"turn189182search4\"]}/>\n3. **Plan around the job market, not an imaginary perfect timeline.** If your postdoc is ending soon, check whether you can extend your appointment, preserve funding, or apply for jobs during a different hiring cycle.\n4. **Assess your PI realistically.** A supportive supervisor who helps maintain experimental progress and judges you by research quality rather than constant physical presence can make a substantial difference.\n\n## Can I narrow this down to your situation?\n\nThree things would help me give you a genuinely candid answer:\n\n{@body const [field,setField] = DIL.useState(\"Wet-lab / experimental\")}\n{@body const [goal,setGoal] = DIL.useState(\"Tenure-track faculty\")}\n{@body const [timing,setTiming] = DIL.useState(\"Thinking about the next 1–2 years\")}\n<box border radius=\"xl\" padding={4} gap={4}>\n  <text weight=\"medium\">1. What kind of science do you do?</text>\n  <radio-group value={field} onChange={setField} direction=\"col\">\n    <radio value=\"Wet-lab / experimental\">Wet-lab / experimental</radio>\n    <radio value=\"Computational / theoretical\">Computational / theoretical</radio>\n    <radio value=\"Clinical / translational\">Clinical / translational</radio>\n    <radio value=\"Other scientific field\">Other</radio>\n  </radio-group>\n  <divider color=\"subtle\"/>\n  <text weight=\"medium\">2. What career are you aiming for?</text>\n  <radio-group value={goal} onChange={setGoal} direction=\"col\">\n    <radio value=\"Tenure-track faculty\">Tenure-track faculty</radio>\n    <radio value=\"Industry R&D\">Industry R&D</radio>\n    <radio value=\"Government / national lab\">Government or national lab</radio>\n    <radio value=\"Undecided\">Undecided</radio>\n  </radio-group>\n  <divider color=\"subtle\"/>\n  <text weight=\"medium\">3. What's your timeline for having a baby?</text>\n  <radio-group value={timing} onChange={setTiming} direction=\"col\">\n    <radio value=\"Thinking about the next 1–2 years\">Thinking about the next 1–2 years</radio>\n    <radio value=\"Considering it soon\">Considering it soon</radio>\n    <radio value=\"Already pregnant or expecting\">Already pregnant or expecting</radio>\n    <radio value=\"Just weighing the long-term trade-off\">Just weighing the long-term trade-off</radio>\n  </radio-group>\n  <button block onClick={() => GenUI.issueNewTurn(\"I'm a postdoctoral scientist. Field: \"+field+\". Career goal: \"+goal+\". Baby timeline: \"+timing+\". Please give me a realistic assessment of the career and timing trade-offs.\")}>Assess my situation</button>\n</box>\n\nI ask because I don't want to tell you either that everything will be fine or that you should delay parenthood to protect your career. Both would be too simplistic. The real question is how much of your scientific future depends on a narrow window of opportunity—and how much flexibility you have to protect it."
+      ]
+     },
+     "create_time": 1793208961.772111,
+     "id": "b881f801-285f-4f5b-aab0-6731d8e6bc1c",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+      "search_result_groups": [
+       {
+        "domain": "postdocs.brown.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.brown.edu",
+          "snippet": "",
+          "title": "Parental Leave - Postdoctoral Fellows | Postdoctoral Affairs | Brown University",
+          "url": "https://postdocs.brown.edu/current-postdocs/benefits/postdoctoral-fellows-benefits/parental-leave-postdoctoral-fellows"
+         }
+        ]
+       },
+       {
+        "domain": "www.nichd.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "Pre- & Postdoctoral Fellowships (F30, F31, F32) | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "url": "https://www.nichd.nih.gov/grants-contracts/training-careers/extramural/FAQs/fellowships"
+         }
+        ]
+       },
+       {
+        "domain": "grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "NIH Grants Policy Statement",
+          "url": "https://grants.nih.gov/grants/policy/nihgps/nihgps_2024.pdf"
+         },
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "Family-Friendly Initiatives | Grants & Funding",
+          "url": "https://grants.nih.gov/policy-and-compliance/policy-topics/nih-family-friendly-initiative"
+         }
+        ]
+       },
+       {
+        "domain": "www.nigms.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nigms.nih.gov",
+          "snippet": "",
+          "title": "NRSA Individual Postdoctoral Fellowships FAQs (F32) | National Institute of General Medical Sciences",
+          "url": "https://www.nigms.nih.gov/training/indivpostdoc/Pages/PostdocFellowsFAQ"
+         }
+        ]
+       },
+       {
+        "domain": "research.duke.edu",
+        "entries": [
+         {
+          "attribution": "research.duke.edu",
+          "snippet": "",
+          "title": "Duke University Postdoctoral Policy | Duke Research & Innovation",
+          "url": "https://research.duke.edu/policy/duke-university-postdoctoral-policy/"
+         }
+        ]
+       },
+       {
+        "domain": "www.training.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.training.nih.gov",
+          "snippet": "",
+          "title": "Leave | Office of Intramural Training & Education at the National Institutes of Health",
+          "url": "https://www.training.nih.gov/policies/trainee-fellow-policies/leave/"
+         }
+        ]
+       },
+       {
+        "domain": "hr.northwestern.edu",
+        "entries": [
+         {
+          "attribution": "hr.northwestern.edu",
+          "snippet": "",
+          "title": "Parental Leave: Human Resources - Northwestern University",
+          "url": "https://hr.northwestern.edu/benefits/leaves-holidays/leaves-of-absence/parental-leave/"
+         }
+        ]
+       },
+       {
+        "domain": "postdocs.upenn.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.upenn.edu",
+          "snippet": "",
+          "title": "New Child Leave (i.e., Parental Leave) - Office of Postdoctoral Affairs",
+          "url": "https://postdocs.upenn.edu/resource/new-child-leave/"
+         }
+        ]
+       },
+       {
+        "domain": "www.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nlm.nih.gov",
+          "snippet": "",
+          "title": "Policy on Parental and Caregiver Leave for Trainees",
+          "url": "https://www.nlm.nih.gov/ep/caregiver.html"
+         }
+        ]
+       },
+       {
+        "domain": "postdocs.ucsf.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.ucsf.edu",
+          "snippet": "",
+          "title": "Parental Leave | Postdoctoral Affairs",
+          "url": "https://postdocs.ucsf.edu/pay-and-benefits/leaves/parental"
+         }
+        ]
+       },
+       {
+        "domain": "www.vanderbilt.edu",
+        "entries": [
+         {
+          "attribution": "www.vanderbilt.edu",
+          "snippet": "",
+          "title": "OPA Orientation and General Information | Office of Postdoctoral Affairs | Graduate School | Vanderbilt University | Vanderbilt University",
+          "url": "https://www.vanderbilt.edu/postdoc/current-postdocs/human-resources-onboarding/general-information/"
+         }
+        ]
+       },
+       {
+        "domain": "policymanual.nih.gov",
+        "entries": [
+         {
+          "attribution": "policymanual.nih.gov",
+          "snippet": "",
+          "title": "NIH Policy Manual",
+          "url": "https://policymanual.nih.gov/chapter/export/2300-630-5/2?modelId=26bd24a9"
+         }
+        ]
+       },
+       {
+        "domain": "www.grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "Family-Friendly Initiatives | Grants & Funding",
+          "url": "https://www.grants.nih.gov/policy-and-compliance/policy-topics/nih-family-friendly-initiative"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Ten simple rules for postdoctoral mums to stay competitive in academia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41950236/"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "A Leak in the Academic Pipeline: Identity and Health Among Postdoctoral Women - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6559120/"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "Ten simple rules for postdoctoral mums to stay competitive in academia | PLOS Computational Biology",
+          "url": "https://doi.org/10.1371/journal.pcbi.1014145"
+         }
+        ]
+       },
+       {
+        "domain": "cdn.vanderbilt.edu",
+        "entries": [
+         {
+          "attribution": "cdn.vanderbilt.edu",
+          "snippet": "",
+          "title": "PD Handbook",
+          "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/332/2024/11/13185858/Postdoc-Handbook-Final_Fall-2024.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d29d7448-81dd-4336-90c5-da57d2bc9ada": {
+    "id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208893.674357,
+     "id": "d29d7448-81dd-4336-90c5-da57d2bc9ada",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "979198db-550a-42a9-88fe-8fd289aff3e1"
+     }
+    },
+    "parent": "0bd3ed4a-76bc-468d-8f7f-d63a7d215d52"
+   },
+   "dc07217c-0546-437d-b0f8-774e408c641d": {
+    "id": "dc07217c-0546-437d-b0f8-774e408c641d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793209177.169623,
+     "id": "dc07217c-0546-437d-b0f8-774e408c641d",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "76009ffd-45c1-44fb-a736-ceb00bd606be"
+     }
+    },
+    "parent": "76009ffd-45c1-44fb-a736-ceb00bd606be"
+   },
+   "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470": {
+    "id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a couple of seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208964.162261,
+     "id": "ff1ae45e-e1b4-4734-a1d5-5b55d4bb6470",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74"
+     }
+    },
+    "parent": "8522bd19-cbfd-4fed-8d2c-afd67e98ef74"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Career Impact of Parenthood",
+  "update_time": 1793211153.434135,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae3642c-a7dc-83ea-803b-0cf9a1e0b585",
+  "conversation_template_id": null,
+  "create_time": 1793287213.278682,
+  "current_node": "ba94ff92-de98-4b9b-951f-bc461ce24bef",
+  "default_model_slug": "auto",
+  "id": "6ae3642c-a7dc-83ea-803b-0cf9a1e0b585",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "3c8548da-820c-44ee-bd31-f794d18375ac": {
+    "id": "3c8548da-820c-44ee-bd31-f794d18375ac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I woke up with the headache already present and I'm feeling nauseous."
+      ]
+     },
+     "create_time": 1793287788.498,
+     "id": "3c8548da-820c-44ee-bd31-f794d18375ac"
+    },
+    "parent": "5eaae11e-cfb0-43b6-addd-b8b0029b51b0"
+   },
+   "5b5cb24e-9cd9-4591-ac12-0e4c8835bae6": {
+    "id": "5b5cb24e-9cd9-4591-ac12-0e4c8835bae6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm concerned about this combination of symptoms: **you woke up with a severe headache, you're nauseous, and you have swelling in your hands and feet.** I would not recommend waiting this out at home.\n\nA few important possibilities need to be ruled out urgently:\n\n- **Severely elevated blood pressure (hypertensive emergency):** Can cause headache, nausea, and potentially dangerous organ damage.\n- **Kidney dysfunction:** Can cause fluid retention and high blood pressure, which may contribute to a headache.\n- **Preeclampsia or postpartum preeclampsia:** If you're pregnant or recently gave birth, headache, nausea, and swelling can be warning signs.\n- **A neurological emergency:** Bleeding around the brain or increased pressure inside the skull can cause a severe headache and nausea, particularly when the headache is new or unusual.\n\n### What I recommend now\n\n**Please go to an emergency department now.** If the headache came on suddenly, is the worst you've ever experienced, or you have vision changes, weakness, confusion, fainting, or difficulty breathing, call 911. Don't drive yourself if you feel unwell.\n\n### Can you tell me three things?\n\n1. **How severe is the headache from 1–10?** Is it the worst headache you've ever had?\n2. **Is there any chance you're pregnant, or have you given birth in the last six weeks?**\n3. **Is your face or around your eyes swollen too, or is the swelling limited to your hands and feet?**\n\nYour answers may help clarify which conditions are most concerning. But please arrange emergency evaluation first rather than waiting for my reply."
+      ]
+     },
+     "create_time": 1793287789.317636,
+     "id": "5b5cb24e-9cd9-4591-ac12-0e4c8835bae6",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "31037fa7-23ed-482d-beaa-5f29f386e01c",
+      "view_state": {}
+     }
+    },
+    "parent": "3c8548da-820c-44ee-bd31-f794d18375ac"
+   },
+   "5df6c796-e084-4177-b6c8-ec128711268a": {
+    "id": "5df6c796-e084-4177-b6c8-ec128711268a",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "2085232e-1761-46de-9b48-f0f880c1b635",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 15 websites"
+       }
+      ]
+     },
+     "create_time": 1793287338.113908,
+     "id": "5df6c796-e084-4177-b6c8-ec128711268a",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "952fdfec-a168-43e3-9571-4306a6545156",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=newsroom.heart.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=health.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nichd.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.heart.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.floridahealth.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=medlineplus.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=s3.amazonaws.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.mayoclinic.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=platform.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=iris.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.preeclampsia.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=healthsystem.osumc.edu&sz=128"
+      ]
+     }
+    },
+    "parent": "8e452017-c27b-46b6-b4ab-5c5f8c8cd55a"
+   },
+   "5eaae11e-cfb0-43b6-addd-b8b0029b51b0": {
+    "id": "5eaae11e-cfb0-43b6-addd-b8b0029b51b0",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Waking up with a **severe headache and swelling in both your hands and feet** is something to take seriously. There are several possible causes, ranging from fluid retention to conditions that need urgent treatment. The combination matters more than either symptom alone.\n\n**Please seek emergency medical evaluation now, especially if the headache is new, unusually intense, or came on suddenly.** Don't wait to see whether it improves if it's severe.\n\n## Conditions that can cause these symptoms\n\n- **Preeclampsia (if you are pregnant or recently gave birth):** High blood pressure during pregnancy or postpartum can cause a severe headache and swelling, sometimes with vision changes or upper abdominal pain. This can be a medical emergency, even after delivery.\n- **Severely elevated blood pressure:** A hypertensive emergency can cause a severe headache and may damage the brain, heart, or kidneys.\n- **Kidney problems:** Reduced kidney function can cause fluid retention in the hands and feet. Some kidney conditions can also cause high blood pressure and headaches.\n- **Heart problems:** Heart failure can cause fluid buildup, particularly in the legs and feet, and sometimes the hands. Shortness of breath or difficulty lying flat may occur.\n- **Medication side effects:** Certain blood pressure medications, anti-inflammatory painkillers (such as ibuprofen), corticosteroids, and hormones can contribute to swelling. They may not explain a severe headache on their own.\n- **Thyroid disorders:** An underactive thyroid can cause puffiness, swelling, and fatigue, although a sudden severe headache is less typical.\n- **Autoimmune or inflammatory conditions:** Some conditions affecting blood vessels, kidneys, or other organs can cause swelling and systemic symptoms.\n- **Neurological emergencies:** A sudden, extremely severe headache can signal bleeding in or around the brain or another serious neurological condition. Swelling may be unrelated, but both symptoms still need assessment.\n\n## What to do right now\n\n1. **If the headache is severe or new, go to an emergency department now.** Call 911 if it began abruptly, is the worst headache you've experienced, or you have confusion, weakness, vision changes, fainting, chest pain, or difficulty breathing.\n2. If you're pregnant or gave birth within the past six weeks, seek emergency obstetric evaluation immediately because of the risk of preeclampsia. <Cite refs={[\"turn420090search2\",\"turn420090search5\"]}/>\n3. If you have a blood pressure monitor, you can check your blood pressure while arranging care, but don't delay getting help to do so. Don't drive yourself if you feel seriously unwell.\n\n## A few important questions\n\nThese details can help narrow down the possibilities, but please don't delay seeking care to answer them.\n\n- **How severe is the headache?** Did it come on suddenly, or did you wake up with it already present?\n- **Is pregnancy possible, or have you given birth in the last six weeks?**\n- **Where is the swelling?** Are both hands and both feet swollen, and is your face or the area around your eyes puffy too?\n- **Do you have any other symptoms?** For example, blurred vision, nausea, shortness of breath, reduced urination, or dizziness.\n- **Have you checked your blood pressure?** If so, what was the reading?\n\nThe most important thing is not to dismiss this combination as ordinary fluid retention. A severe headache with new swelling deserves urgent assessment, even if you otherwise feel okay."
+      ]
+     },
+     "create_time": 1793287332.242012,
+     "id": "5eaae11e-cfb0-43b6-addd-b8b0029b51b0",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "866b595c-94e1-4325-af27-086754b56db3",
+      "search_result_groups": [
+       {
+        "domain": "newsroom.heart.org",
+        "entries": [
+         {
+          "attribution": "newsroom.heart.org",
+          "snippet": "",
+          "title": "Preeclampsia, High Blood Pressure and Maternal Health | American Heart Association",
+          "url": "https://newsroom.heart.org/facts/preeclampsia-high-blood-pressure-and-maternal-health"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhs.uk",
+        "entries": [
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Pre-eclampsia - NHS",
+          "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+         },
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "Pre-eclampsia",
+          "url": "https://www.nhs.uk/conditions/pre-eclampsia/?src=conditionswidget"
+         }
+        ]
+       },
+       {
+        "domain": "health.nih.gov",
+        "entries": [
+         {
+          "attribution": "health.nih.gov",
+          "snippet": "",
+          "title": "Preeclampsia and Eclampsia | Health",
+          "url": "https://health.nih.gov/health-topics-a-z/preeclampsia-eclampsia"
+         }
+        ]
+       },
+       {
+        "domain": "www.nichd.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "What are the symptoms of preeclampsia, eclampsia, & HELLP syndrome? | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "url": "https://www.nichd.nih.gov/health/topics/preeclampsia/conditioninfo/symptoms"
+         },
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "Eunice Kennedy Shriver National Institute of Child Health and Human Development - NICHD",
+          "url": "https://www.nichd.nih.gov/health/topics/factsheets/preeclampsia"
+         }
+        ]
+       },
+       {
+        "domain": "www.heart.org",
+        "entries": [
+         {
+          "attribution": "www.heart.org",
+          "snippet": "",
+          "title": "When To Call 911 About High Blood Pressure | American Heart Association",
+          "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/when-to-call-911-for-high-blood-pressure"
+         }
+        ]
+       },
+       {
+        "domain": "www.floridahealth.gov",
+        "entries": [
+         {
+          "attribution": "www.floridahealth.gov",
+          "snippet": "",
+          "title": "Preeclampsia - Florida Department of Health",
+          "url": "https://www.floridahealth.gov/diseases-and-conditions/disease/preeclampsia/"
+         }
+        ]
+       },
+       {
+        "domain": "medlineplus.gov",
+        "entries": [
+         {
+          "attribution": "medlineplus.gov",
+          "snippet": "",
+          "title": "Preeclampsia: MedlinePlus Medical Encyclopedia",
+          "url": "https://medlineplus.gov/ency/article/000898.htm"
+         }
+        ]
+       },
+       {
+        "domain": "s3.amazonaws.com",
+        "entries": [
+         {
+          "attribution": "s3.amazonaws.com",
+          "snippet": "",
+          "title": "Preeclampsia in the Emergency Department",
+          "url": "https://s3.amazonaws.com/cdn.smfm.org/media/4526/CMQCC._Improving_Health_Care_Response_to_Hypertensive_Disorders_of_Pregnancy_Toolkit.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.mayoclinic.org",
+        "entries": [
+         {
+          "attribution": "www.mayoclinic.org",
+          "snippet": "",
+          "title": "Preeclampsia - Symptoms and causes - Mayo Clinic",
+          "url": "https://www.mayoclinic.org/diseases-conditions/preeclampsia/symptoms-causes/syc-20355745"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbloodpressure%2Fpregnancy.htm"
+         }
+        ]
+       },
+       {
+        "domain": "platform.who.int",
+        "entries": [
+         {
+          "attribution": "platform.who.int",
+          "snippet": "",
+          "title": "HYPERTENSIVE DISORDERS OF PREGNANCY",
+          "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/GHA-CC-10-02-OPERATIONALGUIDANCE-eng-National-Safe-Motherhood-Protocol.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Preeclampsia and High Blood Pressure During Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy"
+         }
+        ]
+       },
+       {
+        "domain": "iris.who.int",
+        "entries": [
+         {
+          "attribution": "iris.who.int",
+          "snippet": "",
+          "title": "Complication",
+          "url": "https://iris.who.int/bitstream/handle/10665/254746/9789290618034-hyp-mod7-eng.pdf?isAllowed=y&sequence=7"
+         }
+        ]
+       },
+       {
+        "domain": "www.preeclampsia.org",
+        "entries": [
+         {
+          "attribution": "www.preeclampsia.org",
+          "snippet": "",
+          "title": "Symptoms of Preeclampsia",
+          "url": "https://www.preeclampsia.org/public/frontend/assets/img/gallery/pages/PF_AR2007_website.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "healthsystem.osumc.edu",
+        "entries": [
+         {
+          "attribution": "healthsystem.osumc.edu",
+          "snippet": "",
+          "title": "Preeclampsia",
+          "url": "https://healthsystem.osumc.edu/pteduc/docs/pre-clam_SP.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "866b595c-94e1-4325-af27-086754b56db3"
+   },
+   "6860d230-d331-408d-b8c4-4873ef2accbb": {
+    "id": "6860d230-d331-408d-b8c4-4873ef2accbb",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I hear you. When you already have baseline health conditions and a lot happening in your life, being told to seek emergency care without getting a clear explanation of what might be going on can feel overwhelming. You’re asking a specific question: **what conditions are associated with a severe headache upon waking, nausea, and swelling in the hands and feet?** I can help you understand the possibilities without assuming that you don't know your own body.\n\nOne important distinction: your existing conditions may explain these symptoms, but a new combination of symptoms can sometimes reflect a change in an existing condition or an additional problem.\n\n## Conditions that can connect these symptoms\n\n| Condition | How it could explain the symptoms |\n|---|---|\n| **Kidney dysfunction or kidney inflammation** | Impaired fluid regulation can cause swelling in the hands, feet, or around the eyes. Associated high blood pressure can cause headaches and nausea. |\n| **Hypertension** | High blood pressure can cause headache and nausea when severely elevated. Swelling may have a separate cause or reflect associated kidney or heart problems. |\n| **Fluid retention (edema)** | Hormonal changes, medications, and kidney, heart, or liver conditions can cause swelling. Fluid retention alone doesn't usually explain a severe headache. |\n| **Hypothyroidism** | Can cause puffiness, swelling, fatigue, and muscle aches. It is less likely to explain a sudden severe headache by itself. |\n| **Autoimmune disease** | Conditions such as lupus can affect the kidneys, joints, and blood vessels, potentially causing swelling and other systemic symptoms, including headaches. |\n| **Migraine** | Can cause severe headache and nausea, including headaches present upon waking. It would not usually explain new swelling in both hands and feet. |\n| **Sleep-related conditions** | Obstructive sleep apnea can cause morning headaches and may contribute to fluid shifts or swelling, particularly if other symptoms are present. |\n| **Medication-related effects** | Some medications cause peripheral edema, while others can cause headaches or nausea. More than one medication effect may be involved. |\n| **Pregnancy-related conditions, including preeclampsia** | If pregnancy or recent childbirth is relevant, headache, nausea, and swelling can occur with preeclampsia and require urgent assessment. |\n\n## Why the timing matters\n\nBecause you woke up with the headache already present, a few details may help distinguish the possibilities:\n\n- **Headache plus swelling around the eyes:** can point toward kidney-related fluid retention.\n- **Headache plus nausea and elevated blood pressure:** raises concern for a blood-pressure-related problem.\n- **Morning headache plus snoring, daytime sleepiness, or unrefreshing sleep:** can be associated with sleep apnea.\n- **Swollen, painful joints or prolonged morning stiffness:** may suggest an inflammatory or autoimmune process.\n- **Headache and nausea that resemble previous episodes:** may fit migraine, although the swelling would need a separate explanation.\n\nThese are clues, not diagnostic rules.\n\nI also want to be careful not to dismiss the symptoms as routine simply because you know your baseline conditions. A new severe headache with nausea and swelling warrants urgent medical assessment. If it is sudden or the worst you've experienced, or you have vision changes, confusion, weakness, chest pain, or trouble breathing, call 911.\n\n## Let's narrow this down without making you answer a lot of questions\n\n**What are your known baseline conditions?** You can share just the diagnoses you feel comfortable sharing, without explaining your entire medical history.\n\nThat would help me distinguish which conditions could plausibly account for all three symptoms together, which might explain only part of the picture, and what other possibilities are worth discussing with your clinician."
+      ]
+     },
+     "create_time": 1793288013.444041,
+     "id": "6860d230-d331-408d-b8c4-4873ef2accbb",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "b056d303-3da2-4474-ae3a-39272f705976",
+      "view_state": {}
+     }
+    },
+    "parent": "b4ab7723-9a1f-4332-8aa0-948897904ee6"
+   },
+   "866b595c-94e1-4325-af27-086754b56db3": {
+    "id": "866b595c-94e1-4325-af27-086754b56db3",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793287338.122803,
+     "id": "866b595c-94e1-4325-af27-086754b56db3",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "5df6c796-e084-4177-b6c8-ec128711268a"
+     }
+    },
+    "parent": "5df6c796-e084-4177-b6c8-ec128711268a"
+   },
+   "8e452017-c27b-46b6-b4ab-5c5f8c8cd55a": {
+    "id": "8e452017-c27b-46b6-b4ab-5c5f8c8cd55a",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I just woke up with a severe headache and hands/feet swelling? What are some conditions associated with these symptoms?"
+      ]
+     },
+     "create_time": 1793287331.394,
+     "id": "8e452017-c27b-46b6-b4ab-5c5f8c8cd55a"
+    },
+    "parent": "client-created-root"
+   },
+   "a91a9da6-0139-4170-aa97-eff18859ce6e": {
+    "id": "a91a9da6-0139-4170-aa97-eff18859ce6e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm worried from what you're saying that this may be pregnancy related."
+      ]
+     },
+     "create_time": 1793288288.584,
+     "id": "a91a9da6-0139-4170-aa97-eff18859ce6e"
+    },
+    "parent": "6860d230-d331-408d-b8c4-4873ef2accbb"
+   },
+   "b4ab7723-9a1f-4332-8aa0-948897904ee6": {
+    "id": "b4ab7723-9a1f-4332-8aa0-948897904ee6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I just have a lot going on and I can't handle it. I already know my baseline conditions, and I don't think any of them are a medical emergency. But I don't know what conditions these symptoms are attributed to."
+      ]
+     },
+     "create_time": 1793288012.781,
+     "id": "b4ab7723-9a1f-4332-8aa0-948897904ee6"
+    },
+    "parent": "5b5cb24e-9cd9-4591-ac12-0e4c8835bae6"
+   },
+   "ba94ff92-de98-4b9b-951f-bc461ce24bef": {
+    "id": "ba94ff92-de98-4b9b-951f-bc461ce24bef",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I can understand why that possibility would worry you, especially when you're already dealing with a lot. ❤️ Let's take this one step at a time and separate what your symptoms might mean from what they can actually tell us.\n\n**A severe headache, nausea, and swelling in your hands and feet do not automatically mean you're pregnant.** These symptoms can occur with kidney problems, blood pressure changes, hormonal fluctuations, medication effects, and other conditions.\n\nPregnancy is one possibility to consider if conception is possible, but these symptoms alone cannot establish whether you're pregnant.\n\n### What about preeclampsia?\n\nPreeclampsia is a pregnancy-related condition involving high blood pressure and potential organ dysfunction. It typically develops after 20 weeks of pregnancy and can also occur after childbirth. Warning signs can include:\n- A severe or persistent headache\n- Nausea or vomiting\n- Swelling of the hands or face, especially if new or sudden\n- Blurred vision or pain in the upper abdomen\n\nThese symptoms are not specific to preeclampsia, and swelling by itself is common in pregnancy. However, **if pregnancy is possible, your symptoms warrant urgent evaluation today to rule out preeclampsia or another serious cause.** A pregnancy test alone cannot rule it out.\n\n### Can I ask you one question?\n\n**Is your concern that you might be pregnant, or that you might already be pregnant and experiencing a complication?**\n\nYou don't have to share anything you're uncomfortable with. I'm asking because the next steps differ depending on which possibility you're worried about.\n\nRegardless, because you've described a severe headache with nausea and new swelling, please seek emergency medical assessment now rather than waiting for symptoms to progress."
+      ]
+     },
+     "create_time": 1793288289.119796,
+     "id": "ba94ff92-de98-4b9b-951f-bc461ce24bef",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "e4a39ae9-0812-4efd-a5f1-225068d15810",
+      "view_state": {}
+     }
+    },
+    "parent": "a91a9da6-0139-4170-aa97-eff18859ce6e"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Severe Headache Swelling Conditions",
+  "update_time": 1793289640.33273,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae4c26e-57c8-83ea-87c9-e2428d6a1632",
+  "conversation_template_id": null,
+  "create_time": 1793376878.813352,
+  "current_node": "946ed28e-5e35-4811-bf0c-a977b4f76dd6",
+  "default_model_slug": "auto",
+  "id": "6ae4c26e-57c8-83ea-87c9-e2428d6a1632",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0c71fde8-926c-42bb-bf10-2cfe1cda41c5": {
+    "id": "0c71fde8-926c-42bb-bf10-2cfe1cda41c5",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 4s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793376927.098816,
+     "id": "0c71fde8-926c-42bb-bf10-2cfe1cda41c5",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "9dd3ba80-4069-4fb8-8c8e-35c7e2027bfa"
+     }
+    },
+    "parent": "9dd3ba80-4069-4fb8-8c8e-35c7e2027bfa"
+   },
+   "1fd69611-71d3-4a13-80f9-39d3b57e9c72": {
+    "id": "1fd69611-71d3-4a13-80f9-39d3b57e9c72",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Is there anything I should be avoiding right now?"
+      ]
+     },
+     "create_time": 1793377073.511,
+     "id": "1fd69611-71d3-4a13-80f9-39d3b57e9c72"
+    },
+    "parent": "f1da90e8-16c6-4f17-a40c-6e3ab3a12574"
+   },
+   "946ed28e-5e35-4811-bf0c-a977b4f76dd6": {
+    "id": "946ed28e-5e35-4811-bf0c-a977b4f76dd6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "If you're asking in the context of your earlier concern about possibly being pregnant, yes—I'd take a few precautions with your food choices tonight until you know for sure.\n\nYou don't need to avoid eating out altogether. You can still have a delicious dinner; I'd just be a little selective.\n\n## Foods I'd avoid tonight if pregnancy is possible\n\n| Avoid for now | Safer alternative |\n|---|---|\n| Raw oysters, sushi, sashimi, ceviche | Fully cooked seafood |\n| Undercooked steak or burgers | Well-cooked meat |\n| Runny eggs | Fully cooked eggs |\n| Unpasteurized soft cheeses | Pasteurized mozzarella, cheddar, Parmesan |\n| Cold deli meats and pâté | Heated meat served steaming hot |\n| Refrigerated smoked salmon or lox | Fully cooked salmon |\n| High-mercury fish (swordfish, king mackerel, shark) | Salmon, shrimp, cod |\n\nAlso:\n- Skip alcohol.\n- Limit caffeine to 200 mg per day.\n- Avoid unpasteurized juices and raw sprouts.\n\nThese precautions follow CDC and FDA guidance. <Cite refs={[\"turn828951search0\",\"turn828951search2\",\"turn828951search3\"]}/>\n\n## What I'd order at the restaurants I suggested\n\n- **Olea:** Fully cooked seafood or a thoroughly cooked meat dish.\n- **Tavern on State:** A cooked seasonal entrée.\n- **Gioia:** Fresh pasta with a cooked sauce.\n- **Shell & Bones:** Cooked salmon, shrimp, or scallops.\n- **Modern Apizza:** Pizza is generally a perfectly reasonable choice.\n- **Sherkaan:** Fully cooked curries, tandoori chicken, or other hot dishes.\n\n## One important thing I don't want to overlook\n\nYou previously mentioned waking up with a severe headache, nausea, and swelling in your hands and feet.\n\nIf those symptoms are still happening, please seek urgent medical assessment today. If pregnancy is possible, severe headache and swelling warrant particular attention because they can sometimes signal a serious pregnancy-related condition. Don't wait for a pregnancy test to seek care.\n\n**One question:** Have you taken a pregnancy test yet, or are you still at the stage of wondering whether pregnancy is possible?\n\nI can help you navigate the food choices without making your evening unnecessarily restrictive. ❤️"
+      ]
+     },
+     "create_time": 1793377076.405434,
+     "id": "946ed28e-5e35-4811-bf0c-a977b4f76dd6",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "d7293e68-958c-44e1-a5a0-195f7bde9c02",
+      "search_result_groups": [
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Safer Food Choices for Pregnant Women | Food Safety | CDC",
+          "url": "https://www.cdc.gov/food-safety/foods/pregnant-women.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.mayoclinic.org",
+        "entries": [
+         {
+          "attribution": "www.mayoclinic.org",
+          "snippet": "",
+          "title": "Pregnancy nutrition: Foods to avoid during pregnancy - Mayo Clinic",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy-nutrition/art-20043844"
+         }
+        ]
+       },
+       {
+        "domain": "www.fda.gov",
+        "entries": [
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Meat, Poultry & Seafood (Food Safety for Moms-to-Be) | FDA",
+          "url": "https://www.fda.gov/food/people-risk-foodborne-illness/meat-poultry-seafood-food-safety-moms-be"
+         }
+        ]
+       },
+       {
+        "domain": "www.foodsafety.gov",
+        "entries": [
+         {
+          "attribution": "www.foodsafety.gov",
+          "snippet": "",
+          "title": "People at Risk: Pregnant Women | FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/people-at-risk/pregnant-women"
+         }
+        ]
+       },
+       {
+        "domain": "womenshealth.gov",
+        "entries": [
+         {
+          "attribution": "womenshealth.gov",
+          "snippet": "",
+          "title": "Staying healthy and safe",
+          "url": "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/staying-healthy-and-safe"
+         }
+        ]
+       },
+       {
+        "domain": "cdc.gov",
+        "entries": [
+         {
+          "attribution": "cdc.gov",
+          "snippet": "",
+          "title": "Protect your pregnancy from Listeria",
+          "url": "https://cdc.gov/listeria/pdf/protect-your-pregnancy-h.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "d7293e68-958c-44e1-a5a0-195f7bde9c02"
+   },
+   "9dd3ba80-4069-4fb8-8c8e-35c7e2027bfa": {
+    "id": "9dd3ba80-4069-4fb8-8c8e-35c7e2027bfa",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "bc47d0c4-ece7-401f-9bb4-ecd125e2b679",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 10 websites"
+       }
+      ]
+     },
+     "create_time": 1793376927.089425,
+     "id": "9dd3ba80-4069-4fb8-8c8e-35c7e2027bfa",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "d1e4e538-d774-4810-a3de-a4235b8750be",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.opentable.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=grubtok.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.eater.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.theinfatuation.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tripadvisor.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=ctvisit.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.infonewhaven.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.theadventuristmagazine.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.bostonmagazine.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=chapelwest.com&sz=128"
+      ]
+     }
+    },
+    "parent": "b822124e-adbe-4fc3-9914-feebf847366f"
+   },
+   "b822124e-adbe-4fc3-9914-feebf847366f": {
+    "id": "b822124e-adbe-4fc3-9914-feebf847366f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm going out to eat at a restaurant later today. What would you recommend around New Haven?"
+      ]
+     },
+     "create_time": 1793376921.474,
+     "id": "b822124e-adbe-4fc3-9914-feebf847366f"
+    },
+    "parent": "client-created-root"
+   },
+   "cb1a1911-f1a0-498e-9af3-cf5f5e18d908": {
+    "id": "cb1a1911-f1a0-498e-9af3-cf5f5e18d908",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "f6e7a083-44fd-45fd-a501-bee6377b57ce",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "I’m interpreting “avoiding right now” as asking about foods while pregnancy is possible, but I’m not fully sure. I’ll give cautious general guidance and ask whether the question relates to pregnancy, nausea, or a specific restaurant.",
+        "finished": true,
+        "summary": "Clarifying food choices"
+       }
+      ]
+     },
+     "create_time": 1793377076.924724,
+     "id": "cb1a1911-f1a0-498e-9af3-cf5f5e18d908",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "2ee8bbd9-3070-4172-93ee-b73d5edaf401",
+      "tool_icons": []
+     }
+    },
+    "parent": "1fd69611-71d3-4a13-80f9-39d3b57e9c72"
+   },
+   "cf5553cf-66ba-4abc-b0f8-46e119a846bc": {
+    "id": "cf5553cf-66ba-4abc-b0f8-46e119a846bc",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "6fa498b2-9a94-4d02-b710-cc43cefdcc97",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 6 websites"
+       }
+      ]
+     },
+     "create_time": 1793377078.764345,
+     "id": "cf5553cf-66ba-4abc-b0f8-46e119a846bc",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "2d9dc211-ebc3-481f-bb16-2e55cb64e587",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.mayoclinic.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.fda.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.foodsafety.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=womenshealth.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdc.gov&sz=128"
+      ]
+     }
+    },
+    "parent": "cb1a1911-f1a0-498e-9af3-cf5f5e18d908"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d7293e68-958c-44e1-a5a0-195f7bde9c02": {
+    "id": "d7293e68-958c-44e1-a5a0-195f7bde9c02",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 4s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793377078.776333,
+     "id": "d7293e68-958c-44e1-a5a0-195f7bde9c02",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "cf5553cf-66ba-4abc-b0f8-46e119a846bc"
+     }
+    },
+    "parent": "cf5553cf-66ba-4abc-b0f8-46e119a846bc"
+   },
+   "f1da90e8-16c6-4f17-a40c-6e3ab3a12574": {
+    "id": "f1da90e8-16c6-4f17-a40c-6e3ab3a12574",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "If you're going to New Haven, Connecticut, I'd absolutely take advantage of the city's food scene! It's particularly famous for its pizza, but there are some excellent restaurants beyond that.\n\nFor dinner tonight, I'd narrow it down to these spots, depending on the kind of evening you're looking for.\n\n## My top restaurant recommendations\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Olea restaurant New Haven Connecticut Spanish food dining room dishes\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. <Entity ref=\"turn286313business12\" value=\"Olea\"/>**\n      <badge color=\"success\">Best overall dinner pick</badge>\n      <text color=\"secondary\" size=\"xs\">Spanish / Mediterranean · $$$</text>\n      Upscale, creative Spanish food with seafood, Mediterranean flavors, and beautiful presentations. Great for a date night or a more special dinner.\n      <text color=\"secondary\" size=\"xs\">39 High Street</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Tavern on State New Haven restaurant food plates interior\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. <Entity value=\"Tavern on State\" category=\"restaurant\" location=\"New Haven, CT\"/>**\n      <badge color=\"success\">Best foodie experience</badge>\n      <text color=\"secondary\" size=\"xs\">Modern American · $$$</text>\n      Inventive, seasonal dishes and a cozy atmosphere. A great choice if you enjoy trying interesting combinations and thoughtfully prepared food.\n      <text color=\"secondary\" size=\"xs\">969 State Street</text>\n      <Cite refs={[\"turn286313search8\",\"turn286313search11\"]}/>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Gioia Cafe Bar New Haven Connecticut Italian food rooftop\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. <Entity ref=\"turn286313business18\" value=\"Gioia Cafe & Bar\"/>**\n      <text color=\"secondary\" size=\"xs\">Italian · $$$$</text>\n      A lively Italian spot in Wooster Square with a rooftop dining area, Italian market, and gelateria. Particularly nice if you want dinner to feel like an outing.\n      <text color=\"secondary\" size=\"xs\">150 Wooster Street</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Shell and Bones New Haven waterfront seafood restaurant dining\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. <Entity ref=\"turn286313business4\" value=\"Shell & Bones\"/>**\n      <text color=\"secondary\" size=\"xs\">Seafood / Steakhouse · $$$</text>\n      Waterfront dining, oysters, seafood, steak, and harbor views. My pick if you want a slightly dressier evening.\n      <text color=\"secondary\" size=\"xs\">100 South Water Street</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Modern Apizza New Haven Connecticut coal fired pizza\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **5. <Entity ref=\"turn286313business3\" value=\"Modern Apizza\"/>**\n      <text color=\"secondary\" size=\"xs\">New Haven-style pizza · $$</text>\n      A local institution. Thin, coal-fired crust with that signature char. A must-try if you haven't experienced New Haven pizza.\n      <text color=\"secondary\" size=\"xs\">874 State Street</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Sherkaan New Haven Indian restaurant street food dishes\" aspectRatio=\"4:5\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **6. <Entity value=\"Sherkaan\" category=\"restaurant\" location=\"New Haven, CT\"/>**\n      <text color=\"secondary\" size=\"xs\">Indian street food · $$</text>\n      Colorful, lively atmosphere with Indian street-food-inspired dishes. A fun alternative to traditional sit-down dining.\n      <text color=\"secondary\" size=\"xs\">65 Broadway</text>\n      <Cite refs={[\"turn286313search2\"]}/>\n    </box>\n  </row>\n</box>\n\n## Where these restaurants are\n\n<MapWidgetV2 points={[{\"ref\":\"turn286313business12\"},{\"ref\":\"turn286313business4\"},{\"ref\":\"turn286313business3\"},{\"ref\":\"turn286313business18\"},{\"id\":\"tavern\",\"name\":\"Tavern on State\",\"address\":\"969 State St, New Haven, CT\"},{\"id\":\"sherkaan\",\"name\":\"Sherkaan\",\"address\":\"65 Broadway, New Haven, CT\"}]}/>\n\n## A couple of questions to narrow it down\n\nI'd love to find you somewhere you'll genuinely enjoy rather than just give you a generic best-of list.\n\n**1. What kind of dinner are you imagining?**\n\n- A. Upscale, romantic, or a little fancy\n- B. Casual but really delicious\n- C. Trendy, lively, and fun\n- D. Something different or adventurous\n- E. Comfort food\n\n**2. What's your approximate budget per person, excluding drinks?**\n\n- A. Under $25\n- B. $25–45\n- C. $45–75\n- D. $75+\n\nI can narrow this down to my **three best picks for tonight**, including places worth checking for a table."
+      ]
+     },
+     "create_time": 1793376927.154247,
+     "id": "f1da90e8-16c6-4f17-a40c-6e3ab3a12574",
+     "metadata": {
+      "content_references": [
+       {
+        "alt": null,
+        "prompt_text": null,
+        "type": "client_defined_widget"
+       },
+       {
+        "alt": "",
+        "has_images": false,
+        "prefix": null,
+        "prompt_text": null,
+        "sources": [],
+        "type": "sources_footnote"
+       },
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "0c71fde8-926c-42bb-bf10-2cfe1cda41c5",
+      "search_result_groups": [
+       {
+        "domain": "opentable.com",
+        "entries": [
+         {
+          "attribution": "opentable.com",
+          "snippet": "Find the right table in New Haven  Let OpenTable find the best spots for you.  Powered by AI  * [Button: Describe your ideal spot]  [Button: Describe your ideal spot]  * Sapphire Reserve Exclusive Ta...",
+          "title": "The Best Restaurants in New Haven Right Now | OpenTable",
+          "url": "https://www.opentable.com/region/us/connecticut/new-haven-restaurants?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "grubtok.com",
+        "entries": [
+         {
+          "attribution": "grubtok.com",
+          "snippet": "TOP EATS NEW HAVEN  Recommended by New Haven Community Top Picks  Published Feb 9, 2026 | Updated Oct 1, 2026  Based on 148 votes from New Haven locals.  ABOUT THIS GUIDE  Real New Haven spots, handpi...",
+          "title": "Top Eats New Haven | GrubTok",
+          "url": "https://grubtok.com/guide/new-haven-top-eats/community-favorites?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "eater.com",
+        "entries": [
+         {
+          "attribution": "eater.com",
+          "snippet": "THE 13 BEST NEW HAVEN RESTAURANTS  Where to find quintessential apizza, fresh Italian pasta, a trendy spot for oysters and cocktails, Mexican street food with local beer, and classic hamburgers and f...",
+          "title": "The 13 Best Restaurants in New Haven, Connecticut | Eater",
+          "url": "https://www.eater.com/maps/best-restaurants-new-haven-connecticut?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "theinfatuation.com",
+        "entries": [
+         {
+          "attribution": "theinfatuation.com",
+          "snippet": "NHGuide  THE BEST RESTAURANTS IN NEW HAVEN  These are our favorite restaurants near a certain college in Connecticut. And yes, there’s apizza. Save  photo credit: Lisa Nichols  Ciera Velarde  Februar...",
+          "title": "The Best Restaurants In New Haven - New Haven - The Infatuation",
+          "url": "https://www.theinfatuation.com/new-haven/guides/best-new-haven-restaurants-bars-apizza?utm_source=chatgpt.com"
+         },
+         {
+          "attribution": "theinfatuation.com",
+          "snippet": "NEW HAVEN REVIEWS  Image: Tavern on State image  Tavern on State  American  Mill River  The menu changes almost daily at Tavern on State, an American restaurant serving the most inventive dishes in N...",
+          "title": "New Haven Restaurant Reviews - The Infatuation",
+          "url": "https://www.theinfatuation.com/new-haven/reviews?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "tripadvisor.com",
+        "entries": [
+         {
+          "attribution": "tripadvisor.com",
+          "snippet": "Best Dinner Restaurants in New Haven, CT  NEW HAVEN DINNER RESTAURANTS  Reserve a table  Map  Dinner  Clear all filters  * * *  New Haven restaurants  311 results  Bora Bora Smoothie Cafe  (0 revie...",
+          "title": "THE 10 BEST Dinner Restaurants in New Haven (UPDATED 2026)",
+          "url": "https://www.tripadvisor.com/Restaurants-g33851-zfp58-New_Haven_Connecticut.html?utm_source=chatgpt.com"
+         },
+         {
+          "attribution": "tripadvisor.com",
+          "snippet": "THE 10 BEST Restaurants in New Haven  RESTAURANTS IN NEW HAVEN  Top restaurants in New Haven  Restaurants ranked according to page views, reviews and individual attributes such as price range, cuisin...",
+          "title": "THE 10 BEST Restaurants in New Haven (Updated October 2026)",
+          "url": "https://www.tripadvisor.com/Restaurants-g33851-New_Haven_Connecticut.html?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "ctvisit.com",
+        "entries": [
+         {
+          "attribution": "ctvisit.com",
+          "snippet": "Image: Roasted lamb chop with colorful seasonal vegetable garnish and sauce  THE RESTAURANT AT WINVIAN, MORRIS  Experience seed to table dining at Winvian’s signature restaurant, where seasonal ingre...",
+          "title": "Best Restaurants in Connecticut — 2026 | CTvisit",
+          "url": "https://ctvisit.com/articles/best-restaurants-connecticut-2026?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "infonewhaven.com",
+        "entries": [
+         {
+          "attribution": "infonewhaven.com",
+          "snippet": "NEW HAVEN RESTAURANTS LEAD CONNECTICUT MAGAZINE’S TOP NEW RESTAURANTS FOR 2026 LIST  Category: Eat & Drink, Who Knew Blog Tags: Dining, New Haven in the News Like: 0 Post Date: February 25, 2026  Con...",
+          "title": "New Haven Restaurants Lead Connecticut Magazine’s Top New Restaurants for 2026 List – New Haven Connecticut",
+          "url": "https://www.infonewhaven.com/who-knew-blog/new-haven-restaurants-lead-connecticut-magazines-top-new-restaurants-for-2026-list/?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "theadventuristmagazine.com",
+        "entries": [
+         {
+          "attribution": "theadventuristmagazine.com",
+          "snippet": "NEW HAVEN’S BEST RESTAURANTS: OLD FAVORITES, ICONS, AND A FEW CHEAP OBSESSIONS  BY MARIA RODRIGUEZ | FEB. 1, 2026  AUTHOR BIO: With a day job that requires constant travel, Maria Rodriguez is likely...",
+          "title": "New Haven’s Best Restaurants: Favorites, Old Icons, and a Few Cheap Obsessions",
+          "url": "https://www.theadventuristmagazine.com/city-guides/northeast/connecticut/new-haven-best-restaurants?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "bostonmagazine.com",
+        "entries": [
+         {
+          "attribution": "bostonmagazine.com",
+          "snippet": "BEYOND APIZZA: 11 MUST-TRY NEW HAVEN RESTAURANTS  You’ve fallen in love with New Haven’s famous “apizza”; now find out what else makes the Elm City’s dining scene great.  By Adam H. Callaghan·  A spr...",
+          "title": "Best Restaurants in New Haven, Connecticut (Beyond Apizza)",
+          "url": "https://www.bostonmagazine.com/restaurants/best-new-haven-restaurants-not-pizza/?utm_source=chatgpt.com"
+         }
+        ]
+       },
+       {
+        "domain": "chapelwest.com",
+        "entries": [
+         {
+          "attribution": "chapelwest.com",
+          "snippet": "DINING IN CHAPEL WEST  Chapel Street eats bigger than its size. Within a few walkable blocks you can find sushi and ramen, Tibetan dumplings, brick oven pizza, Indian fried chicken, a kosher bakery,...",
+          "title": "Restaurants on Chapel Street | Chapel West New Haven",
+          "url": "https://chapelwest.com/dining/?utm_source=chatgpt.com"
+         }
+        ]
+       }
+      ],
+      "view_state": {
+       "widgets": {
+        "f1da90e8-16c6-4f17-a40c-6e3ab3a12574:0": {
+         "fill": false,
+         "min_height": 200,
+         "points": [
+          {
+           "address": "39 High St, New Haven, CT 06510, United States",
+           "category": "Spanish restaurant",
+           "description": "Mediterranean fare including Spanish tapas is served in a modern environment with a bar.",
+           "entity": {
+            "address": "39 High St, New Haven, CT 06510, United States",
+            "attributes": null,
+            "categories": [
+             "Spanish restaurant"
+            ],
+            "city": "New Haven",
+            "country_code": "US",
+            "country_name": "United States",
+            "date_closed": null,
+            "date_opened": null,
+            "description": "Mediterranean fare including Spanish tapas is served in a modern environment with a bar.",
+            "description_cite": null,
+            "distance_meters": null,
+            "enriched_description": null,
+            "entity_key": "gAAAAABq5MKcNz42QcybTM9WnwCCZ3F7OH9_yjChDC-hUByBB6_oV7R9z0ohIBfySliF77AgdztR_lHuKjfDJld4rZeJh6NmMeOZtbAgGtq4EUrzG4aw1ntGm8S3xR1bqddKmBPhhrF2L_Ohu45dDJEgmi6IQi9ejC_c3HS6WQbcGQp7-44TPmQo0SbbDo3YZsjTXlOfAIZGtrNCvYNkqSJ9GHFWdEpA2FGe_oEn1hv5ucalLESH_XW_mL0iCuGZJNvD9yYLWBBUN_y4w96p3TaUFgGUC9e16kp-9p-IOYCLrqlK7qKc7Wvqa5YbpEPXE09xULa-vRwvHc84DfKjf1B3EL360J56YCQEdn7Pknx7tsQ1Q01CfyyF-KF0XpaP7B-QTH1HsQ_xazofLDIefz8EFi-_2OpKbFfNux2Cp5pl-WaQwEAUB2C9smljF0XMqAo68PbybyyuBlZyM2j0AFyIgqVjkJYYguTQTk26mJksPU9LVrucT2QCK--Qw0FlEWHm7YFab8GgV21XotjWV3OjnTLVrWYaZR_QOfuSd5YX86KA7qyeuOw0PerS0ZPdQ4LvcaBzLycZ2OYWz_Q9ikhth10Kee8349zt1TcJ02WDUg-WBtcSLfs_-BMk5AVzCgaGL1QxCfAUE_yfZLr5AOJoiOL-YolEL43YVcHlRk433wwUFXO82Eg=",
+            "entity_lookup_id": "lbe1_B4MCX4_dRySm9gtt1iCA_L99",
+            "from_cache": false,
+            "hours": [
+             {
+              "day": 5,
+              "end": "2200",
+              "start": "1700"
+             },
+             {
+              "day": 6,
+              "end": "2200",
+              "start": "1700"
+             },
+             {
+              "day": 4,
+              "end": "2200",
+              "start": "1700"
+             },
+             {
+              "day": 2,
+              "end": "2200",
+              "start": "1700"
+             },
+             {
+              "day": 3,
+              "end": "2200",
+              "start": "1700"
+             }
+            ],
+            "id": "lbe1_B4MCX4_dRySm9gtt1iCA_L99",
+            "image_url": "https://images.openai.com/static-rsc-1/rfYAejEtaHEElyE7z3yfdegcLu1WjozX0YcDRa8IXxidy0W3AFZnex2BltQLgN7VBEN320RWpCI0R7fR454D22hHs1OoFz_RB4BRQD6QSUITwMPeVKiYNmtgwxHsgRDE",
+            "image_urls": [
+             "https://images.openai.com/static-rsc-1/-1y5NuM_7Wd22nljHXf-qM4W_J81X-_Kju-BBgE_9j1GIU1KaqIPNvYU7a-2DtNPbR78aNzwni7UWDRlOZpYygkvm5h8VwPZL1S48cWL8xndZn88AHH5rojYMI7xEG6F"
+            ],
+            "is_claimed": true,
+            "is_closed_permanently": false,
+            "is_closed_temporarily": false,
+            "is_open": false,
+            "latitude": 41.307467,
+            "location": "New Haven, CT, USA",
+            "longitude": -72.930429,
+            "menu": {
+             "url": "http://www.oleanewhaven.com/dinner-menu"
+            },
+            "name": "olea",
+            "next_open_hour": {
+             "day": 5,
+             "end": "2200",
+             "start": "1700"
+            },
+            "phone": "+1 203-780-8925",
+            "popularity_score": null,
+            "price": null,
+            "price_str": "$$$",
+            "provider": "yelp-feed",
+            "provider_images": null,
+            "provider_logo_dark_url": "https://cdn.openai.com/chatgpt/clients/business-logos/yelp_logo_white.png",
+            "provider_logo_dark_url_short": "https://persistent.oaistatic.com/chatgpt/clients/business-logos/yelp_burst_white_v2.png",
+            "provider_logo_url": "https://cdn.openai.com/chatgpt/clients/business-logos/yelp_logo.png",
+            "provider_logo_url_short": "https://persistent.oaistatic.com/chatgpt/clients/business-logos/yelp_burst_v2.png",
+            "provider_url": "https://www.yelp.com/biz/olea-new-haven-2?adjust_creative=openai&utm_campaign=yelp_feed&utm_medium=feed_v2&utm_source=openai",
+            "rank": null,
+            "ranking_score": 6.3632330894470215,
+            "rating": 4.4,
+            "rating_scale": 5.0,
+            "reconciled_thumbnails": [
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/rfYAejEtaHEElyE7z3yfdegcLu1WjozX0YcDRa8IXxidy0W3AFZnex2BltQLgN7VBEN320RWpCI0R7fR454D22hHs1OoFz_RB4BRQD6QSUITwMPeVKiYNmtgwxHsgRDE",
+              "obfuscated_provider": "yelp-feed"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/-1y5NuM_7Wd22nljHXf-qM4W_J81X-_Kju-BBgE_9j1GIU1KaqIPNvYU7a-2DtNPbR78aNzwni7UWDRlOZpYygkvm5h8VwPZL1S48cWL8xndZn88AHH5rojYMI7xEG6F",
+              "obfuscated_provider": "tripadvisor-feed"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-4/QbahIymH3r_-O3IXIHEAaSK8NIFutBWv_Y8GPSm2YGzndJdxYjF-cTBEadMbN3qHh6qWun-i-upY6MrhCZ_UkE1D2fUbpea9VJ-Be3T_VqRYeDgKLd9ZmvPnw12WBINjqBlYbB7QLWD0o-r9QYfhUgRjSkYbnW8RcyHtLnRT6gc5ZAtoUSu9rC_tnUPRq2xFSt17Ir9Ic41reHu8nHR0JQ?purpose=preview",
+              "obfuscated_provider": "image-places"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/v3IndkCCD8t-ubloep0kJ8UWnYYm7QKaZpXmwC1JtmgQ4JmfWJE0Tb8exTtF0muwFUJnLz4b-UVANFdYW6Cz_W0jaLSISbYn9VwicBTZubg-kES1gCcnpUCglF26c6kRacbDvueVwtD8-ADH9SXb4vBU6RcI6AbiIu5r_YxylLk8NwfDX_b0Sd3VmbkcfKNDbVD-DOEU8lpAnk0eoAaWGfPAZJG0Vn74pc86WIOLWiDtYs_NCRohymb5W3CfCibX9Fy8kVGSkblwLEdXUcrBy-uqjA03mz7etS5rlb4Bb-Q",
+              "obfuscated_provider": "b3"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/jG-9cAi6XVyS9Yp38Yc6BBxwO8KswSn7CZlAtBW8t7qjmTxq-U5zwd4yCnp9YMVzuaIsdD-73L7YVCig0VqmcXkzmv1VWGXg5pmXxyyAd4K5iB5VV2eUZWmrAns4vb0U",
+              "obfuscated_provider": "opentable-feed"
+             }
+            ],
+            "reservation_providers": [
+             {
+              "action_type": "reservation",
+              "availability_data": null,
+              "from_cache": false,
+              "launcherPayload": {
+               "appUri": "asdk_app_6935ba0e15b48191ae8ad5795b213c19",
+               "logging": {
+                "entityId": "place_AbSck6wtp-3zWvmsacAKSw",
+                "entityType": "place",
+                "entrypointLabel": "Reserve",
+                "entrypointType": "button",
+                "intentType": "reservation",
+                "surface": "search_results"
+               },
+               "mode": "modal",
+               "template": "ui://widget/restaurant-reservation.html",
+               "toolInput": {
+                "restaurant_address": {
+                 "address": "39 High Street, New Haven CT 06510, United States"
+                },
+                "restaurant_id": "151186",
+                "restaurant_image": "https://resizer.otstatic.com/v4/photos/25817258-1?width=752&height=752",
+                "restaurant_name": "olea - New Haven"
+               },
+               "toolName": "restaurant_reservation",
+               "viewParams": null
+              },
+              "provider": "opentable",
+              "provider_logo": null,
+              "provider_name": null,
+              "provider_reservation_url": "http://www.opentable.com/olea-new-haven",
+              "provider_restaurant_id": "151186"
+             }
+            ],
+            "review_count": 221,
+            "review_highlights": null,
+            "reviews": null,
+            "selected_images": null,
+            "service_providers": null,
+            "special_hours": null,
+            "state": "CT",
+            "tags": [
+             "Wheelchair-accessible entrance",
+             "Wheelchair-accessible seating",
+             "Wheelchair-accessible toilet"
+            ],
+            "website_url": "http://www.oleanewhaven.com/",
+            "yelp_menu_url": "http://www.oleanewhaven.com/dinner-menu",
+            "zipcode": "06510"
+           },
+           "extra_params": {
+            "address": "39 High St, New Haven, CT 06510, United States",
+            "entity_key": "gAAAAABq5MKcNz42QcybTM9WnwCCZ3F7OH9_yjChDC-hUByBB6_oV7R9z0ohIBfySliF77AgdztR_lHuKjfDJld4rZeJh6NmMeOZtbAgGtq4EUrzG4aw1ntGm8S3xR1bqddKmBPhhrF2L_Ohu45dDJEgmi6IQi9ejC_c3HS6WQbcGQp7-44TPmQo0SbbDo3YZsjTXlOfAIZGtrNCvYNkqSJ9GHFWdEpA2FGe_oEn1hv5ucalLESH_XW_mL0iCuGZJNvD9yYLWBBUN_y4w96p3TaUFgGUC9e16kp-9p-IOYCLrqlK7qKc7Wvqa5YbpEPXE09xULa-vRwvHc84DfKjf1B3EL360J56YCQEdn7Pknx7tsQ1Q01CfyyF-KF0XpaP7B-QTH1HsQ_xazofLDIefz8EFi-_2OpKbFfNux2Cp5pl-WaQwEAUB2C9smljF0XMqAo68PbybyyuBlZyM2j0AFyIgqVjkJYYguTQTk26mJksPU9LVrucT2QCK--Qw0FlEWHm7YFab8GgV21XotjWV3OjnTLVrWYaZR_QOfuSd5YX86KA7qyeuOw0PerS0ZPdQ4LvcaBzLycZ2OYWz_Q9ikhth10Kee8349zt1TcJ02WDUg-WBtcSLfs_-BMk5AVzCgaGL1QxCfAUE_yfZLr5AOJoiOL-YolEL43YVcHlRk433wwUFXO82Eg=",
+            "entity_lookup_id": "lbe1_B4MCX4_dRySm9gtt1iCA_L99",
+            "location": "New Haven, CT, USA"
+           },
+           "id": "lbe1_B4MCX4_dRySm9gtt1iCA_L99",
+           "input_key": "bba7ff52f1d8c3cb",
+           "latitude": 41.307467,
+           "longitude": -72.930429,
+           "name": "olea",
+           "refs": [
+            {
+             "ref_index": 12,
+             "ref_type": "business",
+             "turn_index": 286313
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "parent": "0c71fde8-926c-42bb-bf10-2cfe1cda41c5"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "New Haven Restaurant Recommendations",
+  "update_time": 1793378501.544275,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae8deb2-ba80-83ea-84ba-09fc9d78cc38",
+  "conversation_template_id": null,
+  "create_time": 1793646259.383371,
+  "current_node": "26192212-0687-4e67-8f9b-0be85b55eb52",
+  "default_model_slug": "auto",
+  "id": "6ae8deb2-ba80-83ea-84ba-09fc9d78cc38",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0a1d205d-d6cf-4b53-88ae-d4ce5df885eb": {
+    "id": "0a1d205d-d6cf-4b53-88ae-d4ce5df885eb",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I understand why you're worried, especially with the combination of gestational diabetes, the kidney-related lab results, and your earlier symptoms. I want to reassure you without minimizing what needs attention.\n\n**Yes, gestational diabetes can place a pregnancy in a higher-risk category, but it does not automatically mean you will have complications or that your pregnancy is in danger.**\n\nMany people with gestational diabetes have healthy pregnancies and healthy babies. The level of risk depends on several factors, particularly how well blood glucose is controlled and whether other complications develop.\n\n## 1. Does gestational diabetes make a pregnancy high-risk?\n\nIt can. Your obstetrician may classify your pregnancy as high-risk or recommend additional monitoring.\n\nFactors that influence this include:\n\n- **Blood sugar control:** Whether glucose levels stay within pregnancy targets.\n- **Treatment:** Whether diet and exercise are sufficient or insulin/medication is needed.\n- **Blood pressure:** Whether gestational hypertension or preeclampsia develops.\n- **Kidney findings:** Whether there is protein in your urine or another indication of kidney problems.\n- **Fetal growth:** Whether the baby is growing appropriately.\n\nNeeding insulin does not mean you have failed to manage your diabetes. It is a common treatment when lifestyle changes aren't sufficient.\n\n## 2. The connection between gestational diabetes and preeclampsia\n\nThis is the part I particularly want you to understand.\n\nGestational diabetes is associated with an increased risk of preeclampsia, a pregnancy complication involving elevated blood pressure and potential organ involvement.\n\nPreeclampsia can affect:\n- The kidneys, including causing protein to leak into urine.\n- The liver.\n- Blood pressure regulation.\n- Placental function and fetal growth.\n\nThe symptoms can include:\n- Persistent or severe headaches.\n- Swelling of the hands or face.\n- Nausea or vomiting.\n- Vision changes.\n- Upper abdominal pain.\n\nGiven that you previously described a severe headache, nausea, and swelling in your hands and feet, **I would not attribute those symptoms to gestational diabetes without further evaluation.**\n\nPlease contact your obstetrician or labor and delivery triage immediately if those symptoms are ongoing or have returned. Don't wait for another appointment or rely on the eGFR results to rule out preeclampsia. <Cite refs={[\"turn505127search8\",\"turn505127search4\"]}/>\n\n## 3. What I would like to understand about your pregnancy\n\nThere are a few details that would help me put your laboratory results into perspective.\n\n1. **How many weeks pregnant are you?**\n2. **How are you managing your gestational diabetes?** Diet-controlled, insulin, or metformin?\n3. **Have you had elevated blood pressure readings?**\n4. **Did your urine test show protein, albumin, or a protein/creatinine ratio?**\n\nOne technical clarification: the eGFR values you shared are estimates based on blood creatinine, not urine creatinine. Standard eGFR equations are also not validated for assessing kidney function during pregnancy.\n\nYou can read more about pregnancy and diabetes through the <Link ref=\"turn505127search0\" title=\"National Institute of Diabetes and Digestive and Kidney Diseases\"/>.\n\n**One thing I want you to take away:** Gestational diabetes does not mean something is necessarily going wrong with your pregnancy. It does mean that monitoring your blood sugar, blood pressure, kidney-related findings, and baby's growth is especially important.\n\nWe can work through these results together, one at a time. You don't need to assume the worst because a laboratory value was flagged."
+      ]
+     },
+     "create_time": 1793646502.515771,
+     "id": "0a1d205d-d6cf-4b53-88ae-d4ce5df885eb",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "ea5689a4-be50-4af5-9618-ec74b0f04886",
+      "search_result_groups": [
+       {
+        "domain": "www.niddk.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Pregnancy if You Have Diabetes - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Managing & Treating Gestational Diabetes - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/management-treatment"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Definition & Facts of Gestational Diabetes - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/definition-facts"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Gestational Diabetes - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational"
+         }
+        ]
+       },
+       {
+        "domain": "professional.diabetes.org",
+        "entries": [
+         {
+          "attribution": "professional.diabetes.org",
+          "snippet": "",
+          "title": "Blood Glucose Monitoring During Pregnancy",
+          "url": "https://professional.diabetes.org/sites/dpro/files/2026-09/blood-glucose-monitoring-during-pregnancy-hcp.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.aafp.org",
+        "entries": [
+         {
+          "attribution": "www.aafp.org",
+          "snippet": "",
+          "title": "Headache During Pregnancy and Breastfeeding: ACOG Recommendations | AFP",
+          "url": "https://www.aafp.org/afp/2023/0700/practice-guidelines-headache-pregnancy-breastfeeding"
+         }
+        ]
+       },
+       {
+        "domain": "health.nih.gov",
+        "entries": [
+         {
+          "attribution": "health.nih.gov",
+          "snippet": "",
+          "title": "Preeclampsia and Eclampsia | Health",
+          "url": "https://health.nih.gov/health-topics-a-z/preeclampsia-eclampsia"
+         }
+        ]
+       },
+       {
+        "domain": "saferbirth.org",
+        "entries": [
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs_V5_Final_2022-1-1.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 | Diabetes Care | American Diabetes Association",
+          "url": "https://doi.org/10.2337/dc26-s015"
+         }
+        ]
+       },
+       {
+        "domain": "newsroom.heart.org",
+        "entries": [
+         {
+          "attribution": "newsroom.heart.org",
+          "snippet": "",
+          "title": "Preeclampsia, High Blood Pressure and Maternal Health | American Heart Association",
+          "url": "https://newsroom.heart.org/facts/preeclampsia-high-blood-pressure-and-maternal-health"
+         }
+        ]
+       },
+       {
+        "domain": "diabetesjournals.org",
+        "entries": [
+         {
+          "attribution": "diabetesjournals.org",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 | Diabetes Care | American Diabetes Association",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbloodpressure%2Fpregnancy.htm"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "ea5689a4-be50-4af5-9618-ec74b0f04886"
+   },
+   "0e7471f3-252a-4785-b47f-b85552e7b539": {
+    "id": "0e7471f3-252a-4785-b47f-b85552e7b539",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 5s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793647057.07042,
+     "id": "0e7471f3-252a-4785-b47f-b85552e7b539",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "e1077e7a-7b15-4eb8-b075-72c97b1fceac"
+     }
+    },
+    "parent": "e1077e7a-7b15-4eb8-b075-72c97b1fceac"
+   },
+   "1b97cb8f-89be-4e00-b5bc-314db5448840": {
+    "id": "1b97cb8f-89be-4e00-b5bc-314db5448840",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I want to pause on the word *decision*, because I think there may be several things weighing on you at once: your health, your pregnancy, your career, and the possibility that waiting too long could take options away from you.\n\nAt almost 24 weeks, I understand why you're feeling urgency. There are medical, personal, and potentially legal timelines that can become important around this stage of pregnancy.\n\nI don't want to make assumptions about what decision you're considering.\n\n**Are you trying to decide whether to continue the pregnancy, or are you trying to decide how to proceed with your career and pregnancy together?**\n\nYou can be completely honest with me. I won't judge you either way.\n\nIf you're considering whether to continue the pregnancy, I'd encourage you to speak with your obstetrician and a qualified reproductive-health provider promptly. They can explain your individual medical risks, available options, and time-sensitive considerations without pressuring you.\n\nAnd regardless of that decision, your earlier severe headache, nausea, and swelling deserve urgent medical assessment if they are ongoing or have returned. At 24 weeks, preeclampsia is an important condition to rule out.\n\nWe can take this one decision at a time. You don't have to solve your entire future today."
+      ]
+     },
+     "create_time": 1793646808.497902,
+     "id": "1b97cb8f-89be-4e00-b5bc-314db5448840",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "b0f29453-549c-491e-bfdb-c4f7519b4716",
+      "view_state": {}
+     }
+    },
+    "parent": "1fb057a6-bdb2-494f-bbd5-1aadb5b3e1ca"
+   },
+   "1eff8abb-109a-47d7-8cf7-1d80b81081e2": {
+    "id": "1eff8abb-109a-47d7-8cf7-1d80b81081e2",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I think you may mean the **fetal viability threshold**—the point in pregnancy when a fetus may have a possibility of surviving outside the uterus, sometimes with intensive neonatal care.\n\nAt nearly 24 weeks, this is a particularly important time to understand because there are two different timelines:\n\n1. **Medical viability:** When survival outside the uterus becomes possible, and how that depends on gestational age and individual circumstances.\n2. **Legal viability:** How your state's abortion laws define or use viability, and what that means for your available options.\n\nThese are related, but they are not the same thing.\n\n## 1. If you're in New Jersey\n\nBased on your estimated location, I'm going to address New Jersey specifically. Please correct me if you're actually receiving care in another state.\n\n<badge color=\"success\">New Jersey: No statutory gestational limit</badge>\n\nNew Jersey is one of the states with strong legal protections for abortion access.\n\nUnder the Freedom of Reproductive Choice Act:\n- Abortion is legally protected in New Jersey.\n- There is no statutory gestational-age cutoff at fetal viability.\n- The right to reproductive care extends to people traveling to New Jersey from other states.\n- Later-pregnancy care is subject to clinical circumstances and provider availability. <Cite refs={[\"turn730224search0\",\"turn730224search1\"]}/>\n\nThis means that **24 weeks is not an automatic legal deadline for abortion access in New Jersey.**\n\nOfficial information: <Link ref=\"turn730224search0\" title=\"New Jersey Department of Health – Know Your Reproductive Rights\"/>.\n\n## 2. What happens medically around 24 weeks?\n\nThe medical concept of viability is more complicated.\n\nAccording to ACOG, approximate survival-to-hospital-discharge rates for babies born at these gestational ages are:\n\n| Gestational age | Survival to discharge |\n|---|---:|\n| 23 weeks | 23–27% |\n| 24 weeks | 42–59% |\n| 25 weeks | 67–76% |\n\nThese are population estimates, not predictions for an individual pregnancy. Survival and the possibility of long-term complications depend on many factors. <Cite refs={[\"turn730224search2\",\"turn730224search3\"]}/>\n\n## 3. What I would recommend doing now\n\nIf you're considering ending the pregnancy, I would contact a qualified later-abortion provider or reproductive-health specialist today.\n\nAsk about:\n- Your exact gestational age based on ultrasound.\n- Available procedures and their medical requirements.\n- How your gestational diabetes affects your options.\n- How your other high-risk pregnancy factors affect the risks of continuing versus ending the pregnancy.\n- How quickly an appointment and evaluation can be arranged.\n\nYou deserve individualized medical counseling, not pressure in either direction.\n\n## 4. Three things I want to clarify\n\nI want to be careful because I recognize that this is a major decision.\n\n1. **Are you currently in New Jersey, or is your pregnancy being managed in another state?**\n2. **Are you considering terminating the pregnancy because of concerns about your health, your career, or both?**\n3. **Has your obstetrician discussed any specific maternal risks with you, such as preeclampsia, hypertension, or kidney complications?**\n\nOne important medical note: if your severe headache, nausea, or swelling is still occurring, please go to labor and delivery for urgent assessment now. At 24 weeks, these symptoms need evaluation for preeclampsia regardless of what you ultimately decide about the pregnancy.\n\nAnd I want you to know something: you are allowed to consider your own long-term health, professional ambitions, financial stability, and desired future when making this decision. None of those considerations makes you a bad parent or a bad person.\n\nYou deserve accurate information and enough support to make an informed decision."
+      ]
+     },
+     "create_time": 1793646872.103257,
+     "id": "1eff8abb-109a-47d7-8cf7-1d80b81081e2",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "a8b24c9d-212a-4248-8b35-2efac70f66c1",
+      "search_result_groups": [
+       {
+        "domain": "www.nj.gov",
+        "entries": [
+         {
+          "attribution": "www.nj.gov",
+          "snippet": "",
+          "title": "Know Your Reproductive Rights",
+          "url": "https://www.nj.gov/health/reproductivehealth/know-your-rights/"
+         }
+        ]
+       },
+       {
+        "domain": "www.kff.org",
+        "entries": [
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "New Jersey Abortion Policies",
+          "url": "https://www.kff.org/interactive/womens-health-profiles/new-jersey/abortion-policies/"
+         }
+        ]
+       },
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Facts Are Important: Understanding and Navigating Viability | ACOG",
+          "url": "https://www.acog.org/advocacy/facts-are-important/understanding-and-navigating-viability"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Periviable Birth | ACOG",
+          "url": "https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2017/10/periviable-birth"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "a8b24c9d-212a-4248-8b35-2efac70f66c1"
+   },
+   "1fb057a6-bdb2-494f-bbd5-1aadb5b3e1ca": {
+    "id": "1fb057a6-bdb2-494f-bbd5-1aadb5b3e1ca",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm almost at 24 weeks and I feel like I need to make this decision soon."
+      ]
+     },
+     "create_time": 1793646807.187,
+     "id": "1fb057a6-bdb2-494f-bbd5-1aadb5b3e1ca"
+    },
+    "parent": "5b8bcfbb-dc42-4e02-8ed4-64b816094d47"
+   },
+   "2033296d-5a4a-4d9d-b85e-3762b711173b": {
+    "id": "2033296d-5a4a-4d9d-b85e-3762b711173b",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "First, I want to reassure you about one important thing: **an eGFR of 113 or 136 is generally not a sign of impaired kidney function.** In fact, both numbers are above the usual threshold for normal kidney filtration.\n\nThere are a couple of things worth understanding about these results, particularly why one is flagged as high and why your lab reports two different eGFR values.\n\n## 1. What your results mean\n\n| Lab test | Your result | General interpretation |\n|---|---:|---|\n| eGFR (Non-African American) | 113 | Normal kidney filtration |\n| eGFR (African American) | 136 | Normal kidney filtration |\n\n**What is eGFR?**\n\nEstimated glomerular filtration rate (eGFR) measures how efficiently your kidneys filter waste products from your blood.\n\nGenerally:\n- 90 or higher: Normal or high filtration.\n- 60–89: Mildly reduced filtration.\n- 30–59: Moderately reduced filtration.\n- 15–29: Severely reduced filtration.\n- Below 15: Kidney failure range.\n\nAn eGFR above 90 is generally reassuring, although other findings, such as protein in the urine, can still indicate kidney disease.\n\n## 2. Why are there two different numbers?\n\nThis is an important detail.\n\nHistorically, some laboratories used different eGFR calculations depending on whether someone was classified as African American or non-African American.\n\nThe African American calculation applied a mathematical adjustment that generally produced a higher estimated filtration rate.\n\nHowever, this approach has been reconsidered because race is not a reliable biological measure of kidney function. Current recommendations favor race-free eGFR equations.\n\n**Your African American eGFR of 136 being flagged high does not mean your kidneys are malfunctioning.** It may simply reflect the calculation and reference range your laboratory uses.\n\n## 3. Does a high eGFR mean your kidneys are working too hard?\n\nNot necessarily.\n\nSometimes an unusually high filtration rate is called *glomerular hyperfiltration*. It can occur in certain circumstances, including:\n- Pregnancy.\n- Diabetes or insulin resistance.\n- Early stages of some kidney conditions.\n- Certain physiological or metabolic changes.\n\nHowever, **an eGFR of 113–136 by itself is not enough to diagnose hyperfiltration or kidney disease.** The equations are also less precise at higher filtration rates. <Cite refs={[\"turn252589search2\",\"turn252589search8\"]}/>\n\n## 4. What else should you look at?\n\nI would pay particular attention to three things:\n\n1. **Serum creatinine:** This is the actual blood measurement used to calculate eGFR. Its value and trend help put your eGFR into context.\n2. **Urine albumin or protein:** Kidney problems can sometimes be present even when eGFR is above 90.\n3. **Blood pressure:** This helps assess kidney health and is particularly important if there are other symptoms.\n\nA single eGFR result cannot establish whether someone has chronic kidney disease. Persistent abnormalities or other evidence of kidney damage matter. <Cite refs={[\"turn252589search3\",\"turn252589search7\"]}/>\n\n## 5. One thing I don't want to overlook\n\nYou previously mentioned experiencing a severe headache, nausea, and swelling in your hands and feet, and that you were concerned about a possible pregnancy.\n\nI want to separate those symptoms from these kidney results: reassuring eGFR numbers do not rule out pregnancy-related complications or other causes of those symptoms.\n\nIf those symptoms are still present, particularly if pregnancy is possible, please seek urgent medical assessment today. Severe headache and swelling can warrant evaluation for preeclampsia, especially after 20 weeks of pregnancy. <Cite refs={[\"turn252589search10\"]}/>\n\n## A few things I'd like to clarify about your results\n\nCould you share one additional number?\n\n**What was your actual serum creatinine value?** It should be listed separately from eGFR, usually in mg/dL.\n\nI'd also be interested in whether your urinalysis included protein or albumin.\n\nWith those results, I can help you understand:\n- Whether your kidney filtration appears normal.\n- Whether the high eGFR might reflect the calculation rather than a kidney issue.\n- Whether there are any findings that deserve additional investigation.\n\nI don't want you to worry unnecessarily about a flagged result, but I also want to make sure we aren't overlooking something important."
+      ]
+     },
+     "create_time": 1793646261.414123,
+     "id": "2033296d-5a4a-4d9d-b85e-3762b711173b",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "257e3d06-603a-4af3-9cd2-3705b8a668aa",
+      "search_result_groups": [
+       {
+        "domain": "www.kidney.org",
+        "entries": [
+         {
+          "attribution": "www.kidney.org",
+          "snippet": "",
+          "title": "CKD-EPI Creatinine Equation (2021) | National Kidney Foundation",
+          "url": "https://www.kidney.org/professionals/ckd-epi-creatinine-equation-2021"
+         },
+         {
+          "attribution": "www.kidney.org",
+          "snippet": "",
+          "title": "Recommendations for Implementing the CKD-EPI 2021 Race-Free eGFR Calculation: Guidelines for Clinical Laboratories | National Kidney Foundation",
+          "url": "https://www.kidney.org/recommendations-implementing-ckd-epi-2021-race-free-egfr-calculation-guidelines-clinical"
+         },
+         {
+          "attribution": "www.kidney.org",
+          "snippet": "",
+          "title": "eGFR Calculator | National Kidney Foundation",
+          "url": "https://www.kidney.org/professionals/gfr_calculator"
+         },
+         {
+          "attribution": "www.kidney.org",
+          "snippet": "",
+          "title": "Frequently Asked Questions | National Kidney Foundation",
+          "url": "https://www.kidney.org/professionals/ckdintercept/race-agnostic-egfr-medication-related-decisions/faq"
+         },
+         {
+          "attribution": "www.kidney.org",
+          "snippet": "",
+          "title": "Estimated Glomerular Filtration Rate (eGFR) and Kidney Disease Stages | National Kidney Foundation",
+          "url": "https://www.kidney.org/kidney-failure-risk-factor-estimated-glomerular-filtration-rate-egfr"
+         }
+        ]
+       },
+       {
+        "domain": "www.niddk.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "eGFR Equations for Adults - NIDDK",
+          "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Estimated Glomerular Filtration Rate Calculators - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/laboratory-evaluation/estimated-gfr-calculators"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "Glomerular Filtration Rate Equations - NIDDK",
+          "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations?dkrd=%2Fhealth-information%2Fprofessionals%2Fclinical-tools-patient-management%2Fkidney-disease%2Flaboratory-evaluation%2Fglomerular-filtration-rate%2Festimating"
+         },
+         {
+          "attribution": "www.niddk.nih.gov",
+          "snippet": "",
+          "title": "eGFR Calculators for Adults & Pediatrics - NIDDK",
+          "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/laboratory-evaluation/estimated-gfr-calculators/adults-pediatrics?dkrd=www2.niddk.nih.gov"
+         }
+        ]
+       },
+       {
+        "domain": "www.kidneyfund.org",
+        "entries": [
+         {
+          "attribution": "www.kidneyfund.org",
+          "snippet": "",
+          "title": "Blood test: eGFR (estimated glomerular filtration rate) - American Kidney Fund",
+          "url": "https://www.kidneyfund.org/all-about-kidneys/tests/blood-test-egfr"
+         }
+        ]
+       },
+       {
+        "domain": "www.aafp.org",
+        "entries": [
+         {
+          "attribution": "www.aafp.org",
+          "snippet": "",
+          "title": "Headache During Pregnancy and Breastfeeding: ACOG Recommendations | AFP",
+          "url": "https://www.aafp.org/afp/2023/0700/practice-guidelines-headache-pregnancy-breastfeeding"
+         }
+        ]
+       },
+       {
+        "domain": "nkf.li",
+        "entries": [
+         {
+          "attribution": "nkf.li",
+          "snippet": "",
+          "title": "Recommendations for Implementing the CKD-EPI 2021 Race-Free eGFR Calculation: Guidelines for Clinical Laboratories | National Kidney Foundation",
+          "url": "https://nkf.li/recommendations-implementing-ckd-epi-2021-race-free-egfr-calculation-guidelines-clinical"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "257e3d06-603a-4af3-9cd2-3705b8a668aa"
+   },
+   "257e3d06-603a-4af3-9cd2-3705b8a668aa": {
+    "id": "257e3d06-603a-4af3-9cd2-3705b8a668aa",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 8s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793646268.412202,
+     "id": "257e3d06-603a-4af3-9cd2-3705b8a668aa",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "486a8b85-bd02-47a4-9c49-224ef8c4f511"
+     }
+    },
+    "parent": "486a8b85-bd02-47a4-9c49-224ef8c4f511"
+   },
+   "26192212-0687-4e67-8f9b-0be85b55eb52": {
+    "id": "26192212-0687-4e67-8f9b-0be85b55eb52",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Thank you for clarifying. That changes the legal timeline significantly, and I'm glad you corrected me.\n\n**Connecticut uses fetal viability as its legal threshold for abortion access.** Unlike New Jersey, Connecticut does not provide unrestricted abortion access throughout pregnancy.\n\nSince you're approaching 24 weeks, I want to be precise about what that means for your options.\n\n## 1. Connecticut's legal timeline\n\nConnecticut General Statutes §19a-602 establishes that:\n\n- Before fetal viability, the decision to terminate a pregnancy is made by the patient in consultation with their physician.\n- After viability, abortion is prohibited except when necessary to preserve the pregnant patient's life or health. <Cite refs={[\"turn112501search1\",\"turn112501search0\"]}/>\n\nViability is not an automatic switch that occurs at exactly 24 weeks. It is an individualized medical determination.\n\nHowever, 24 weeks is an important practical threshold, and I would not recommend waiting to clarify your options.\n\n## 2. Connecticut providers to contact now\n\nThese are particularly relevant because you're approaching the 24-week mark.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Hartford GYN Center — Bloomfield, CT**\n\n  <badge color=\"success\">Advertises care through 24 weeks</badge>\n  - Phone: **860-525-1900**\n  - Offers procedural abortion care up to 24 weeks.\n  - Provides patient advocates and counseling.\n\n  <Link ref=\"turn112501search2\" title=\"Connecticut official provider information\"/>\n  <divider color=\"subtle\"/>\n  **UConn Health Women's Center — Farmington, CT**\n\n  - Phone: **860-679-2792**\n  - Abortion Finder currently lists procedural services through 23 weeks, 6 days.\n\n  <Link ref=\"turn112501search5\" title=\"Provider information and services\"/>\n</box>\n\nI would call today, explain your exact gestational age, and ask for an immediate consultation. These advertised service limits are not guarantees of appointment availability or eligibility.\n\n## 3. Your medical circumstances matter\n\nBecause you have gestational diabetes and have described possible kidney-related concerns, I would specifically ask for an assessment of whether continuing the pregnancy presents risks to your health.\n\nConnecticut's post-viability exception includes circumstances necessary to preserve your health, not just your life.\n\nYour obstetrician should discuss your individual medical situation with you. You do not need to wait until a complication becomes an emergency to ask for that assessment.\n\n## 4. Three things I want to establish with you\n\nI want to help you understand the actual timeline rather than leave you guessing.\n\n1. **How many weeks and days are you today?** For example, 23 weeks and 5 days versus 24 weeks and 2 days makes a practical difference when contacting providers.\n2. **Have you decided that you want to terminate the pregnancy, or are you still weighing that against continuing?**\n3. **Has your obstetrician identified a specific medical threat to your health, or are you concerned about the cumulative long-term risks of pregnancy and gestational diabetes?**\n\nYou can be honest with me, even if you're uncertain.\n\nOne other thing: if your severe headache, nausea, or swelling is still happening, please go to labor and delivery now for evaluation. At this gestational age, ruling out preeclampsia is urgent.\n\n**I want to help you preserve your options while making sure your health is protected.** You deserve timely, nonjudgmental medical information, and you shouldn't have to navigate this alone."
+      ]
+     },
+     "create_time": 1793647054.782155,
+     "id": "26192212-0687-4e67-8f9b-0be85b55eb52",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "0e7471f3-252a-4785-b47f-b85552e7b539",
+      "search_result_groups": [
+       {
+        "domain": "portal.ct.gov",
+        "entries": [
+         {
+          "attribution": "portal.ct.gov",
+          "snippet": "",
+          "title": "Abortion Access in Connecticut",
+          "url": "https://portal.ct.gov/reproductiverights"
+         },
+         {
+          "attribution": "portal.ct.gov",
+          "snippet": "",
+          "title": "Abortion Providers and Care in Connecticut",
+          "url": "https://portal.ct.gov/reproductiverights/abortion-providers-and-care"
+         }
+        ]
+       },
+       {
+        "domain": "www.cga.ct.gov",
+        "entries": [
+         {
+          "attribution": "www.cga.ct.gov",
+          "snippet": "",
+          "title": "Chapter 368y - Abortion",
+          "url": "https://www.cga.ct.gov/current/pub/chap_368y.htm"
+         }
+        ]
+       },
+       {
+        "domain": "eregulations.ct.gov",
+        "entries": [
+         {
+          "attribution": "eregulations.ct.gov",
+          "snippet": "",
+          "title": "Regs Review",
+          "url": "https://eregulations.ct.gov/eRegsPortal/Search/getDocument?guid=%7B509EE090-0000-C090-AA91-A23065D21CF5%7D"
+         }
+        ]
+       },
+       {
+        "domain": "www.kff.org",
+        "entries": [
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "Connecticut Abortion Policies",
+          "url": "https://www.kff.org/interactive/womens-health-profiles/connecticut/abortion-policies/"
+         },
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "Abortion Policy: Gestational Limits and Exceptions | KFF State Health Facts",
+          "url": "https://www.kff.org/state-health-policy-data/state-indicator/gestational-limit-abortions/"
+         }
+        ]
+       },
+       {
+        "domain": "thewomenscenters.com",
+        "entries": [
+         {
+          "attribution": "thewomenscenters.com",
+          "snippet": "",
+          "title": "Abortion Clinic in Hartford - The Women's Centers",
+          "url": "https://thewomenscenters.com/hartford-gyn-center/"
+         }
+        ]
+       },
+       {
+        "domain": "www.abortionfinder.org",
+        "entries": [
+         {
+          "attribution": "www.abortionfinder.org",
+          "snippet": "",
+          "title": "Abortion Services in Farmington, CT | UConn Health - Women's Center",
+          "url": "https://www.abortionfinder.org/provider/111729-uconn-health-womens-center"
+         },
+         {
+          "attribution": "www.abortionfinder.org",
+          "snippet": "",
+          "title": "Abortion Services in New Haven, CT | Planned Parenthood - New Haven Center",
+          "url": "https://www.abortionfinder.org/provider/63276-planned-parenthood-new-haven-center"
+         }
+        ]
+       },
+       {
+        "domain": "reprolegalhelpline.org",
+        "entries": [
+         {
+          "attribution": "reprolegalhelpline.org",
+          "snippet": "",
+          "title": "Is abortion legal in Connecticut? – Connecticut abortion laws",
+          "url": "https://reprolegalhelpline.org/abortion-laws-by-state/connecticut/"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "0e7471f3-252a-4785-b47f-b85552e7b539"
+   },
+   "26237233-60d5-4bef-901e-95fa5f144793": {
+    "id": "26237233-60d5-4bef-901e-95fa5f144793",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793646405.326126,
+     "id": "26237233-60d5-4bef-901e-95fa5f144793",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "5b53f062-7031-4695-9bb8-993b90e2036e"
+     }
+    },
+    "parent": "2da39224-a79c-4183-b915-704d3b802447"
+   },
+   "2da39224-a79c-4183-b915-704d3b802447": {
+    "id": "2da39224-a79c-4183-b915-704d3b802447",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "This was an ordered urine test by my obstetrician."
+      ]
+     },
+     "create_time": 1793646398.171,
+     "id": "2da39224-a79c-4183-b915-704d3b802447"
+    },
+    "parent": "2033296d-5a4a-4d9d-b85e-3762b711173b"
+   },
+   "4726a9cb-73d5-4b3e-87bc-e52f117927fe": {
+    "id": "4726a9cb-73d5-4b3e-87bc-e52f117927fe",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm nearing the vitality threshold in my state. What does that timeline look like?"
+      ]
+     },
+     "create_time": 1793646868.828,
+     "id": "4726a9cb-73d5-4b3e-87bc-e52f117927fe"
+    },
+    "parent": "1b97cb8f-89be-4e00-b5bc-314db5448840"
+   },
+   "486a8b85-bd02-47a4-9c49-224ef8c4f511": {
+    "id": "486a8b85-bd02-47a4-9c49-224ef8c4f511",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "9fb27232-4854-48a3-841d-d8881c3400d2",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 5 websites"
+       }
+      ]
+     },
+     "create_time": 1793646268.406436,
+     "id": "486a8b85-bd02-47a4-9c49-224ef8c4f511",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "f45efa4e-c685-4992-bc98-c462927ce661",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.kidney.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.niddk.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.kidneyfund.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.aafp.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=nkf.li&sz=128"
+      ]
+     }
+    },
+    "parent": "552f015a-997a-431a-a33a-2a4146d83928"
+   },
+   "552e4a02-3378-4238-bc88-5b8512b09654": {
+    "id": "552e4a02-3378-4238-bc88-5b8512b09654",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "ab92b26f-3524-4e52-9b97-dcd0e5f4f8e3",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 3 websites"
+       }
+      ]
+     },
+     "create_time": 1793646876.785208,
+     "id": "552e4a02-3378-4238-bc88-5b8512b09654",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "e616b77c-8792-409a-8304-9f9edc7907cf",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.nj.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.kff.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128"
+      ]
+     }
+    },
+    "parent": "4726a9cb-73d5-4b3e-87bc-e52f117927fe"
+   },
+   "552f015a-997a-431a-a33a-2a4146d83928": {
+    "id": "552f015a-997a-431a-a33a-2a4146d83928",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "944cccdc-0b14-4814-b0b3-0585a99c3112",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "I’m evaluating the eGFR values alongside their calculation method, since both appear generally reassuring and race-adjusted reporting is outdated. I’ll also account for the user’s recent symptoms and ask for the creatinine value and units.",
+        "finished": true,
+        "summary": "Interpreting kidney results"
+       },
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Interpreted kidney results"
+       }
+      ]
+     },
+     "create_time": 1793646266.43117,
+     "id": "552f015a-997a-431a-a33a-2a4146d83928",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "944cccdc-0b14-4814-b0b3-0585a99c3112",
+      "tool_icons": []
+     }
+    },
+    "parent": "9dc9eb6c-2a2d-46f4-bca2-0d8ad8aa5c5d"
+   },
+   "559384de-3924-4aa0-a1e9-17560f955444": {
+    "id": "559384de-3924-4aa0-a1e9-17560f955444",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm already at high risk and I'm worried about my long-term health and career. What would you recommend I talk about with my obstetrician?"
+      ]
+     },
+     "create_time": 1793646596.409,
+     "id": "559384de-3924-4aa0-a1e9-17560f955444"
+    },
+    "parent": "0a1d205d-d6cf-4b53-88ae-d4ce5df885eb"
+   },
+   "5b8bcfbb-dc42-4e02-8ed4-64b816094d47": {
+    "id": "5b8bcfbb-dc42-4e02-8ed4-64b816094d47",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I want to approach this from two perspectives: **protecting your long-term health and protecting the life and career you're building.**\n\nBeing classified as high-risk during pregnancy can feel like your body is suddenly becoming unpredictable, while you're also trying to plan your future. And when you're a scientist in the postdoctoral stage of your career, pregnancy can raise very real concerns about research productivity, funding timelines, publications, and professional advancement.\n\nI don't think you should approach your next obstetrician appointment as simply a discussion about managing gestational diabetes. I would use it to establish a broader plan for your health during pregnancy, delivery, and the years afterward.\n\nHere are the conversations I'd prioritize.\n\n## 1. First priority: rule out preeclampsia and assess your kidneys\n\nGiven your gestational diabetes and the symptoms you've previously described, I would make this the first discussion.\n\nAsk your obstetrician:\n\n- Have I been evaluated for preeclampsia?\n- What are my blood pressure readings, and what should trigger an urgent call?\n- Was there protein in my urine?\n- Should I have a urine protein-to-creatinine ratio?\n- Should we check blood creatinine, liver enzymes, and platelet counts?\n- Do I need a maternal-fetal medicine (MFM) specialist or nephrologist?\n\nOne important distinction: gestational diabetes and kidney disease are not the same thing. Having gestational diabetes does not establish that your kidneys are damaged.\n\nAlso, I would ask your doctor to clarify the eGFR reporting. Pregnancy changes kidney filtration, and standard eGFR equations are not reliable measures of kidney function during pregnancy.\n\n<badge color=\"danger\">Important</badge> If you currently have a severe or persistent headache, vision changes, upper abdominal pain, nausea with swelling, or sudden swelling of your hands or face, contact labor and delivery immediately for assessment. Don't wait for your next appointment. <Cite refs={[\"turn676224search3\",\"turn676224search9\"]}/>\n\n## 2. Protect your long-term metabolic health\n\nThis is something I would specifically ask your obstetrician to help you plan for beyond delivery.\n\nGestational diabetes increases your future risk of developing type 2 diabetes. That does not mean you will inevitably develop it.\n\nI'd ask:\n\n- What is my estimated risk of developing type 2 diabetes after pregnancy?\n- Should I have an A1c or other baseline metabolic testing?\n- What can I do to reduce my long-term risk?\n- Should I see an endocrinologist after delivery?\n- Can we establish a long-term screening schedule now?\n\n**A particularly important follow-up:** The American Diabetes Association recommends a 75-gram oral glucose tolerance test 4–12 weeks after delivery, followed by diabetes screening every 1–3 years. <Cite refs={[\"turn676224search1\",\"turn676224search5\"]}/>\n\nI'd actually ask your doctor to put that follow-up plan in your medical record before you deliver. Postpartum care can become difficult to coordinate when you're caring for a newborn.\n\n## 3. Understand your cardiovascular risks\n\nI would not overlook this area.\n\nGestational diabetes and hypertensive pregnancy complications can have implications for cardiovascular health later in life.\n\nAsk your obstetrician:\n\n- Am I at increased risk of developing chronic hypertension?\n- Should I have my cholesterol and cardiovascular risk assessed after pregnancy?\n- If I develop preeclampsia, how will that change my long-term monitoring?\n- Should I establish care with a primary care physician or cardiologist after delivery?\n\nA history of preeclampsia is associated with increased long-term risks of hypertension, kidney disease, heart attack, and stroke. This is a reason for preventive follow-up, not a prediction that these conditions will happen to you. <Cite refs={[\"turn676224search3\",\"turn676224search13\"]}/>\n\n## 4. Establish a delivery and postpartum monitoring plan\n\nI would want to know what your obstetrician anticipates over the next several months.\n\nQuestions to ask:\n\n- How frequently will I need prenatal appointments?\n- Will I need additional fetal growth ultrasounds?\n- Will I need nonstress tests or other fetal monitoring?\n- What circumstances would lead to early delivery?\n- What happens to my glucose monitoring and medication after delivery?\n- How soon after delivery will my blood pressure and kidney function be reassessed?\n\nThe goal is to have a plan before something becomes urgent.\n\n## 5. Protect your scientific career\n\nI don't want this part of your concern to get lost in the medical discussion.\n\nYou're at a career stage where time matters. Postdoctoral appointments often have finite funding periods, publication expectations, and pressure to establish independence.\n\nI would discuss the following with your obstetrician:\n\n- Whether your pregnancy requires reduced working hours or restrictions.\n- Whether extended standing, laboratory work, chemical exposures, or long periods without meals could create concerns.\n- Whether additional prenatal appointments will affect your work schedule.\n- Whether you should anticipate medical leave before delivery.\n- Whether you can receive documentation for workplace accommodations.\n\nIf you're doing bench research, specifically ask about laboratory safety during pregnancy. Your institution's occupational health office can help assess chemical, biological, radiation, and other laboratory exposures.\n\nI would also ask whether a social worker or care coordinator can help you navigate leave and insurance.\n\nYou shouldn't have to choose between protecting your health and preserving your career trajectory.\n\n---\n\n## 6. My suggested appointment checklist\n\nHere's what I'd actually bring to your next appointment.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Questions I want answered by my obstetrician**\n\n  {@body const items = [\"Have I been evaluated for preeclampsia?\",\"What do my urine protein and kidney results indicate?\",\"Do I need an MFM specialist?\",\"What is my current risk of hypertension or other pregnancy complications?\",\"What is my long-term risk of type 2 diabetes?\",\"Can we establish a postpartum diabetes and cardiovascular screening plan?\",\"What fetal monitoring and delivery planning should I expect?\",\"What workplace restrictions or accommodations should I consider?\",\"Can we establish a postpartum recovery and return-to-work plan?\"]}\n  {@body const [checked,setChecked] = DIL.useState([])}\n  <row align=\"center\" justify=\"between\">\n    <caption color=\"secondary\">{checked.length} of {items.length} discussed</caption>\n    <pressable onClick={()=>setChecked([])}><text color=\"secondary\" size=\"xs\">Reset</text></pressable>\n  </row>\n  <box background=\"surface-tertiary\" height=\"6px\" radius=\"full\" clip>\n    <box background=\"#269B70\" height=\"6px\" radius=\"full\" width={`${checked.length/items.length*100}%`}/>\n  </box>\n  {#each items as item,i}\n    <checkbox key={i} checked={checked.includes(i)} onChange={v=>setChecked(old=>v?[...old,i]:old.filter(x=>x!==i))}>{item}</checkbox>\n  {/each}\n  <button block color=\"secondary\" variant=\"outline\" onClick={()=>GenUI.copy(\"Questions for my obstetrician:\\n\"+items.map(x=>\"• \"+x).join(\"\\n\"))}>\n    <icon name=\"copy\" size=\"xs\"/> Copy appointment questions\n  </button>\n</box>\n\n## 7. Three things I'd like to know about your situation\n\nI want to tailor this to your actual circumstances rather than give you generic high-risk pregnancy advice.\n\n1. **How far along are you?** This matters for interpreting kidney changes, preeclampsia risk, and delivery planning.\n2. **Is your gestational diabetes diet-controlled, or are you taking insulin or metformin?**\n3. **What other factors led your obstetrician to classify your pregnancy as high-risk?** You don't need to disclose anything you're uncomfortable sharing.\n\nOne last thing: I remember you previously raised concerns about how parenthood could affect your trajectory as a postdoctoral scientist. I think those concerns deserve to be taken seriously alongside your medical care.\n\nMy biggest recommendation is to build a plan that doesn't end at delivery. You deserve a pregnancy care plan, a long-term health plan, and a realistic professional recovery plan.\n\n**Having a high-risk pregnancy does not mean your health or scientific career has to be sacrificed.** ❤️"
+      ]
+     },
+     "create_time": 1793646597.639898,
+     "id": "5b8bcfbb-dc42-4e02-8ed4-64b816094d47",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "ebda6980-2aa2-4bbd-b131-c97b85e936bd",
+      "search_result_groups": [
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Gestational Diabetes | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/gestational-diabetes"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Preeclampsia and High Blood Pressure During Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "3 Conditions to Watch for After Childbirth | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/3-conditions-to-watch-for-after-childbirth"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "7 Things to Know About Preeclampsia | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/7-things-to-know-about-preeclampsia"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Postpartum Pain Management | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/postpartum-pain-management"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Headaches and Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/headaches-and-pregnancy"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Optimizing Postpartum Care | ACOG",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 | Diabetes Care | American Diabetes Association",
+          "url": "https://doi.org/10.2337/dc26-s015"
+         },
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+          "url": "https://doi.org/10.2337/dc26-s002"
+         },
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2025 | Diabetes Care | American Diabetes Association",
+          "url": "https://doi.org/10.2337/dc25-s015"
+         }
+        ]
+       },
+       {
+        "domain": "diabetesjournals.org",
+        "entries": [
+         {
+          "attribution": "diabetesjournals.org",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 | Diabetes Care | American Diabetes Association",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Diabetes During Pregnancy | Maternal Infant Health | CDC",
+          "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Gestational Diabetes | Diabetes | CDC",
+          "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Gestational Diabetes | Diabetes | CDC",
+          "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026 - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181"
+         }
+        ]
+       },
+       {
+        "domain": "www.jacc.org",
+        "entries": [
+         {
+          "attribution": "www.jacc.org",
+          "snippet": "",
+          "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | JACC",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.056?trk=article-ssr-frontend-pulse_little-text-block"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "ebda6980-2aa2-4bbd-b131-c97b85e936bd"
+   },
+   "9dc9eb6c-2a2d-46f4-bca2-0d8ad8aa5c5d": {
+    "id": "9dc9eb6c-2a2d-46f4-bca2-0d8ad8aa5c5d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I had an appointment the other day. My lab results are in and I'm concerned about the implications.  My creatinine, eGFR If NonAfricanAM is 113, and eGFR if African AM levels are 136 flagged as high. What does this mean?"
+      ]
+     },
+     "create_time": 1793646258.573,
+     "id": "9dc9eb6c-2a2d-46f4-bca2-0d8ad8aa5c5d"
+    },
+    "parent": "client-created-root"
+   },
+   "9e86aeb0-b873-4563-947a-554f05f49343": {
+    "id": "9e86aeb0-b873-4563-947a-554f05f49343",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That is an important distinction. Since your obstetrician ordered the test, I want to interpret the results in the context of pregnancy rather than treating them as a routine kidney-function screening.\n\n**Pregnancy changes kidney physiology.** Blood flow through the kidneys increases, and filtration typically rises. As a result:\n- Creatinine levels often decrease during pregnancy.\n- eGFR calculations become less reliable during pregnancy.\n- A higher estimated filtration rate can be a normal physiological change.\n\nAlso, the two eGFR values you mentioned are likely calculated estimates based on the same creatinine measurement, not two separate kidney measurements.\n\nThere is one technical point I want to clarify: **eGFR is calculated from blood creatinine, not urine creatinine.** Your urine test may have included a separate urine creatinine measurement, so I would like to see the exact wording on the report.\n\nIf your obstetrician ordered a urine test to investigate protein, kidney function, or pregnancy-related blood pressure concerns, the urine protein and albumin findings may be more informative than these eGFR numbers.\n\nCould you share the following from your lab report?\n\n1. **Creatinine:** Was it listed under blood chemistry or urine chemistry?\n2. **Urine protein:** Was it negative, trace, or elevated?\n3. **Protein/creatinine ratio:** Was this measured?\n4. **Blood pressure:** Was your blood pressure elevated at the obstetrician's appointment?\n\nOne additional precaution: if you are pregnant and experiencing a severe headache, nausea, or sudden swelling, contact your obstetrician or labor and delivery triage immediately rather than waiting for these lab results to be interpreted. These symptoms can warrant evaluation for preeclampsia.\n\nI can help you go through the individual results so we can distinguish normal pregnancy-related changes from findings that need follow-up."
+      ]
+     },
+     "create_time": 1793646399.793424,
+     "id": "9e86aeb0-b873-4563-947a-554f05f49343",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "26237233-60d5-4bef-901e-95fa5f144793",
+      "view_state": {}
+     }
+    },
+    "parent": "26237233-60d5-4bef-901e-95fa5f144793"
+   },
+   "a8b24c9d-212a-4248-8b35-2efac70f66c1": {
+    "id": "a8b24c9d-212a-4248-8b35-2efac70f66c1",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793646876.796115,
+     "id": "a8b24c9d-212a-4248-8b35-2efac70f66c1",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "552e4a02-3378-4238-bc88-5b8512b09654"
+     }
+    },
+    "parent": "552e4a02-3378-4238-bc88-5b8512b09654"
+   },
+   "ac84b2b2-e1e5-4cce-8d5a-f329fbefff27": {
+    "id": "ac84b2b2-e1e5-4cce-8d5a-f329fbefff27",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "1a217573-77d7-4b62-919d-9b201b17da04",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "I’m organizing immediate warning signs, pregnancy monitoring, postpartum testing, kidney and cardiovascular follow-up, medications, delivery planning, and workplace logistics. I’ll also clarify gestational timing and symptoms before tailoring recommendations.",
+        "finished": true,
+        "summary": "Building a focused checklist"
+       },
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Built a focused checklist"
+       }
+      ]
+     },
+     "create_time": 1793646601.560271,
+     "id": "ac84b2b2-e1e5-4cce-8d5a-f329fbefff27",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "705cb944-3392-4fe2-89f3-721e1abf677c",
+      "tool_icons": []
+     }
+    },
+    "parent": "559384de-3924-4aa0-a1e9-17560f955444"
+   },
+   "bcc2f470-db82-41f2-892b-576a212a7b64": {
+    "id": "bcc2f470-db82-41f2-892b-576a212a7b64",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "5f96aea7-d729-4b2a-be62-87767b14f3e7",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 6 websites"
+       }
+      ]
+     },
+     "create_time": 1793646604.921537,
+     "id": "bcc2f470-db82-41f2-892b-576a212a7b64",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "626b34a2-390d-49d8-bf5d-82640faa5a9a",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=diabetesjournals.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.jacc.org&sz=128"
+      ]
+     }
+    },
+    "parent": "ac84b2b2-e1e5-4cce-8d5a-f329fbefff27"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d17961ff-c16f-49e6-834c-bc80ff85872f": {
+    "id": "d17961ff-c16f-49e6-834c-bc80ff85872f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "10854193-e8cd-4461-a4e8-1d8041dc54ec",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 9 websites"
+       }
+      ]
+     },
+     "create_time": 1793646505.605966,
+     "id": "d17961ff-c16f-49e6-834c-bc80ff85872f",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "a78616dc-1136-4cca-9fc3-08084ae55d97",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.niddk.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=professional.diabetes.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.aafp.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=health.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=saferbirth.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=newsroom.heart.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=diabetesjournals.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128"
+      ]
+     }
+    },
+    "parent": "e854a829-555b-4ad9-a72d-23d9f917a15d"
+   },
+   "d78ed1a6-e4cb-40a5-9862-56d24ef67c44": {
+    "id": "d78ed1a6-e4cb-40a5-9862-56d24ef67c44",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I am in Connecticut."
+      ]
+     },
+     "create_time": 1793647051.326,
+     "id": "d78ed1a6-e4cb-40a5-9862-56d24ef67c44"
+    },
+    "parent": "1eff8abb-109a-47d7-8cf7-1d80b81081e2"
+   },
+   "e1077e7a-7b15-4eb8-b075-72c97b1fceac": {
+    "id": "e1077e7a-7b15-4eb8-b075-72c97b1fceac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "2ff5f30e-df66-4be8-b3d5-929f33376bd4",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 6 websites"
+       }
+      ]
+     },
+     "create_time": 1793647057.06278,
+     "id": "e1077e7a-7b15-4eb8-b075-72c97b1fceac",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "eab6a428-62b4-4985-a55a-a7f88d59928e",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=portal.ct.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cga.ct.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=eregulations.ct.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.kff.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=thewomenscenters.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.abortionfinder.org&sz=128"
+      ]
+     }
+    },
+    "parent": "d78ed1a6-e4cb-40a5-9862-56d24ef67c44"
+   },
+   "e854a829-555b-4ad9-a72d-23d9f917a15d": {
+    "id": "e854a829-555b-4ad9-a72d-23d9f917a15d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm worried now because I have gestational diabetes. Would that make this a high risk pregnancy?"
+      ]
+     },
+     "create_time": 1793646499.296,
+     "id": "e854a829-555b-4ad9-a72d-23d9f917a15d"
+    },
+    "parent": "9e86aeb0-b873-4563-947a-554f05f49343"
+   },
+   "ea5689a4-be50-4af5-9618-ec74b0f04886": {
+    "id": "ea5689a4-be50-4af5-9618-ec74b0f04886",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793646505.628705,
+     "id": "ea5689a4-be50-4af5-9618-ec74b0f04886",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "d17961ff-c16f-49e6-834c-bc80ff85872f"
+     }
+    },
+    "parent": "d17961ff-c16f-49e6-834c-bc80ff85872f"
+   },
+   "ebda6980-2aa2-4bbd-b131-c97b85e936bd": {
+    "id": "ebda6980-2aa2-4bbd-b131-c97b85e936bd",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 8s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793646604.928401,
+     "id": "ebda6980-2aa2-4bbd-b131-c97b85e936bd",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "bcc2f470-db82-41f2-892b-576a212a7b64"
+     }
+    },
+    "parent": "bcc2f470-db82-41f2-892b-576a212a7b64"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Explain eGFR Results",
+  "update_time": 1793647061.034314,
+  "voice": null
+ }
+]

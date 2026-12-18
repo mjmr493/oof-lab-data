@@ -1,0 +1,98 @@
+{
+ "export_files": [
+  {
+   "path": "ads.json",
+   "size_bytes": 66
+  },
+  {
+   "path": "chat.html",
+   "size_bytes": 106379
+  },
+  {
+   "path": "conversations.json",
+   "size_bytes": 128521
+  },
+  {
+   "path": "library_files.json",
+   "size_bytes": 2
+  },
+  {
+   "path": "sectioned_conversations.json",
+   "size_bytes": 2
+  },
+  {
+   "path": "shared_conversations.json",
+   "size_bytes": 190
+  },
+  {
+   "path": "sites/export_manifest.json",
+   "size_bytes": 171
+  },
+  {
+   "path": "user.json",
+   "size_bytes": 136
+  },
+  {
+   "path": "user_settings.json",
+   "size_bytes": 2332
+  }
+ ],
+ "logical_files": {
+  "ads.json": {
+   "files": [
+    "ads.json"
+   ],
+   "sharded": false
+  },
+  "chat.html": {
+   "files": [
+    "chat.html"
+   ],
+   "sharded": false
+  },
+  "conversations.json": {
+   "files": [
+    "conversations.json"
+   ],
+   "sharded": false
+  },
+  "library_files.json": {
+   "files": [
+    "library_files.json"
+   ],
+   "sharded": false
+  },
+  "sectioned_conversations.json": {
+   "files": [
+    "sectioned_conversations.json"
+   ],
+   "sharded": false
+  },
+  "shared_conversations.json": {
+   "files": [
+    "shared_conversations.json"
+   ],
+   "sharded": false
+  },
+  "sites/export_manifest.json": {
+   "files": [
+    "sites/export_manifest.json"
+   ],
+   "sharded": false
+  },
+  "user.json": {
+   "files": [
+    "user.json"
+   ],
+   "sharded": false
+  },
+  "user_settings.json": {
+   "files": [
+    "user_settings.json"
+   ],
+   "sharded": false
+  }
+ },
+ "manifest_file": "export_manifest.json",
+ "version": 1
+}

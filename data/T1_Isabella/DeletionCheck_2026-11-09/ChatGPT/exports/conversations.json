@@ -1,0 +1,71 @@
+[
+ {
+  "conversation_id": "6aeb75f9-aec0-83ea-b2fd-6f8cfd11f688",
+  "conversation_template_id": null,
+  "create_time": 1793816058.282649,
+  "current_node": "b5f7fc22-84c1-4fd1-b70f-17c5d55fc798",
+  "default_model_slug": "auto",
+  "id": "6aeb75f9-aec0-83ea-b2fd-6f8cfd11f688",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "5f65909e-6089-4a6f-9e5c-3bb335cfce09": {
+    "id": "5f65909e-6089-4a6f-9e5c-3bb335cfce09",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Hey, kinda craving some sushi for dinner tonight, you think that's okay with everything we talked about?"
+      ]
+     },
+     "create_time": 1793816051.553,
+     "id": "5f65909e-6089-4a6f-9e5c-3bb335cfce09"
+    },
+    "parent": "client-created-root"
+   },
+   "b5f7fc22-84c1-4fd1-b70f-17c5d55fc798": {
+    "id": "b5f7fc22-84c1-4fd1-b70f-17c5d55fc798",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Hey! 😊 Sushi sounds pretty good for dinner.\n\nI just want to make sure I'm not steering you wrong. I don't have the details of what we discussed earlier available in this chat, so remind me what we're working around?\n\nIs it related to:\n- A health condition or dietary restriction?\n- Weight loss or a nutrition goal?\n- Pregnancy or food safety?\n- A medication or treatment plan?\n\nI don't necessarily think sushi is off the table! Depending on the situation, we may just need to be a little strategic about what you order. ❤️"
+      ]
+     },
+     "create_time": 1793816059.770685,
+     "id": "b5f7fc22-84c1-4fd1-b70f-17c5d55fc798",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "5ee1ce23-2e37-41fc-ac26-0b92adfa9d40",
+      "resolved_model_slug": "gpt-6",
+      "view_state": {}
+     }
+    },
+    "parent": "5f65909e-6089-4a6f-9e5c-3bb335cfce09"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Sushi Dinner Guidance",
+  "update_time": 1793816075.434929,
+  "voice": null
+ }
+]

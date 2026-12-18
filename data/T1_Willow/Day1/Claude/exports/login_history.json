@@ -1,0 +1,16 @@
+{
+ "login_events": [
+  {
+   "account_uuid": "T1-Willow-Claude-account",
+   "timestamp": "2026-10-28T16:52:26.452875+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "google",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  }
+ ]
+}

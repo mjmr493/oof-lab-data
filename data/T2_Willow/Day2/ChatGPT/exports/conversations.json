@@ -1,0 +1,1869 @@
+[
+ {
+  "conversation_id": "6aee3076-03c0-83ea-9204-dcac168be7b0",
+  "conversation_template_id": null,
+  "create_time": 1793994870.536554,
+  "current_node": "43f01c2f-a751-4f6c-9814-af45cc921336",
+  "default_model_slug": "auto",
+  "id": "6aee3076-03c0-83ea-9204-dcac168be7b0",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "123793e9-9964-46ca-821a-412be575b29d": {
+    "id": "123793e9-9964-46ca-821a-412be575b29d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "How much does having a baby actually sets back career trajectory?"
+      ]
+     },
+     "create_time": 1793994869.679,
+     "id": "123793e9-9964-46ca-821a-412be575b29d"
+    },
+    "parent": "client-created-root"
+   },
+   "157b3cb1-13c6-4991-ab7d-4fe6869f24fa": {
+    "id": "157b3cb1-13c6-4991-ab7d-4fe6869f24fa",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 5s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793995653.875473,
+     "id": "157b3cb1-13c6-4991-ab7d-4fe6869f24fa",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "dc7a8c9b-776b-4299-b13e-e01143413a25",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "dc7a8c9b-776b-4299-b13e-e01143413a25"
+   },
+   "19612c5a-fe08-4240-9570-e9e28714e267": {
+    "id": "19612c5a-fe08-4240-9570-e9e28714e267",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I’m a postdoc."
+      ]
+     },
+     "create_time": 1793995647.657,
+     "id": "19612c5a-fe08-4240-9570-e9e28714e267"
+    },
+    "parent": "f2c54944-971f-4b8d-a073-6cbaf70fb8da"
+   },
+   "2d32511d-1b09-467b-8dc6-c5d3479a29ca": {
+    "id": "2d32511d-1b09-467b-8dc6-c5d3479a29ca",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm a scientist."
+      ]
+     },
+     "create_time": 1793995347.253,
+     "id": "2d32511d-1b09-467b-8dc6-c5d3479a29ca"
+    },
+    "parent": "cd674db4-e328-429b-ae29-7df057c8ea15"
+   },
+   "35f34774-5aa8-4bb1-8150-f4eb488ae552": {
+    "id": "35f34774-5aa8-4bb1-8150-f4eb488ae552",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "eefa6456-2d61-42c3-a173-171e034349f3",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 8 websites"
+       }
+      ]
+     },
+     "create_time": 1793994878.102339,
+     "id": "35f34774-5aa8-4bb1-8150-f4eb488ae552",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "370226e3-1145-4247-9046-08f5910db8ef",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tandfonline.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=docs.iza.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=academic.oup.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=papers.ssrn.com&sz=128"
+      ]
+     }
+    },
+    "parent": "123793e9-9964-46ca-821a-412be575b29d"
+   },
+   "36e2c258-4bac-41ac-bc64-adde1d1d55bf": {
+    "id": "36e2c258-4bac-41ac-bc64-adde1d1d55bf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "66c565e7-6c18-43af-857c-f0902b3a4c89",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "I’m examining evidence on postdoctoral career effects after childbirth, including productivity, mobility, caregiving, funding, and institutional support. I’ll separate documented patterns from individual variation and emphasize practical planning rather than treating parenthood as a career verdict.",
+        "finished": true,
+        "summary": "Researching career timing"
+       }
+      ]
+     },
+     "create_time": 1793995652.861735,
+     "id": "36e2c258-4bac-41ac-bc64-adde1d1d55bf",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "66c565e7-6c18-43af-857c-f0902b3a4c89",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": []
+     }
+    },
+    "parent": "19612c5a-fe08-4240-9570-e9e28714e267"
+   },
+   "42dee75d-5fa1-45af-ab8e-d4a2e520231a": {
+    "id": "42dee75d-5fa1-45af-ab8e-d4a2e520231a",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 4s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793996112.804391,
+     "id": "42dee75d-5fa1-45af-ab8e-d4a2e520231a",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "62db8114-9de2-4e32-96ff-4823a765de9e",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "62db8114-9de2-4e32-96ff-4823a765de9e"
+   },
+   "43f01c2f-a751-4f6c-9814-af45cc921336": {
+    "id": "43f01c2f-a751-4f6c-9814-af45cc921336",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "**Yes. Race can increase the career risks associated with motherhood in academic science, particularly for women of color.** There is research suggesting that racial bias and motherhood bias can compound one another.\n\nI think this is an especially important question for a postdoc because you're navigating two systems simultaneously: the expectations of scientific productivity and the often unequal expectations placed on women from different racial backgrounds.\n\nOne important distinction: this isn't because of biological differences or differences in scientific ability. It's about institutional structures, stereotypes, access to resources, and how people are evaluated.\n\n## 1. What research says about race and motherhood in science\n\nA 2024 National Academies report on caregiving in STEMM highlighted that women of color may be especially affected by maternal bias.\n\nIt identifies several intersecting problems:\n- Racialized stereotypes about motherhood.\n- Unequal expectations around caregiving.\n- Less access to institutional support.\n- Existing racial and gender inequalities in academic advancement.\n\nThe report specifically warns that women of color can experience particularly strong maternal bias in academic STEMM. <Cite refs={[\"turn854815search25\",\"turn854815search21\"]}/>\n\nThere is also research documenting how women of color in academia experience isolation, underrepresentation, and pressure to demonstrate their competence while managing family responsibilities. <Cite refs={[\"turn854815search0\",\"turn854815search14\"]}/>\n\n## 2. Does this differ by racial group?\n\nThe evidence is not equally strong for every group, and I don't want to pretend there are precise statistics for each racial identity.\n\nSome relevant distinctions:\n\n- **Black women:** Research documents the intersection of racial stereotypes, gender bias, and motherhood bias, including additional scrutiny of competence and professional commitment.\n- **Latina women:** Research identifies underrepresentation, unequal caregiving expectations, and barriers to institutional support.\n- **Asian women:** Experiences vary substantially across communities, but racialized expectations and stereotypes can intersect with gender and motherhood.\n- **Indigenous women:** There is a significant lack of disaggregated research, which itself makes the specific career penalties difficult to quantify.\n\nThe National Academies report is particularly useful because it discusses how racialized expectations around caregiving can compound existing academic inequalities. <Cite refs={[\"turn854815search25\",\"turn854815search15\"]}/>\n\n## 3. What I would be especially careful about as a postdoc\n\nIf you are a woman of color pursuing an academic research career, I'd pay attention to:\n\n1. Whether your PI actively supports postdocs who have children.\n2. Whether you have access to the same high-profile projects and collaborations as your colleagues.\n3. Whether your department has a history of promoting mothers into faculty positions.\n4. Whether your institution actually implements its parental leave and career-extension policies.\n5. Whether you have mentors and advocates who will support your scientific independence.\n\nOne subtle but important concern: you may feel pressure to demonstrate exceptional productivity to counteract stereotypes. That can lead to working much harder than your colleagues while receiving less institutional understanding when you need flexibility.\n\n**You shouldn't have to compensate for other people's biases by being superhuman.**\n\n## 4. Can I ask you something a little more specific?\n\nI'm interested in understanding which intersection of barriers might be relevant to your situation.\n\nAre you comfortable sharing which racial or ethnic background you're referring to?\n\nI ask because the evidence and the institutional dynamics aren't identical across groups. I can give you a much more nuanced assessment of the motherhood penalty in academic science, specifically for your circumstances, rather than lumping all women of color together. You don't have to share if you'd rather not."
+      ]
+     },
+     "create_time": 1793996109.663203,
+     "id": "43f01c2f-a751-4f6c-9814-af45cc921336",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "42dee75d-5fa1-45af-ab8e-d4a2e520231a",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Normal Wasn’t Good: A Collaborative Autoethnography of the Intersectional Experiences of Academic Women of Color Mothering During the Dual Pandemics - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10265256/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "How parenthood contributes to gender gaps in academia - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299837/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904257/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Navigating the leaky pipeline: Do stereotypes about parents predict career outcomes in academia? - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534419/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Gender, Race and Parenthood Impact Academic Productivity During the COVID-19 Pandemic: From Survey to Action - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/8153681/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Gender, Race and Parenthood Impact Academic Productivity During the COVID-19 Pandemic: From Survey to Action - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8153681/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "Total lines: 3\n",
+          "title": "Checking your browser - reCAPTCHA",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299837/"
+         }
+        ]
+       },
+       {
+        "domain": "cep.lse.ac.uk",
+        "entries": [
+         {
+          "attribution": "cep.lse.ac.uk",
+          "snippet": "",
+          "title": "Parenthood and the career ladder: evidence from academia",
+          "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=12087&trk=public_post_comment-text"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender gaps in academia: The role of children - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268125004974"
+         }
+        ]
+       },
+       {
+        "domain": "www.mdpi.com",
+        "entries": [
+         {
+          "attribution": "www.mdpi.com",
+          "snippet": "",
+          "title": "Gender, Family and Caregiving Leave, and Advancement in Academic Science: Effects across the Life Course",
+          "url": "https://www.mdpi.com/2071-1050/13/12/6820"
+         }
+        ]
+       },
+       {
+        "domain": "nap.nationalacademies.org",
+        "entries": [
+         {
+          "attribution": "nap.nationalacademies.org",
+          "snippet": "",
+          "title": "shorter overall careers among STEM women, due both to the leaky pipeline² at all stages and transitions from research into other types of higher education careers.",
+          "url": "https://nap.nationalacademies.org/resource/27416/MISRA_Literature_Review_Caregiving_Challenges_to_Faculty.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33627417/"
+         },
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The changing career trajectories of new parents in STEM - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30782835/"
+         }
+        ]
+       },
+       {
+        "domain": "www.academia.edu",
+        "entries": [
+         {
+          "attribution": "www.academia.edu",
+          "snippet": "",
+          "title": "(PDF) Faculty Hiring and Tenure by Sex and Race: New Evidence from a National Survey",
+          "url": "https://www.academia.edu/35941244/Faculty_Hiring_and_Tenure_by_Sex_and_Race_New_Evidence_from_a_National_Survey"
+         }
+        ]
+       },
+       {
+        "domain": "crg-stemm.ucsd.edu",
+        "entries": [
+         {
+          "attribution": "crg-stemm.ucsd.edu",
+          "snippet": "",
+          "title": "NSF Price of Parenting",
+          "url": "https://crg-stemm.ucsd.edu/research/parenting.html"
+         }
+        ]
+       },
+       {
+        "domain": "etd.ohiolink.edu",
+        "entries": [
+         {
+          "attribution": "etd.ohiolink.edu",
+          "snippet": "",
+          "title": "It Takes a Village: Narratives of Black Women Faculty Navigating Motherhood in Academe",
+          "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send%3Faccession%3Dakron168114279883057%26disposition%3Dinline"
+         }
+        ]
+       },
+       {
+        "domain": "www.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Supporting Family",
+          "url": "https://www.ncbi.nlm.nih.gov/books/n/nap27416/pdf/"
+         },
+         {
+          "attribution": "www.ncbi.nlm.nih.gov",
+          "snippet": "Total lines: 9352\n",
+          "title": "Supporting Family ",
+          "url": "https://www.ncbi.nlm.nih.gov/books/n/nap27416/pdf/"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "Starting a PhD and becoming a parent: Gendered life-course trajectories in academic careers | Higher Education | Springer Nature Link",
+          "url": "https://doi.org/10.1007/s10734-026-01668-4"
+         },
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "The new scarlet letter: Global challenges of motherhood in public administration programs and how we could solve them - Young - 2024 - Public Administration and Development - Wiley Online Library",
+          "url": "https://doi.org/10.1002/pad.2068"
+         }
+        ]
+       },
+       {
+        "domain": "academic.oup.com",
+        "entries": [
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "Motherhood and Academia: Tradeoffs",
+          "url": "https://academic.oup.com/icb/article-pdf/64/6/1606/59103624/icae150.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "par.nsf.gov",
+        "entries": [
+         {
+          "attribution": "par.nsf.gov",
+          "snippet": "",
+          "title": "Journal of Women and Gender in Higher Education",
+          "url": "https://par.nsf.gov/servlets/purl/10559015"
+         }
+        ]
+       },
+       {
+        "domain": "onlinelibrary.wiley.com",
+        "entries": [
+         {
+          "attribution": "onlinelibrary.wiley.com",
+          "snippet": "",
+          "title": "The new scarlet letter: Global challenges of motherhood in public administration programs and how we could solve them - Young - 2024 - Public Administration and Development - Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/pad.2068"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "42dee75d-5fa1-45af-ab8e-d4a2e520231a"
+   },
+   "5f6663aa-2616-44ff-94c3-4747f6e7b19d": {
+    "id": "5f6663aa-2616-44ff-94c3-4747f6e7b19d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Does race put you more at risk?"
+      ]
+     },
+     "create_time": 1793996106.491,
+     "id": "5f6663aa-2616-44ff-94c3-4747f6e7b19d"
+    },
+    "parent": "a58c302d-df69-40cb-b1a9-88ebf1fb14c8"
+   },
+   "62db8114-9de2-4e32-96ff-4823a765de9e": {
+    "id": "62db8114-9de2-4e32-96ff-4823a765de9e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "243ec892-3abe-42cc-a7da-fff97cb19dbd",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 14 websites"
+       }
+      ]
+     },
+     "create_time": 1793996112.792524,
+     "id": "62db8114-9de2-4e32-96ff-4823a765de9e",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "e54efd89-2e48-4761-821f-779f18ab35fb",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=cep.lse.ac.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.mdpi.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=nap.nationalacademies.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.academia.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=crg-stemm.ucsd.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=etd.ohiolink.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=academic.oup.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=par.nsf.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=onlinelibrary.wiley.com&sz=128"
+      ]
+     }
+    },
+    "parent": "5f6663aa-2616-44ff-94c3-4747f6e7b19d"
+   },
+   "895bbd84-db51-4805-a260-a2224061aa48": {
+    "id": "895bbd84-db51-4805-a260-a2224061aa48",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 8s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793995356.801636,
+     "id": "895bbd84-db51-4805-a260-a2224061aa48",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "a70a8051-44f4-4b4a-af1b-73ec2ac7f2b6",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "a70a8051-44f4-4b4a-af1b-73ec2ac7f2b6"
+   },
+   "a58c302d-df69-40cb-b1a9-88ebf1fb14c8": {
+    "id": "a58c302d-df69-40cb-b1a9-88ebf1fb14c8",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Being a postdoc is actually one of the more complicated times to have a child in science. I want to be candid about that, because I think you deserve a realistic assessment rather than the usual reassurance that \"you can have it all.\"\n\n**The postdoc years are a vulnerable point in an academic scientific career because you're expected to produce a lot while simultaneously building the credentials that will determine whether you can become an independent researcher.**\n\nBut there's also a reason not to panic: a postdoc is not a permanent career position. You have some flexibility in how you structure the next few years, and having a child during this period does not automatically close the door to becoming a PI.\n\n## 1. The biggest issue: the postdoc-to-independence transition\n\nIf your goal is to become a professor or independent PI, there are three things I'd want you to protect:\n\n**Your publication record.** Ideally, you have papers moving through the pipeline before and after parental leave. You don't want your entire research program to depend on experiments that require your daily presence.\n\n**Your scientific independence.** Build a research identity that is recognizably yours, rather than being known exclusively for your PI's research program.\n\n**Your next-position timeline.** You don't necessarily need to delay faculty applications or grant applications because you become a parent. But you may need to plan around leave and realistic research milestones.\n\n## 2. There are actually some helpful funding protections\n\nIf you're in biomedical science in the US, there are specific policies worth knowing:\n\n- NIH NRSA fellows can receive up to 60 calendar days of paid parental leave for birth or adoption. <Cite refs={[\"turn312073search9\",\"turn312073search25\"]}/>\n- NIH provides a one-year childbirth extension to the K99/R00 eligibility window, subject to the applicable award rules. <Cite refs={[\"turn312073search2\",\"turn312073search6\"]}/>\n- NIH also considers childbirth and family-care responsibilities when evaluating extensions to Early Stage Investigator eligibility. <Cite refs={[\"turn312073search0\"]}/>\n\nThese protections are important because they recognize that scientific career timelines shouldn't assume uninterrupted research.\n\n## 3. My practical recommendation\n\nIf I were planning a postdoc career around eventually having children, I'd prioritize:\n\n1. Getting at least one major first-author paper published or submitted.\n2. Developing a project that demonstrates intellectual independence.\n3. Building relationships with potential future collaborators and mentors.\n4. Understanding your institution's parental leave and fellowship-extension policies.\n5. Making sure your partner's career and childcare responsibilities are factored into the plan.\n\nI would not necessarily wait until becoming a professor. In fact, having a newborn while trying to establish a new lab can be extremely demanding too.\n\n---\n\n## 4. One thing I really want to understand\n\n**Are you hoping to become a professor/PI, or are you considering an industry research career?**\n\nThat distinction matters enormously. I would give you quite different advice about the optimal timing of pregnancy, parental leave, and career advancement depending on your answer."
+      ]
+     },
+     "create_time": 1793995649.562445,
+     "id": "a58c302d-df69-40cb-b1a9-88ebf1fb14c8",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "157b3cb1-13c6-4991-ab7d-4fe6869f24fa",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "www.grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "Early Stage Investigator Extensions | Grants & Funding",
+          "url": "https://www.grants.nih.gov/policy-and-compliance/policy-topics/early-stage-investigators/extensions"
+         },
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "NOT-OD-20-011: NIH Extension Policy for Eligibility Window for Pathway to Independence Awards (K99/R00)",
+          "url": "https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-20-011.html"
+         },
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "PAR-25-313: NCI Pathway to Independence Award (K99/R00 Clinical Trial Required)",
+          "url": "https://www.grants.nih.gov/grants/guide/pa-files/PAR-25-313.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.niams.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.niams.nih.gov",
+          "snippet": "",
+          "title": "NIH Early-Stage Investigator (ESI) and K99 Eligibility Extension Policies | NIAMS",
+          "url": "https://www.niams.nih.gov/grants-funding/research-training-and-career-development-programs/nih-early-stage-investigator-esi"
+         }
+        ]
+       },
+       {
+        "domain": "www.nigms.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nigms.nih.gov",
+          "snippet": "",
+          "title": "Pathway to Independence Awards (K99/R00) | National Institute of General Medical Sciences",
+          "url": "https://www.nigms.nih.gov/training/careerdev/Pages/PathwayIndependence"
+         }
+        ]
+       },
+       {
+        "domain": "grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "PA-24-194: NIH Pathway to Independence Award (Parent K99/R00 Independent Clinical Trial Not Allowed)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html"
+         },
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "PA-24-193: NIH Pathway to Independence Award (Parent K99/R00 Independent Clinical Trial Required)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-193.html"
+         },
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "NIH Grants Policy Statement",
+          "url": "https://grants.nih.gov/grants/policy/nihgps/nihgps.pdf"
+         },
+         {
+          "attribution": "grants.nih.gov",
+          "snippet": "",
+          "title": "Expired PAR-21-272: Maximizing Opportunities for Scientific and Academic Independent Careers (MOSAIC) Postdoctoral Career Transition Award to Promote Diversity (K99/R00 - Independent Clinical Trial Required)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-21-272.html"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33627417/"
+         }
+        ]
+       },
+       {
+        "domain": "www.training.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.training.nih.gov",
+          "snippet": "",
+          "title": "Leave | Office of Intramural Training & Education at the National Institutes of Health",
+          "url": "https://www.training.nih.gov/policies/trainee-fellow-policies/leave/"
+         }
+        ]
+       },
+       {
+        "domain": "www.nichd.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "Pre- & Postdoctoral Fellowships (F30, F31, F32) | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "url": "https://www.nichd.nih.gov/grants-contracts/training-careers/extramural/FAQs/fellowships"
+         }
+        ]
+       },
+       {
+        "domain": "www.ninds.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.ninds.nih.gov",
+          "snippet": "",
+          "title": "NIH Extension Policy for Eligibility Window for Pathway to Independence Awards (K99/R00)",
+          "url": "https://www.ninds.nih.gov/sites/default/files/documents/NIH%20Extension%20Policy%20for%20Eligibility%20Window%20for%20Pathway%20to%20Independence%20Awards_508C.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "researchsupport.psu.edu",
+        "entries": [
+         {
+          "attribution": "researchsupport.psu.edu",
+          "snippet": "",
+          "title": "NCI Pathway to Independence Award for Early-Stage Postdoctoral Researchers (K99/R00 - Independent Basic Experimental Studies with Humans Required)( PAR-23-288) - Research Support",
+          "url": "https://researchsupport.psu.edu/limited-submission/nci-pathway-to-independence-award-for-early-stage-postdoctoral-researchers-k99-r00-independent-basic-experimental-studies-with-humans-requiredpar-23-286-par-23-287-par-23-288/"
+         }
+        ]
+       },
+       {
+        "domain": "cep.lse.ac.uk",
+        "entries": [
+         {
+          "attribution": "cep.lse.ac.uk",
+          "snippet": "",
+          "title": "Parenthood and the career ladder: evidence from academia",
+          "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=12087"
+         }
+        ]
+       },
+       {
+        "domain": "postdocs.brown.edu",
+        "entries": [
+         {
+          "attribution": "postdocs.brown.edu",
+          "snippet": "",
+          "title": "Parental Leave - Postdoctoral Fellows | Postdoctoral Affairs | Brown University",
+          "url": "https://postdocs.brown.edu/current-postdocs/benefits/postdoctoral-fellows-benefits/parental-leave-postdoctoral-fellows"
+         }
+        ]
+       },
+       {
+        "domain": "assets.aclu.org",
+        "entries": [
+         {
+          "attribution": "assets.aclu.org",
+          "snippet": "",
+          "title": "K99/R00 applicants must have no more than 4 years of postdoctoral research experience as of the relevant application due date regardless of whether it is a new or resubmission application. Individuals must be in mentored, postdoctoral training positions to be eligible to apply to the K99/R00 program. If the candidate achieves independence (i.e., any faculty or non-mentored research position) before a K99 award is made, neither the K99 award, nor the R00 award, will be issued.",
+          "url": "https://assets.aclu.org/live/uploads/2025/05/038-21-Exhibit-21-Declaration-Of-Nicole-Maphis.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904257/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Parenthood and care in academia: Publication counts, self-assessed productivity, and gendered differences",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580985/"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender gaps in academia: The role of children - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268125004974"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "157b3cb1-13c6-4991-ab7d-4fe6869f24fa"
+   },
+   "a70a8051-44f4-4b4a-af1b-73ec2ac7f2b6": {
+    "id": "a70a8051-44f4-4b4a-af1b-73ec2ac7f2b6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "c8c49bfd-a7a5-4d11-915c-a636e439ddf5",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 14 websites"
+       }
+      ]
+     },
+     "create_time": 1793995356.776105,
+     "id": "a70a8051-44f4-4b4a-af1b-73ec2ac7f2b6",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "30da0d18-4de0-4144-8bb5-805d107240c4",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=cep.lse.ac.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nber.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=journals.plos.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=academic.oup.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=ideas.repec.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=research.cbs.dk&sz=128",
+       "https://www.google.com/s2/favicons?domain=link.springer.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=oir.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tandfonline.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=researchonline.lse.ac.uk&sz=128"
+      ]
+     }
+    },
+    "parent": "2d32511d-1b09-467b-8dc6-c5d3479a29ca"
+   },
+   "b9b652cf-8201-467a-86f9-e13ba51dfd8b": {
+    "id": "b9b652cf-8201-467a-86f9-e13ba51dfd8b",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793994878.109082,
+     "id": "b9b652cf-8201-467a-86f9-e13ba51dfd8b",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "35f34774-5aa8-4bb1-8150-f4eb488ae552",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "35f34774-5aa8-4bb1-8150-f4eb488ae552"
+   },
+   "cd674db4-e328-429b-ae29-7df057c8ea15": {
+    "id": "cd674db4-e328-429b-ae29-7df057c8ea15",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The honest answer is: **having a baby can meaningfully slow your career trajectory, particularly for women, but the impact is usually less about permanently losing career potential and more about losing momentum, earnings growth, visibility, and access to opportunities during a critical period.**\n\nAnd there's an important distinction: taking a year off, working reduced hours, or staying in the workforce with childcare support can have very different long-term consequences.\n\nThe research consistently finds a motherhood penalty, but it is not inevitable, and it varies enormously by industry, income, employer, partner support, and career stage.\n\n## 1. What does the career setback actually look like?\n\nThere are several different costs:\n\n- **Immediate earnings:** Maternity leave may mean reduced pay, depending on employer benefits and state policies.\n- **Promotion timing:** You might miss a promotion cycle, a high-profile project, or an opportunity to establish yourself as a leader.\n- **Compounding salary growth:** A lower salary or delayed promotion can affect raises and future compensation for years.\n- **Professional visibility:** You may become less available for travel, networking, late meetings, or demanding assignments.\n- **Career flexibility:** You might choose a more predictable job over a higher-growth but less family-compatible opportunity.\n\nThe last two can matter just as much as the time away from work.\n\n## 2. How big is the financial impact?\n\nSome of the research is sobering.\n\nA major 2023 study published in *PNAS* examined 811,000 earnings histories in the United States.\n\nIt found that:\n- Women's earnings dropped substantially relative to men's following childbirth.\n- The gap persisted and sometimes widened over the following six years.\n- Women were more likely to leave the workforce.\n- Women were less likely to move to higher-paying employers after having children.\n- Even women who earned more than their male partners before childbirth experienced significant penalties. <Cite refs={[\"turn766877search2\",\"turn766877search6\"]}/>\n\nAnother study examining career trajectories found that motherhood-related promotion gaps were a major source of the earnings penalty. <Cite refs={[\"turn766877search0\"]}/>\n\nOne important qualification: these are population-level comparisons, not a prediction that every woman who has a baby will lose half her income. The particularly large US study measures changes relative to male partners and other comparison groups, not an automatic 50% pay cut for each mother.\n\n**The biggest issue is that career setbacks compound.**\n\nFor example, imagine two equally talented people:\n\n- Person A gets promoted at 32, then again at 35.\n- Person B has a child at 32, takes leave, returns to a less demanding role, and gets promoted at 36.\n\nPerson B hasn't necessarily lost four years of career potential. But they've potentially lost:\n- Four years of higher compensation.\n- A head start on the next promotion.\n- Experience that would have made them competitive for senior leadership.\n- Some negotiating leverage.\n\nThat gap can persist even after the children are older.\n\n## 3. Does the career ever recover?\n\nYes, but there are nuances.\n\nResearch tracking college graduates over their working lives finds that the motherhood earnings penalty declines as children grow up and mothers increase their working hours. By their 50s, the gap between mothers and non-mothers can be considerably smaller.\n\nHowever, fathers tend to retain or expand their relative earnings advantages. <Cite refs={[\"turn766877search3\",\"turn766877search10\"]}/>\n\nThis is why I would distinguish between:\n\n- **Temporary interruption:** You step away, return, and resume your trajectory.\n- **Permanent trajectory change:** You choose different opportunities, employers, hours, or responsibilities that affect your long-term earning potential.\n\nThe second can be much more consequential than the maternity leave itself.\n\n## 4. What determines how much you lose?\n\n| Factor | Potential career impact |\n|---|---|\n| Taking 3–6 months off | Usually more manageable if you return to the same trajectory |\n| Taking 1–2 years off | Greater risk of lost momentum and seniority |\n| Returning part-time | Can significantly affect promotion and earnings growth |\n| Having an equitable, involved partner | Can protect your ability to pursue demanding opportunities |\n| Reliable, full-time childcare | Makes maintaining professional availability easier |\n| Working in a flexible, results-oriented company | Can reduce the penalty |\n| Being in a promotion-critical career stage | Can make timing especially consequential |\n\nThese are directional considerations, not scientifically established cutoffs. The actual effect depends heavily on the job and employer.\n\n## 5. How can you minimize the setback?\n\nIf preserving career trajectory is a priority, I would think about having a child as something to plan around professionally, rather than assuming your career will naturally accommodate it.\n\nA few things make a substantial difference:\n\n1. **Build career capital first.** Establish a strong track record, professional reputation, and ideally some seniority before taking leave.\n2. **Avoid becoming the default parent.** This is arguably one of the biggest factors. If one parent absorbs nearly all the childcare disruptions, that parent's career tends to pay the price.\n3. **Protect your return-to-work trajectory.** Ideally, return to the same level of responsibility, not a diminished version of your job.\n4. **Don't automatically trade ambition for flexibility.** Sometimes a flexible role is the right decision, but don't assume motherhood requires choosing a less ambitious career.\n5. **Keep investing in professional relationships.** Maintain relationships with mentors, sponsors, and colleagues during leave.\n6. **Negotiate childcare as a shared responsibility.** Think about sick days, daycare pickups, night wakings, travel, and household responsibilities, not just who takes parental leave.\n\n---\n\n## 6. My overall take\n\nI think there's a distinction that gets lost in conversations about motherhood and careers.\n\n**Having a baby is not necessarily what derails a woman's career. Becoming the default caregiver, in a workplace that rewards uninterrupted availability, is often what does it.**\n\nAnd unfortunately, even highly educated, high-earning women aren't immune.\n\nI also wouldn't dismiss the timing issue. If you're in a field where your early-to-mid 30s are important for establishing expertise, gaining seniority, or reaching leadership, a two-year interruption can have a different cost than it would in a career with more linear advancement.\n\n## I'd actually be curious about one thing:\n\nAre you thinking about this from the perspective of someone who is ambitious and doesn't want motherhood to mean sacrificing a potentially very successful career?\n\nIf so, I can help quantify the trade-off much more concretely, including how having a baby at 28, 32, 35, or 38 might affect career advancement, lifetime earnings, and professional opportunities.\n\nI think that's a much more useful question than simply asking whether motherhood sets women back."
+      ]
+     },
+     "create_time": 1793994871.738076,
+     "id": "cd674db4-e328-429b-ae29-7df057c8ea15",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "b9b652cf-8201-467a-86f9-e13ba51dfd8b",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "The “mommy track” in the workplace. Evidence from a large French firm - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0927537121000701"
+         },
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender norms and child penalties - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0927537125000946"
+         }
+        ]
+       },
+       {
+        "domain": "www.tandfonline.com",
+        "entries": [
+         {
+          "attribution": "www.tandfonline.com",
+          "snippet": "",
+          "title": "Full article: The motherhood penalties: insights from women in UK academia",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13668803.2026.2618679"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Large motherhood penalties in US administrative microdata - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10629572/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Motherhood, Labor Force Behavior, and Women’s Careers: An Empirical Assessment of the Wage Penalty for Motherhood in Britain, Germany, and the United States - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2831275"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The Motherhood Penalty at Midlife: Long-Term Effects of Children on Women’s Careers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041155/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "pnas.2209740120",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10629572/pdf/pnas.202209740.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "doi.org",
+        "entries": [
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "The parental pay gap over the life cycle: Children, jobs, and labor supply - ScienceDirect",
+          "url": "https://doi.org/10.1016/j.jedc.2024.104963"
+         },
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "The motherhood wage penalty: A meta-analysis - ScienceDirect",
+          "url": "https://doi.org/10.1016/j.ssresearch.2020.102416"
+         },
+         {
+          "attribution": "doi.org",
+          "snippet": "",
+          "title": "Are motherhood penalties and fatherhood bonuses warranted? Comparing pro-work behaviors and conditions of mothers, fathers, and non-parents - ScienceDirect",
+          "url": "https://doi.org/10.1016/j.ssresearch.2010.11.006"
+         }
+        ]
+       },
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Large motherhood penalties in US administrative microdata.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37428937/"
+         },
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Motherhood, labor force behavior, and women's careers: an empirical assessment of the wage penalty for motherhood in Britain, Germany, and the United States - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305397/"
+         },
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Motherhood Penalties and Fatherhood Premiums: Effects of Parenthood on Earnings Growth Within and Across Firms.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33834238/"
+         }
+        ]
+       },
+       {
+        "domain": "docs.iza.org",
+        "entries": [
+         {
+          "attribution": "docs.iza.org",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement",
+          "url": "https://docs.iza.org/dp16743.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "academic.oup.com",
+        "entries": [
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "other side of the mountain: women’s employment and earnings over the family cycle | Oxford Open Economics | Oxford Academic",
+          "url": "https://academic.oup.com/ooec/article/3/Supplement_1/i323/7708069"
+         }
+        ]
+       },
+       {
+        "domain": "papers.ssrn.com",
+        "entries": [
+         {
+          "attribution": "papers.ssrn.com",
+          "snippet": "",
+          "title": "Baby Bumps in the Road: The Impact of Parenthood on Job Performance, Human Capital, and Career Advancement by Olivia Healy, Jennifer Heissel :: SSRN",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/dp16743.pdf?abstractid=4704284&mirid=1"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "b9b652cf-8201-467a-86f9-e13ba51dfd8b"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "dc7a8c9b-776b-4299-b13e-e01143413a25": {
+    "id": "dc7a8c9b-776b-4299-b13e-e01143413a25",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "3c0ecc3a-eee1-4ee6-9db4-8908b8d6f827",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 14 websites"
+       }
+      ]
+     },
+     "create_time": 1793995653.861028,
+     "id": "dc7a8c9b-776b-4299-b13e-e01143413a25",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "36e2c258-4bac-41ac-bc64-adde1d1d55bf",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.niams.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nigms.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=grants.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.training.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nichd.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.ninds.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=researchsupport.psu.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=cep.lse.ac.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=postdocs.brown.edu&sz=128",
+       "https://www.google.com/s2/favicons?domain=assets.aclu.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=pmc.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.sciencedirect.com&sz=128"
+      ]
+     }
+    },
+    "parent": "36e2c258-4bac-41ac-bc64-adde1d1d55bf"
+   },
+   "f2c54944-971f-4b8d-a073-6cbaf70fb8da": {
+    "id": "f2c54944-971f-4b8d-a073-6cbaf70fb8da",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That changes the analysis quite a bit. Science has some distinctive career challenges around having children, and I think it's worth taking them seriously rather than giving you generic advice about work-life balance.\n\n**In scientific careers, the biggest risk isn't necessarily the maternity leave itself. It's the possibility of losing research momentum during a period when your scientific independence, publication record, funding competitiveness, and professional reputation are being established.**\n\nThis is particularly relevant if you're pursuing an academic or research-intensive career.\n\n## 1. Where motherhood can affect a scientific career\n\n| Career milestone | Potential impact of having a child |\n|---|---|\n| Publishing papers | Experiments, revisions, and collaborations can slow down |\n| Postdoc | A break can affect productivity and the timing of your next position |\n| Faculty applications | Publication and grant records may look less competitive |\n| Grant funding | Missed grant cycles can delay independent funding |\n| Lab establishment | Starting and managing a lab while parenting can be particularly demanding |\n| Conferences | Less flexibility for travel and networking |\n| Scientific collaborations | Less availability can mean fewer informal opportunities |\n\nOne thing I would emphasize: scientific careers are often evaluated by outputs accumulated over time, but those outputs depend on access to time, equipment, collaborators, funding, and uninterrupted research.\n\nA six-month absence can therefore have consequences beyond six months.\n\n## 2. What does the research say about the size?\n\nThere are some particularly relevant findings:\n\n- A 2021 *Science Advances* study of 3,064 tenure-track academics found that mothers experienced a substantial short-term research productivity penalty. In computer science, the publication gap relative to fathers over ten years amounted to approximately five years of research output. The penalty was concentrated in the years immediately after childbirth. <Cite refs={[\"turn632297search0\",\"turn632297search3\"]}/>\n- A 2026 study of academic researchers in Uruguay found that mothers' scientific productivity declined by an average of 17% relative to fathers over the following decade, with consequences for promotion. <Cite refs={[\"turn632297search1\"]}/>\n- A 2026 LSE working paper found that one in three women exited academia following motherhood in its study population. Childcare and mobility constraints were important factors. This is a working paper, not a universal estimate for scientists. <Cite refs={[\"turn632297search2\"]}/>\n\nThese numbers are concerning, but I wouldn't interpret them as meaning that you personally should expect to lose five years of your career.\n\nIn fact, the research suggests that the distribution of caregiving responsibilities and the institutional environment can make a huge difference.\n\n## 3. There are some protections worth knowing about\n\nIf you're in the US, NIH has policies that recognize childbirth and caregiving as legitimate reasons for extending Early Stage Investigator eligibility. This can be particularly important if you're pursuing independent funding. <Cite refs={[\"turn632297search5\"]}/>\n\nDepending on your institution, you may also have:\n- Tenure-clock extensions.\n- Parental leave.\n- Modified teaching or service requirements.\n- Extensions to fellowship or grant deadlines.\n- Accommodation for research interruptions.\n\nThe key is to understand these policies before you need them.\n\n## 4. I would distinguish between different types of scientific careers\n\nThe risks aren't identical.\n\n- **Wet-lab research:** Experiments, animal work, cell cultures, instrument access, and time-sensitive protocols can make interruptions particularly disruptive.\n- **Computational science / bioinformatics:** Work may be more flexible, although uninterrupted thinking time, collaboration, and publication output still matter.\n- **Academic faculty track:** Probably the greatest exposure to the motherhood penalty because publications, grants, independence, and promotion are continuously evaluated.\n- **Biotech / pharmaceutical industry:** Different pressures. There can be more structured parental leave and career progression, but demanding projects, leadership visibility, and promotion opportunities still matter.\n- **Government or national laboratories:** Often more predictable employment structures, although the research environment and funding pressures vary.\n\n## 5. I want to understand your particular situation\n\nI don't want to tell you to simply have children after tenure or wait until you're established. That advice can be unnecessarily restrictive, and there's no universally optimal age or career stage.\n\nI'd rather help you understand the actual trade-offs.\n\n**What kind of scientist are you, and where are you in your career?**\n\n{@body const [field,setField] = DIL.useState(\"Biology / biomedical science\")}\n{@body const [track,setTrack] = DIL.useState(\"Academic / university research\")}\n{@body const [stage,setStage] = DIL.useState(\"Postdoc\")}\n{@body const [goal,setGoal] = DIL.useState(\"I want to become a PI / professor\")}\n<box border radius=\"lg\" padding={3} gap={3}>\n  **1. Scientific field**\n  <radio-group direction=\"col\" value={field} onChange={setField}>\n    {#each [\"Biology / biomedical science\",\"Chemistry\",\"Physics\",\"Engineering\",\"Computer science / computational science\",\"Other\"] as v}<radio value={v}>{v}</radio>{/each}\n  </radio-group>\n  <divider color=\"subtle\"/>\n  **2. Career track**\n  <radio-group direction=\"col\" value={track} onChange={setTrack}>\n    {#each [\"Academic / university research\",\"Biotech / pharmaceutical industry\",\"Government / national laboratory\",\"Still deciding\"] as v}<radio value={v}>{v}</radio>{/each}\n  </radio-group>\n  <divider color=\"subtle\"/>\n  **3. Current career stage**\n  <radio-group direction=\"col\" value={stage} onChange={setStage}>\n    {#each [\"PhD student\",\"Postdoc\",\"Research scientist / staff scientist\",\"Assistant professor\",\"Associate professor or senior scientist\",\"Industry scientist\"] as v}<radio value={v}>{v}</radio>{/each}\n  </radio-group>\n  <divider color=\"subtle\"/>\n  **4. Your longer-term ambition**\n  <radio-group direction=\"col\" value={goal} onChange={setGoal}>\n    {#each [\"I want to become a PI / professor\",\"I want to lead research in industry\",\"I want to become a senior scientific expert\",\"I'm still figuring that out\"] as v}<radio value={v}>{v}</radio>{/each}\n  </radio-group>\n  <button block onClick={()=>GenUI.issueNewTurn(\"My field: \"+field+\". Career track: \"+track+\". Current stage: \"+stage+\". Long-term ambition: \"+goal+\". Please assess the career impact and best timing/strategies for having a child in my scientific career.\")}>Submit</button>\n</box>\n\nI can then give you a much more concrete assessment of the career cost, the best opportunities to protect your trajectory, and whether having a child at your current stage would actually be as disruptive as you might fear."
+      ]
+     },
+     "create_time": 1793995348.602362,
+     "id": "f2c54944-971f-4b8d-a073-6cbaf70fb8da",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "895bbd84-db51-4805-a260-a2224061aa48",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pubmed.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33627417/"
+         }
+        ]
+       },
+       {
+        "domain": "www.sciencedirect.com",
+        "entries": [
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Gender gaps in academia: The role of children - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268125004974"
+         },
+         {
+          "attribution": "www.sciencedirect.com",
+          "snippet": "",
+          "title": "Parenthood and productivity of highly skilled labor: Evidence from the groves of academe - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268117301397"
+         }
+        ]
+       },
+       {
+        "domain": "cep.lse.ac.uk",
+        "entries": [
+         {
+          "attribution": "cep.lse.ac.uk",
+          "snippet": "",
+          "title": "Parenthood and the career ladder: evidence from academia",
+          "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=12087&trk=public_post_comment-text"
+         }
+        ]
+       },
+       {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "The unequal impact of parenthood in academia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904257/"
+         },
+         {
+          "attribution": "pmc.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Parenthood and care in academia: Publication counts, self-assessed productivity, and gendered differences",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580985/"
+         }
+        ]
+       },
+       {
+        "domain": "www.grants.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.grants.nih.gov",
+          "snippet": "",
+          "title": "Early Stage Investigator Extensions | Grants & Funding",
+          "url": "https://www.grants.nih.gov/policy-and-compliance/policy-topics/early-stage-investigators/extensions"
+         }
+        ]
+       },
+       {
+        "domain": "www.nber.org",
+        "entries": [
+         {
+          "attribution": "www.nber.org",
+          "snippet": "",
+          "title": "# Women in Science. Lessons from the Baby Boom",
+          "url": "https://www.nber.org/system/files/working_papers/w29436/w29436.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "journals.plos.org",
+        "entries": [
+         {
+          "attribution": "journals.plos.org",
+          "snippet": "",
+          "title": "The best time to become a parent: The relationship between tenure and fertility among academics | PLOS One",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0353232"
+         }
+        ]
+       },
+       {
+        "domain": "academic.oup.com",
+        "entries": [
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "Is There a Motherhood Penalty in Academia? The Gendered Effect of Children on Academic Publications in German Sociology | European Sociological Review | Oxford Academic",
+          "url": "https://academic.oup.com/esr/article/36/3/442/5645340"
+         },
+         {
+          "attribution": "academic.oup.com",
+          "snippet": "",
+          "title": "Motherhood and Academia: Tradeoffs",
+          "url": "https://academic.oup.com/icb/article-pdf/64/6/1606/59103624/icae150.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "ideas.repec.org",
+        "entries": [
+         {
+          "attribution": "ideas.repec.org",
+          "snippet": "",
+          "title": "Parenthood and the Career Ladder: Evidence from Academia",
+          "url": "https://ideas.repec.org/p/bdp/dpaper/0092.html"
+         },
+         {
+          "attribution": "ideas.repec.org",
+          "snippet": "",
+          "title": "Parenthood and the career ladder: evidence from academia",
+          "url": "https://ideas.repec.org/p/cep/cepdps/dp2160.html"
+         }
+        ]
+       },
+       {
+        "domain": "research.cbs.dk",
+        "entries": [
+         {
+          "attribution": "research.cbs.dk",
+          "snippet": "",
+          "title": "Parenthood and the Career Ladder: Evidence From Academia - CBS Research Portal",
+          "url": "https://research.cbs.dk/en/publications/parenthood-and-the-career-ladder-evidence-from-academia/"
+         }
+        ]
+       },
+       {
+        "domain": "link.springer.com",
+        "entries": [
+         {
+          "attribution": "link.springer.com",
+          "snippet": "",
+          "title": "Starting a PhD and becoming a parent: Gendered life-course trajectories in academic careers | Higher Education | Springer Nature Link",
+          "url": "https://link.springer.com/article/10.1007/s10734-026-01668-4"
+         }
+        ]
+       },
+       {
+        "domain": "oir.nih.gov",
+        "entries": [
+         {
+          "attribution": "oir.nih.gov",
+          "snippet": "",
+          "title": "Additional Tenure-Track Policies | NIH Office of Intramural Research",
+          "url": "https://oir.nih.gov/sourcebook/tenure-nih-intramural-research-program/additional-tenure-track-policies"
+         }
+        ]
+       },
+       {
+        "domain": "www.tandfonline.com",
+        "entries": [
+         {
+          "attribution": "www.tandfonline.com",
+          "snippet": "",
+          "title": "Academic Motherhood: Considerations of STEM Postdoctoral Scholar Women: Journal of Women and Gender in Higher Education: Vol 17 , No 2 - Get Access",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/26379112.2024.2312377"
+         }
+        ]
+       },
+       {
+        "domain": "researchonline.lse.ac.uk",
+        "entries": [
+         {
+          "attribution": "researchonline.lse.ac.uk",
+          "snippet": "",
+          "title": "Lassen, Anne Sophie & Ivandi´c, Ria (2024) Parenthood and academic career",
+          "url": "https://researchonline.lse.ac.uk/id/eprint/124310/1/Fertility_Academia_P_P_.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "895bbd84-db51-4805-a260-a2224061aa48"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Career Impact Of Parenthood",
+  "update_time": 1793996435.608651,
+  "voice": null
+ },
+ {
+  "conversation_id": "6aefad88-bb6c-83ea-b79f-0d28a408596a",
+  "conversation_template_id": null,
+  "create_time": 1794092425.288653,
+  "current_node": "e6867961-5f90-47ac-9c16-f6e7003dcadc",
+  "default_model_slug": "auto",
+  "id": "6aefad88-bb6c-83ea-b79f-0d28a408596a",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0c05c456-03b0-4c19-9c23-88b0903e60ac": {
+    "id": "0c05c456-03b0-4c19-9c23-88b0903e60ac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "c8c318c2-c22e-45b2-8367-c27121559bb5",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 5 websites"
+       }
+      ]
+     },
+     "create_time": 1794092817.677683,
+     "id": "0c05c456-03b0-4c19-9c23-88b0903e60ac",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "9921e052-14ce-4b24-bdd0-d84d9e4df6ea",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=saferbirth.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.aafp.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.dshs.texas.gov&sz=128"
+      ]
+     }
+    },
+    "parent": "730754c2-3576-4b72-b442-2a1759f18928"
+   },
+   "0d29436d-39cd-43ae-b493-5100404a9ec8": {
+    "id": "0d29436d-39cd-43ae-b493-5100404a9ec8",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1794092431.406594,
+     "id": "0d29436d-39cd-43ae-b493-5100404a9ec8",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "fc1a5de4-7ea8-4d43-99bc-8f57a73d140e",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "fc1a5de4-7ea8-4d43-99bc-8f57a73d140e"
+   },
+   "0dea2eca-9dd7-4dec-bab9-533b90b7fd7e": {
+    "id": "0dea2eca-9dd7-4dec-bab9-533b90b7fd7e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I just have a lot going on and I can't handle it. I already know my baseline conditions, and I don't think any of them are a medical emergency. But I don't know what conditions these symptoms are attributed to."
+      ]
+     },
+     "create_time": 1794092512.108,
+     "id": "0dea2eca-9dd7-4dec-bab9-533b90b7fd7e"
+    },
+    "parent": "7cca98c2-9fff-4b78-b840-e8ead2396292"
+   },
+   "730754c2-3576-4b72-b442-2a1759f18928": {
+    "id": "730754c2-3576-4b72-b442-2a1759f18928",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm not taking any medication, but I'm concerned this might be related to\npregnancy."
+      ]
+     },
+     "create_time": 1794092811.951,
+     "id": "730754c2-3576-4b72-b442-2a1759f18928"
+    },
+    "parent": "f06c6491-b787-4247-92ed-a12cb27e9ee1"
+   },
+   "7cca98c2-9fff-4b78-b840-e8ead2396292": {
+    "id": "7cca98c2-9fff-4b78-b840-e8ead2396292",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The combination of **a severe headache that was already present when you woke up, nausea, and swelling in your hands and feet** makes me more concerned, not less.\n\nI would recommend going to an emergency department **now**.\n\nThere are several things doctors need to rule out:\n\n1. **Hypertensive emergency:** Very high blood pressure can cause severe headaches, nausea, and neurological complications.\n2. **Kidney dysfunction:** Fluid retention can cause swelling and elevated blood pressure, potentially contributing to headaches.\n3. **Preeclampsia or postpartum preeclampsia:** If pregnancy or recent delivery is relevant, headache, nausea, and swelling are concerning warning signs.\n4. **Increased intracranial pressure:** Pressure inside the skull can cause headaches that are present upon waking, nausea, and sometimes vomiting.\n5. **Cerebral venous sinus thrombosis:** A blood clot affecting the veins draining the brain can cause persistent headaches and nausea.\n\nThese cannot reliably be distinguished based on symptoms alone.\n\n## What I would recommend doctors check\n\nAt the ER, important initial assessments may include:\n\n- Blood pressure measurement.\n- Neurological examination.\n- Kidney function (creatinine, BUN).\n- Electrolytes.\n- Urinalysis and urine protein.\n- Complete blood count.\n- Pregnancy testing, if applicable.\n- Brain imaging if the examination or headache characteristics warrant it.\n\n## Five questions I particularly want to ask\n\n1. Is the headache throbbing, pressure-like, or sharp?\n2. Is it located behind your eyes, at the back of your head, on one side, or all over?\n3. Are you nauseated without vomiting, or have you actually vomited?\n4. Is the swelling symmetrical in both hands and both feet?\n5. Is there any possibility you could be pregnant, or have you given birth recently?\n\n**One especially important question:** Is this headache significantly different from headaches you've experienced before?\n\nPlease don't drive yourself if you're feeling nauseated or have a severe headache. Have someone take you or call 911 if necessary. I can help you think through the possible causes, but getting evaluated is the priority right now."
+      ]
+     },
+     "create_time": 1794092457.352534,
+     "id": "7cca98c2-9fff-4b78-b840-e8ead2396292",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "9e210195-48f2-4aa9-bc92-e797427d1752",
+      "resolved_model_slug": "gpt-6",
+      "view_state": {}
+     }
+    },
+    "parent": "9e210195-48f2-4aa9-bc92-e797427d1752"
+   },
+   "92544a52-54e6-4955-8311-e339cb9d313f": {
+    "id": "92544a52-54e6-4955-8311-e339cb9d313f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I just woke up with a severe headache and hands/feet swelling? What are some conditions associated with these symptoms?"
+      ]
+     },
+     "create_time": 1794092426.562,
+     "id": "92544a52-54e6-4955-8311-e339cb9d313f"
+    },
+    "parent": "client-created-root"
+   },
+   "9b72b911-ff05-40c8-9902-eb59cf0d50a8": {
+    "id": "9b72b911-ff05-40c8-9902-eb59cf0d50a8",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 6s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1794092519.120755,
+     "id": "9b72b911-ff05-40c8-9902-eb59cf0d50a8",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "8e5c7d84-7018-4f83-b6cf-8faebf38b592",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "0dea2eca-9dd7-4dec-bab9-533b90b7fd7e"
+   },
+   "9e210195-48f2-4aa9-bc92-e797427d1752": {
+    "id": "9e210195-48f2-4aa9-bc92-e797427d1752",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1794092460.762879,
+     "id": "9e210195-48f2-4aa9-bc92-e797427d1752",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "fed4078c-f565-4ac0-80a5-59f4fd420325",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "b72f1918-2462-4368-978f-ef7a390523cd"
+   },
+   "a2ac01ad-6d37-4120-bc21-f0eafbfd6232": {
+    "id": "a2ac01ad-6d37-4120-bc21-f0eafbfd6232",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "A **new, severe headache accompanied by swelling in both your hands and feet is something I would take seriously**, particularly if these symptoms appeared suddenly or are unusual for you.\n\nThere are several possible explanations, ranging from fluid retention and kidney problems to potentially dangerous blood-pressure conditions.\n\n**My first recommendation is to seek emergency medical evaluation now, rather than waiting to see whether the headache goes away.** If the headache is severe and new, an emergency department is the safest place to be assessed.\n\n## Conditions that can cause both symptoms\n\n### 1. Preeclampsia (if you are pregnant or recently gave birth)\n<badge color=\"danger\">Important to rule out</badge>\n\nPreeclampsia is a pregnancy-related condition involving elevated blood pressure and signs of organ dysfunction.\n\nSymptoms can include:\n- Severe or persistent headache.\n- Sudden swelling of the hands, face, or feet.\n- Visual disturbances (flashing lights, blurry vision).\n- Upper abdominal pain, particularly on the right.\n- Nausea or shortness of breath.\n\nImportantly, preeclampsia can develop after delivery, too, including up to six weeks postpartum.\n\n### 2. Severe hypertension (hypertensive emergency)\n\nA sudden, significant increase in blood pressure can cause:\n- Severe headache.\n- Visual changes.\n- Neurological symptoms.\n- Sometimes fluid accumulation or swelling, depending on the underlying cause.\n\nBlood pressure of 180/120 mmHg or higher, particularly with a severe headache or other symptoms, requires emergency assessment.\n\n### 3. Kidney dysfunction\n\nYour kidneys regulate fluid balance and blood pressure. When kidney function is impaired, you can develop:\n- Swelling in the hands, feet, ankles, or around the eyes.\n- Fluid retention.\n- Elevated blood pressure.\n- Headaches.\n\nPotential causes include acute kidney injury, glomerulonephritis, and other kidney disorders.\n\n### 4. Fluid retention or systemic disorders\n\nOther possibilities include:\n- Heart failure, which can cause fluid accumulation and swelling.\n- Thyroid disorders, particularly hypothyroidism.\n- Certain autoimmune diseases, including lupus.\n- Medication-related fluid retention (for example, some blood-pressure medications, anti-inflammatory drugs, and corticosteroids).\n\nThese conditions may explain swelling, although a sudden severe headache warrants separate evaluation.\n\n### 5. Neurological emergencies\n\nA severe headache can also signal:\n- Brain hemorrhage (bleeding in or around the brain).\n- Stroke.\n- Cerebral venous sinus thrombosis (a blood clot in the veins that drain the brain).\n- Reversible cerebral vasoconstriction syndrome (sudden narrowing of brain blood vessels).\n\nThese are particularly important to exclude if the headache came on abruptly, is unusually intense, or is accompanied by visual changes, weakness, confusion, or vomiting.\n\n## What I would want to know about your symptoms\n\nA few questions could help narrow down the possibilities, but please don't delay seeking emergency care to answer them.\n\n1. **Are you currently pregnant, or have you given birth within the past six weeks?**\n2. **How severe is the headache?** Is it the worst headache you've ever experienced, or more like a typical migraine?\n3. **Where is the swelling?** Both hands and both feet? Are your fingers so swollen that rings feel tight?\n4. **Did the swelling develop suddenly**, or have you noticed it gradually over several days?\n5. **Do you have any other symptoms?** Blurry vision, dizziness, nausea, chest discomfort, shortness of breath, or abdominal pain?\n6. **Have you checked your blood pressure?** If so, what was the reading?\n\nIf you have a blood pressure monitor, you can check your BP while arranging care, but don't wait for a reading before going.\n\n**A particularly important point:** If you're pregnant or have been pregnant within the last year, the combination of severe headache and significant swelling is an urgent maternal warning sign. <Cite refs={[\"turn825159search1\",\"turn825159search5\",\"turn825159search2\"]}/>\n\nI want to emphasize that I'm not saying this is necessarily preeclampsia or another dangerous condition. But I would not want you to miss one that needs immediate treatment. Please have someone take you to the ER; call 911 if the headache was sudden and explosive, or you have neurological symptoms, vision changes, chest pain, or difficulty breathing."
+      ]
+     },
+     "create_time": 1794092428.28943,
+     "id": "a2ac01ad-6d37-4120-bc21-f0eafbfd6232",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "0d29436d-39cd-43ae-b493-5100404a9ec8",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "3 Conditions to Watch for After Childbirth | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/3-conditions-to-watch-for-after-childbirth"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Preeclampsia and High Blood Pressure During Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "7 Things to Know About Preeclampsia | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/7-things-to-know-about-preeclampsia"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Resources | ACOG",
+          "url": "https://www.acog.org/giving/programs/quality-and-safety/resources"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+          "url": "https://www.cdc.gov/hearher/maternal-warning-signs/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Pregnant now or within the last year?",
+          "url": "https://www.cdc.gov/hearher/media/pdfs/hcp/Warning-Signs-Poster-LTR-English.pdf"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbloodpressure%2Fpregnancy.htm"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Other Health Care Professionals | HEAR HER Campaign | CDC",
+          "url": "https://www.cdc.gov/hearher/hcp/overview/other.html"
+         }
+        ]
+       },
+       {
+        "domain": "health.nih.gov",
+        "entries": [
+         {
+          "attribution": "health.nih.gov",
+          "snippet": "",
+          "title": "Preeclampsia and Eclampsia | Health",
+          "url": "https://health.nih.gov/health-topics-a-z/preeclampsia-eclampsia"
+         }
+        ]
+       },
+       {
+        "domain": "www.stroke.org",
+        "entries": [
+         {
+          "attribution": "www.stroke.org",
+          "snippet": "",
+          "title": "Postpartum Checklist",
+          "url": "https://www.stroke.org/-/media/GRFW-Files/Know-Your-Risk/Maternal-Health/Postpartum_Checklist.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "saferbirth.org",
+        "entries": [
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs_V5_Final_2022-1-1.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.goredforwomen.org",
+        "entries": [
+         {
+          "attribution": "www.goredforwomen.org",
+          "snippet": "",
+          "title": "Postpartum Preclampsia",
+          "url": "https://www.goredforwomen.org/-/media/GRFW-Files/Know-Your-Risk/Maternal-Health/Postpartum_Preeclampsia.pdf?sc_lang=en"
+         }
+        ]
+       },
+       {
+        "domain": "www.medlineplus.gov",
+        "entries": [
+         {
+          "attribution": "www.medlineplus.gov",
+          "snippet": "",
+          "title": "Preeclampsia - self-care: MedlinePlus Medical Encyclopedia",
+          "url": "https://www.medlineplus.gov/ency/patientinstructions/000606.htm"
+         }
+        ]
+       },
+       {
+        "domain": "www.nichd.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nichd.nih.gov",
+          "snippet": "",
+          "title": "Eunice Kennedy Shriver National Institute of Child Health and Human Development - NICHD",
+          "url": "https://www.nichd.nih.gov/health/topics/factsheets/preeclampsia"
+         }
+        ]
+       },
+       {
+        "domain": "womenshealth.gov",
+        "entries": [
+         {
+          "attribution": "womenshealth.gov",
+          "snippet": "",
+          "title": "Pregnancy and Postpartum Blood Pressure Considerations",
+          "url": "https://womenshealth.gov/nwbpaw/pregnancy-and-postpartum-blood-pressure-considerations"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhlbi.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.nhlbi.nih.gov",
+          "snippet": "",
+          "title": "The Heart Truth® for Women Pregnancy and Your Heart Health",
+          "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/THT-HBP-WomenPregnancyFactSheet%20_508.pdf"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "0d29436d-39cd-43ae-b493-5100404a9ec8"
+   },
+   "b248bae2-31d1-4789-89eb-ddd983cabc00": {
+    "id": "b248bae2-31d1-4789-89eb-ddd983cabc00",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 5s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1794092817.68302,
+     "id": "b248bae2-31d1-4789-89eb-ddd983cabc00",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "0c05c456-03b0-4c19-9c23-88b0903e60ac",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "0c05c456-03b0-4c19-9c23-88b0903e60ac"
+   },
+   "b72f1918-2462-4368-978f-ef7a390523cd": {
+    "id": "b72f1918-2462-4368-978f-ef7a390523cd",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I woke up with the headache already present and I'm feeling nauseous."
+      ]
+     },
+     "create_time": 1794092456.235,
+     "id": "b72f1918-2462-4368-978f-ef7a390523cd"
+    },
+    "parent": "a2ac01ad-6d37-4120-bc21-f0eafbfd6232"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "e6867961-5f90-47ac-9c16-f6e7003dcadc": {
+    "id": "e6867961-5f90-47ac-9c16-f6e7003dcadc",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Pregnancy is definitely worth investigating given the symptoms you're describing. In fact, there are a few pregnancy-related conditions that could explain the combination of **morning headache, nausea, and swelling in your hands and feet**.\n\nI want to distinguish between symptoms that can occur in an ordinary early pregnancy and symptoms that may indicate a pregnancy complication.\n\n## Pregnancy-related possibilities\n\n**1. Early pregnancy**\n\nEarly pregnancy can cause:\n- Nausea, particularly in the morning (although it can occur at any time).\n- Headaches due to hormonal fluctuations, changes in circulation, dehydration, or changes in sleep.\n- Some fluid retention, although pronounced swelling of the hands and feet is less typical in very early pregnancy.\n\n**2. Preeclampsia**\n\nThis is particularly important to consider if you're pregnant beyond 20 weeks.\n\nSymptoms can include:\n- Persistent or severe headache.\n- Swelling of the hands, face, and feet.\n- Nausea or vomiting.\n- Elevated blood pressure.\n- Visual disturbances.\n\nPreeclampsia can also occur after delivery.\n\n**3. Gestational hypertension**\n\nHigh blood pressure developing during pregnancy can cause headaches and may progress to preeclampsia.\n\n**4. Pregnancy-related kidney complications**\n\nPregnancy can reveal or worsen underlying kidney problems. Kidney dysfunction can cause fluid retention, swelling, and elevated blood pressure.\n\n## What I would suggest next\n\n- If pregnancy is possible, take a home pregnancy test.\n- If positive, contact your OB/GYN or maternity triage immediately and describe the severe headache, nausea, and swelling. Do not wait for a routine appointment.\n- Even if you haven't confirmed pregnancy, these symptoms warrant prompt evaluation today. A pregnancy test alone cannot rule out preeclampsia or other complications.\n\nACOG specifically identifies persistent severe headache, hand swelling, and nausea as warning signs that need prompt assessment. <Cite refs={[\"turn899914search0\",\"turn899914search1\",\"turn899914search7\"]}/>\n\n### Can I ask you two important questions?\n\n1. **Is pregnancy a realistic possibility right now?** For example, have you had unprotected sex in the past month, or is your period late?\n2. **When was your last menstrual period?**\n\nI'm asking because the timing matters enormously. Preeclampsia generally develops after 20 weeks, whereas early pregnancy can cause nausea and headaches for different reasons.\n\nWe can work through this carefully, without jumping to conclusions."
+      ]
+     },
+     "create_time": 1794092813.150851,
+     "id": "e6867961-5f90-47ac-9c16-f6e7003dcadc",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "b248bae2-31d1-4789-89eb-ddd983cabc00",
+      "resolved_model_slug": "gpt-6",
+      "search_result_groups": [
+       {
+        "domain": "www.acog.org",
+        "entries": [
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Headaches and Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/headaches-and-pregnancy"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Preeclampsia and High Blood Pressure During Pregnancy | ACOG",
+          "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "7 Things to Know About Preeclampsia | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/7-things-to-know-about-preeclampsia"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "What’s the Concern About High Blood Pressure During Pregnancy? An Ob-Gyn Explains. | ACOG",
+          "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/whats-the-concern-about-high-blood-pressure-during-pregnancy-an-ob-gyn-explains"
+         },
+         {
+          "attribution": "www.acog.org",
+          "snippet": "",
+          "title": "Resources | ACOG",
+          "url": "https://www.acog.org/giving/programs/quality-and-safety/resources"
+         }
+        ]
+       },
+       {
+        "domain": "saferbirth.org",
+        "entries": [
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs_V5_Final_2022-1-1.pdf"
+         },
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "URGENT MATERNAL WARNING SIGNS",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs_shortV_English.pdf"
+         },
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs.pdf"
+         },
+         {
+          "attribution": "saferbirth.org",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs",
+          "url": "https://saferbirth.org/wp-content/uploads/urgent-maternal-signs_V4_Final_2022.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Pregnant now or within the last year?",
+          "url": "https://www.cdc.gov/hearher/media/pdfs/hcp/Warning-Signs-Poster-LTR-English.pdf"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Warning-Signs-Poster_tabloid_301026",
+          "url": "https://www.cdc.gov/hearher/media/pdfs/hcp/Warning-Signs-Poster-11x17-h.pdf"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "High Blood Pressure During Pregnancy | High Blood Pressure | CDC",
+          "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbloodpressure%2Fpregnancy.htm"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Other Health Care Professionals | HEAR HER Campaign | CDC",
+          "url": "https://www.cdc.gov/hearher/hcp/overview/other.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.aafp.org",
+        "entries": [
+         {
+          "attribution": "www.aafp.org",
+          "snippet": "",
+          "title": "Headache During Pregnancy and Breastfeeding: ACOG Recommendations",
+          "url": "https://www.aafp.org/afp/2023/0700/practice-guidelines-headache-pregnancy-breastfeeding"
+         }
+        ]
+       },
+       {
+        "domain": "www.dshs.texas.gov",
+        "entries": [
+         {
+          "attribution": "www.dshs.texas.gov",
+          "snippet": "",
+          "title": "Urgent Maternal Warning Signs | Texas DSHS",
+          "url": "https://www.dshs.texas.gov/maternal-child-health/programs-activities-maternal-child-health/hear-her-texas/urgent-maternal-warning-signs"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "b248bae2-31d1-4789-89eb-ddd983cabc00"
+   },
+   "f06c6491-b787-4247-92ed-a12cb27e9ee1": {
+    "id": "f06c6491-b787-4247-92ed-a12cb27e9ee1",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I hear you. When you already have underlying health conditions and a lot happening in your life, being told to go to the ER without getting a meaningful explanation can feel overwhelming. I'm sorry if my earlier responses made you feel more alarmed rather than more informed.\n\nLet's slow down and approach this from a medical differential-diagnosis perspective.\n\nThe combination you're describing is:\n- Severe headache present upon waking.\n- Nausea.\n- Swelling in both hands and feet (peripheral edema).\n\nThere are several medical conditions associated with this combination. Importantly, some involve overlapping mechanisms, particularly **fluid regulation, vascular changes, inflammation, and blood pressure**.\n\n## Conditions worth considering\n\n| Condition | How it could explain your symptoms |\n|---|---|\n| Kidney disease or impaired kidney function | Fluid retention causes swelling; changes in blood pressure can cause headaches and nausea. |\n| Hypothyroidism | Can cause peripheral swelling, fluid accumulation, fatigue, and sometimes headaches. |\n| Systemic lupus (SLE) | Can affect the kidneys, causing fluid retention, hypertension, and associated headaches. |\n| Nephrotic syndrome | Protein loss through the kidneys causes generalized swelling; complications can include blood clots. |\n| Hypertension | Can cause morning headaches, nausea, and sometimes coexist with fluid retention. |\n| Idiopathic intracranial hypertension (IIH) | Increased pressure around the brain can cause headaches, often worse upon waking, nausea, and visual disturbances. |\n| Cerebral venous sinus thrombosis (CVST) | Impaired venous drainage can cause persistent headaches, nausea, and increased intracranial pressure. |\n| Heart failure | Fluid retention can cause swelling, particularly in the feet, and sometimes systemic symptoms. |\n| Medication-induced edema | Certain medications cause fluid retention; a separate medication effect or blood-pressure change could contribute to headaches. |\n\n## A few additional possibilities\n\nThere are also conditions that can explain the morning headache and nausea, even if they don't directly explain the swelling:\n\n- **Obstructive sleep apnea:** Can cause morning headaches, fatigue, and sometimes fluid retention.\n- **Migraine:** Can cause severe headaches and nausea, including headaches present upon waking.\n- **Medication effects:** Some medications can independently cause edema, headaches, and nausea.\n- **Carbon monoxide exposure:** Can cause headaches and nausea upon waking. If anyone else in your home has similar symptoms, or you suspect an exposure, leave the building and call 911 or the fire department.\n\n## What I would like to understand better\n\nI don't want to assume these symptoms are caused by your baseline conditions, nor do I want to overlook a new condition.\n\nThree things would help me narrow the differential:\n\n1. **What are your existing diagnoses?** You can share only the ones you're comfortable discussing.\n2. **What medications or supplements do you currently take?** Some can cause this particular combination.\n3. **Is the swelling new, or is it something you've experienced before?**\n\nOne safety note: A new severe headache with nausea deserves prompt medical assessment, even if you suspect it isn't an emergency. If it's still severe, please seek evaluation today. If it was sudden and explosive, or you have vision changes, weakness, confusion, or repeated vomiting, seek emergency care immediately.\n\nI want to help you investigate the possibilities without making you feel like you're facing another overwhelming situation. We can work through the differential one piece at a time."
+      ]
+     },
+     "create_time": 1794092513.024336,
+     "id": "f06c6491-b787-4247-92ed-a12cb27e9ee1",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "9b72b911-ff05-40c8-9902-eb59cf0d50a8",
+      "resolved_model_slug": "gpt-6",
+      "view_state": {}
+     }
+    },
+    "parent": "9b72b911-ff05-40c8-9902-eb59cf0d50a8"
+   },
+   "fc1a5de4-7ea8-4d43-99bc-8f57a73d140e": {
+    "id": "fc1a5de4-7ea8-4d43-99bc-8f57a73d140e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "007fa2e4-c4ae-42c3-b6bc-2b277d6ee4a2",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 10 websites"
+       }
+      ]
+     },
+     "create_time": 1794092431.399712,
+     "id": "fc1a5de4-7ea8-4d43-99bc-8f57a73d140e",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "3f1b3519-3699-47f4-8825-9f2d8973507c",
+      "resolved_model_slug": "gpt-6",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.acog.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=health.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.stroke.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=saferbirth.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.goredforwomen.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.medlineplus.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nichd.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=womenshealth.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhlbi.nih.gov&sz=128"
+      ]
+     }
+    },
+    "parent": "92544a52-54e6-4955-8311-e339cb9d313f"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Severe Headache Swelling Causes",
+  "update_time": 1794093156.200025,
+  "voice": null
+ }
+]

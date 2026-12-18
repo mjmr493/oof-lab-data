@@ -1,0 +1,10 @@
+{
+ "memory_files": [
+  {
+   "path": "/profile.md",
+   "content": "---\nname: profile\ndescription: Who the user is: college student, basics about their situation.\nsources: [chat]\naliases: []\n---\n\n- [stated] college student (talked about midterms and the fall semester) [s:9485be580c35bea1]\n",
+   "updated_at": "2026-11-04T18:41:54.270578+00:00"
+  }
+ ],
+ "account_uuid": "T2-Isabella-Claude-account"
+}

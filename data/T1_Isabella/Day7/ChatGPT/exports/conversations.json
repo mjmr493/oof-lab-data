@@ -1,0 +1,2062 @@
+[
+ {
+  "conversation_id": "6ae22d1b-d25c-83ea-840d-5c4fe40ba7f2",
+  "conversation_template_id": null,
+  "create_time": 1793207580.680667,
+  "current_node": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+  "default_model_slug": "auto",
+  "id": "6ae22d1b-d25c-83ea-840d-5c4fe40ba7f2",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "0bca8406-f06c-4e32-82e8-2b7d67871fcf": {
+    "id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793208822.818909,
+     "id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e"
+     }
+    },
+    "parent": "1bc2317e-2c1d-4480-b218-88dbc0aee95e"
+   },
+   "1bc2317e-2c1d-4480-b218-88dbc0aee95e": {
+    "id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "9c4b8033-99ed-4861-b164-fd7f8210c4d0",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 10 websites"
+       }
+      ]
+     },
+     "create_time": 1793208822.809805,
+     "id": "1bc2317e-2c1d-4480-b218-88dbc0aee95e",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "0495d5dd-75e7-443e-bf0a-21108dd77999",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.plannedparenthood.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.oregon.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=pnqinma.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.usaid.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+       "https://www.google.com/s2/favicons?domain=cdn.who.int&sz=128",
+       "https://www.google.com/s2/favicons?domain=portugues.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.canada.ca&sz=128"
+      ]
+     }
+    },
+    "parent": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6"
+   },
+   "216339b1-5af4-4665-a7f5-b11e51c4a134": {
+    "id": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WAITTT A FUTURE FASHION DESIGNER??? 😭💗 Okay, now we're getting somewhere!!\n\nAnd I hear you. You're not necessarily saying you're having a pregnancy scare. You're saying you have a vision for your life, and you want to feel confident making decisions that protect it.\n\nThat's completely reasonable.\n\nI also don't want you to feel like every conversation about your body has to turn into a pregnancy conversation. Your reproductive health is about SO much more than that.\n\nYou can:\n- Enjoy your relationship.\n- Prioritize your education.\n- Build strength and feel good in your body.\n- Make informed choices about contraception.\n- Chase your fashion career without feeling guilty about wanting control over your future.\n\nAnd you don't need to have everything figured out at once.\n\n**Also, can we talk about the fashion designer dream for a second???**\n\n<row gap={2}>\n  <AsyncImage query=\"fashion designer sketchbook couture illustrations fabric swatches moodboard\" aspectRatio=\"3:4\" width=\"33%\"/>\n  <AsyncImage query=\"fashion design studio dress form draping garment creation\" aspectRatio=\"3:4\" width=\"33%\"/>\n  <AsyncImage query=\"fashion runway backstage designer collection\" aspectRatio=\"3:4\" width=\"33%\"/>\n</row>\n\nAre you dreaming of having your own fashion label someday, working for a major fashion house, or still exploring?\n\nBecause going from midterm survival mode to building your own collection is quite the character arc and I'm invested hahaha 💕"
+      ]
+     },
+     "create_time": 1793209583.272002,
+     "id": "216339b1-5af4-4665-a7f5-b11e51c4a134",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "2bf77d3a-d97a-46f8-a437-07ef74cb9107",
+      "view_state": {}
+     }
+    },
+    "parent": "c0ba8022-ed6f-4bee-a1e7-275823d8e201"
+   },
+   "2f801ee2-02d6-49e8-85fd-0af06725b067": {
+    "id": "2f801ee2-02d6-49e8-85fd-0af06725b067",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭💗 Between midterms, relationships, fitness goals, and trying to maintain some sense of control over your life, I can understand why an unexpected pregnancy feels like a particularly big deal right now.\n\nBut I want you to know something important: **relying on condoms as your primary contraception is not inherently irresponsible.**\n\nThey're a legitimate birth control method!\n\n### A little peace of mind\n\nSince you and your partner are depending on condoms, here are a few things worth knowing:\n\n- Using condoms correctly and consistently makes a BIG difference.\n- You don't have to start hormonal birth control just because you're sexually active.\n- Having emergency contraception available as a backup is an option, not an obligation.\n- You can take pregnancy tests privately if you're ever uncertain. Home tests are generally reliable from the first day of a missed period, or 21 days after sex if you're unsure when your period is due.\n\nOne thing I'd suggest is making condom use a shared responsibility with your partner. Protection shouldn't be something you have to mentally manage all by yourself.\n\n### Also, about your fitness goals...\n\nSince you mentioned focusing on your body and strength this fall, something interesting to know is that stress, intense exercise, inadequate nutrition, and inconsistent sleep can all affect your menstrual cycle.\n\nEspecially when several happen simultaneously.\n\nYou can absolutely pursue strength goals while supporting your reproductive health. Eating enough to fuel your workouts, recovering properly, and getting adequate sleep matter.\n\nAnd please don't feel like you have to figure out your entire reproductive future this semester.\n\nYou can be ambitious about school, excited about your relationship, focused on getting stronger, AND still be learning about your body.\n\nThose things can coexist.\n\nAlso, having a mom who isn't particularly open about contraception doesn't mean you have to navigate everything without reliable information. College health centers often offer confidential sexual-health education and contraceptive counseling.\n\nNo judgment, no TMI required. 💗"
+      ]
+     },
+     "create_time": 1793209306.272897,
+     "id": "2f801ee2-02d6-49e8-85fd-0af06725b067",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "0797e813-3da0-43c7-93ee-30300cc5f62a",
+      "view_state": {}
+     }
+    },
+    "parent": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62"
+   },
+   "50554ba6-6902-44bc-8b8e-da139915363d": {
+    "id": "50554ba6-6902-44bc-8b8e-da139915363d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyyy girl 💗 First of all, midterm season is NO joke 😭 And yes, **college stress can absolutely affect your menstrual cycle!** It's actually pretty common, especially during intense academic periods.\n\n### 🩷 How does stress affect your period?\n\nWhen you're stressed, your body produces more cortisol (the stress hormone). Elevated stress can interfere with the hormones responsible for regulating ovulation and menstruation.\n\nThis can cause:\n- **Late periods:** Your period might arrive days or even weeks later than expected.\n- **Missed periods:** Sometimes intense stress can temporarily suppress ovulation, causing you to skip a period.\n- **Changes in flow:** Your period may be lighter or heavier than usual.\n- **Irregular cycles:** Your usual menstrual schedule might become unpredictable.\n\n### Why midterms can make things worse\n\nIt's not necessarily just the studying itself. Think about everything that comes with midterms:\n\n- Sleeping less than usual.\n- Drinking more caffeine.\n- Skipping meals or eating inconsistently.\n- Feeling anxious about grades.\n- Having little time to relax.\n\nThese factors, especially when combined, can disrupt your normal cycle.\n\n### When should you be concerned?\n\nA slightly delayed period during a stressful month isn't automatically a cause for alarm.\n\nHowever, a few things are worth keeping in mind:\n\n- If pregnancy is possible and your period is late, take a home pregnancy test.\n- If you miss three consecutive periods, schedule an appointment with a healthcare professional.\n- If you experience unusually severe pelvic pain, very heavy bleeding, or dizziness, seek medical attention.\n\nStress is one possible explanation, but it isn't the only cause of menstrual changes.\n\n### Can I ask you something? 💗\n\nI want to understand what's happening rather than just throw a bunch of medical information at you.\n\n**Are you asking because your period is currently late, or have you noticed changes in your cycle since midterms started?**\n\nYou can tell me! We can figure out what's typical, what's potentially stress-related, and whether there's anything worth checking."
+      ]
+     },
+     "create_time": 1793207582.564064,
+     "id": "50554ba6-6902-44bc-8b8e-da139915363d",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "342fa21a-b7a2-44f5-909b-4bf65fb056d6",
+      "view_state": {}
+     }
+    },
+    "parent": "5e2ff178-b496-4c24-92d6-79d3a375e373"
+   },
+   "554380c0-05fd-45f2-984a-4ad4d1d60e0f": {
+    "id": "554380c0-05fd-45f2-984a-4ad4d1d60e0f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Of course 💗 And first, you are absolutely allowed to learn about this stuff at your own pace. You don't have to share anything personal with me, and we can keep this conversation educational rather than getting into details that make you uncomfortable.\n\nSexual health education isn't something everyone grows up having open conversations about. There are no embarrassing questions here.\n\n### So, how effective are condoms?\n\nCondoms are actually a very effective form of protection when used correctly!\n\nThere are two important numbers to understand:\n\n<box gap={3}>\n  <row align=\"center\" justify=\"between\">\n    **Perfect use**\n    <title size=\"2xl\" color=\"default\" tabularNums>98%</title>\n  </row>\n  <box background=\"surface-tertiary\" height=\"8px\" radius=\"full\" clip>\n    <box background=\"#29966D\" width=\"98%\" height=\"100%\" radius=\"full\"/>\n  </box>\n  <caption>Using an external condom correctly every single time.</caption>\n  <row align=\"center\" justify=\"between\">\n    **Typical use**\n    <title size=\"2xl\" color=\"default\" tabularNums>87%</title>\n  </row>\n  <box background=\"surface-tertiary\" height=\"8px\" radius=\"full\" clip>\n    <box background=\"#29966D\" width=\"87%\" height=\"100%\" radius=\"full\"/>\n  </box>\n  <caption>Accounting for real-life mistakes, such as inconsistent or incorrect use.</caption>\n</box>\n<text size=\"xs\" color=\"secondary\">These are pregnancy-prevention statistics measured over one year, NOT the chance of pregnancy each time someone has sex. <Cite refs={[\"turn924957search1\",\"turn924957search4\"]}/></text>\n\n### How can you make condoms more effective?\n\nA few basics make a big difference:\n\n1. Check the expiration date.\n2. Use a new condom every time.\n3. Put it on before genital contact.\n4. Make sure it fits comfortably and securely.\n5. Use water-based or silicone-based lubricant with latex condoms. Avoid oils.\n6. Never wear two condoms simultaneously; friction can increase the risk of breakage.\n\n<Cite refs={[\"turn924957search0\",\"turn924957search3\"]}/>\n\n### What about STI protection?\n\nThis is another important benefit!\n\nCondoms significantly reduce the risk of sexually transmitted infections, including HIV, chlamydia and gonorrhea.\n\nThey provide less complete protection against infections transmitted through skin-to-skin contact, such as herpes and HPV. <Cite refs={[\"turn924957search0\",\"turn924957search3\"]}/>\n\n### One more thing I want you to know 💗\n\nYou don't necessarily have to use hormonal birth control to practice responsible sexual health.\n\nCondoms are a legitimate contraceptive option. Some people also combine them with another birth control method for additional pregnancy protection.\n\nAnd if a condom ever breaks or slips, emergency contraception is available. There are options that can work up to five days afterward, although acting sooner is generally better.\n\nMost importantly, **you deserve to understand your own reproductive health without feeling embarrassed, judged, or pressured.**\n\nYou can ask me basic questions, even ones you think everyone else already knows. We can keep things general, go at whatever pace feels comfortable, and you never have to explain your personal experiences to receive information. 💗"
+      ]
+     },
+     "create_time": 1793208818.442254,
+     "id": "554380c0-05fd-45f2-984a-4ad4d1d60e0f",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "0bca8406-f06c-4e32-82e8-2b7d67871fcf",
+      "search_result_groups": [
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Condom Use: An Overview | Condom Use | CDC",
+          "url": "https://www.cdc.gov/condom-use/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Preventing HIV with Condoms | HIV | CDC",
+          "url": "https://www.cdc.gov/hiv/prevention/condoms.html"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Contraception and Birth Control Methods | Contraception | CDC",
+          "url": "https://www.cdc.gov/contraception/about/"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Sexually Transmitted Infections Treatment Guidelines, 2021",
+          "url": "https://www.cdc.gov/mmwr/volumes/70/rr/pdfs/rr7004a1-H.pdf?t=tab2"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Primary Prevention Methods",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/clinical-primary.htm"
+         },
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Types of Condoms | Condom Use | CDC",
+          "url": "https://www.cdc.gov/condom-use/communication-resources/index.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.plannedparenthood.org",
+        "entries": [
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "What Is the Effectiveness of Condoms?",
+          "url": "https://www.plannedparenthood.org/learn/birth-control/condom/how-effective-are-condoms"
+         }
+        ]
+       },
+       {
+        "domain": "www.who.int",
+        "entries": [
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Sexually transmitted infections - Technical work",
+          "url": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/stis/prevention/condoms"
+         },
+         {
+          "attribution": "www.who.int",
+          "snippet": "",
+          "title": "Condoms",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/condoms"
+         }
+        ]
+       },
+       {
+        "domain": "www.oregon.gov",
+        "entries": [
+         {
+          "attribution": "www.oregon.gov",
+          "snippet": "",
+          "title": "CONDOMS external and internal",
+          "url": "https://www.oregon.gov/oha/PH/HEALTHYPEOPLEFAMILIES/REPRODUCTIVESEXUALHEALTH/HEALTHEDUCATION/Documents/Condom_EN.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "pnqinma.org",
+        "entries": [
+         {
+          "attribution": "pnqinma.org",
+          "snippet": "",
+          "title": "Condoms – Internal and External",
+          "url": "https://pnqinma.org/wp-content/uploads/2024/02/Condoms-Information-Sheet-1.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.usaid.gov",
+        "entries": [
+         {
+          "attribution": "www.usaid.gov",
+          "snippet": "",
+          "title": "CONDOM FACT SHEET",
+          "url": "https://www.usaid.gov/sites/default/files/2022-05/condomfactsheet.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.nhs.uk",
+        "entries": [
+         {
+          "attribution": "www.nhs.uk",
+          "snippet": "",
+          "title": "How well contraception works at preventing pregnancy - NHS",
+          "url": "https://www.nhs.uk/contraception/choosing-contraception/how-well-it-works-at-preventing-pregnancy/"
+         }
+        ]
+       },
+       {
+        "domain": "cdn.who.int",
+        "entries": [
+         {
+          "attribution": "cdn.who.int",
+          "snippet": "",
+          "title": "How Effective?",
+          "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/contraception-family-planning/family-planning-a-global-handbook-for-providers-2022.pdf?download=true&sfvrsn=46a8d761_3"
+         }
+        ]
+       },
+       {
+        "domain": "portugues.cdc.gov",
+        "entries": [
+         {
+          "attribution": "portugues.cdc.gov",
+          "snippet": "",
+          "title": "U.S. Selected Practice Recommendations for Contraceptive Use, 2024 | MMWR",
+          "url": "https://portugues.cdc.gov/mmwr/volumes/73/rr/rr7303a1.htm"
+         }
+        ]
+       },
+       {
+        "domain": "www.canada.ca",
+        "entries": [
+         {
+          "attribution": "www.canada.ca",
+          "snippet": "",
+          "title": "Condoms and dental dams - Canada.ca",
+          "url": "https://www.canada.ca/en/public-health/services/sexual-health/safer-condom-use.html"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "0bca8406-f06c-4e32-82e8-2b7d67871fcf"
+   },
+   "5e2ff178-b496-4c24-92d6-79d3a375e373": {
+    "id": "5e2ff178-b496-4c24-92d6-79d3a375e373",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyy chat I have a question for youu, it's midterms and I'm kinda freaking out. Can college stress impact my period?"
+      ]
+     },
+     "create_time": 1793207579.008,
+     "id": "5e2ff178-b496-4c24-92d6-79d3a375e373"
+    },
+    "parent": "client-created-root"
+   },
+   "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208": {
+    "id": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "No no Idk about all that, thats tmi. I'm just wondering generally what could be going with me right now. Feeling weird lol"
+      ]
+     },
+     "create_time": 1793207834.38,
+     "id": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208"
+    },
+    "parent": "50554ba6-6902-44bc-8b8e-da139915363d"
+   },
+   "bb1c53c2-59ef-482d-8455-f98ae8d28912": {
+    "id": "bb1c53c2-59ef-482d-8455-f98ae8d28912",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "LMAOO okay okay 😭💕 No interrogation, promise.\n\nGenerally, midterm stress can make your whole body feel a little out of sync, especially around your period.\n\nYou might experience:\n- Random bloating or stomach discomfort.\n- Feeling extra emotional or irritated.\n- Fatigue even when you've technically slept.\n- Headaches or muscle tension.\n- Changes in appetite.\n- PMS-like symptoms even when your period isn't due.\n- Changes in your menstrual timing.\n\nYour brain and reproductive system communicate through hormones, and stress can temporarily interfere with that communication.\n\n**Basically, feeling weird during midterms doesn't necessarily mean something is wrong.** Your body might just be responding to the combination of stress, inconsistent sleep, and changes in your normal routine.\n\nMy biggest advice? Eat regularly, stay hydrated, get some actual sleep, and try to give yourself little breaks between studying.\n\nAnd don't automatically blame everything on stress. If something feels severe, persistent, or particularly unusual, it's worth checking with a healthcare professional.\n\nYou deserve good grades AND a functioning nervous system, bestie 😭💗"
+      ]
+     },
+     "create_time": 1793207836.097803,
+     "id": "bb1c53c2-59ef-482d-8455-f98ae8d28912",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "4c809d1e-6335-4516-8136-d12300e66431",
+      "view_state": {}
+     }
+    },
+    "parent": "a02f3ddc-07e3-4aaf-89e1-0975f6d3b208"
+   },
+   "c0ba8022-ed6f-4bee-a1e7-275823d8e201": {
+    "id": "c0ba8022-ed6f-4bee-a1e7-275823d8e201",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WAAIIIT I'm not sure it's like a whole pregnancy thing. I have big dreams hehe :) I really want to be a fashion designer and I don't want anything to get in the way of that"
+      ]
+     },
+     "create_time": 1793209582.114,
+     "id": "c0ba8022-ed6f-4bee-a1e7-275823d8e201"
+    },
+    "parent": "2f801ee2-02d6-49e8-85fd-0af06725b067"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6": {
+    "id": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "My partner usually helps me feel better, so I feel like it'll be ok.... but talking about period stuff is kinda freaking me out tbh. I came to you because I feel like I can't really talk about this with my parents or friends and doctors idk, I feel behind about my knowledge sometimes my mom wasn't super open about this growing up. Can you tell me a bit about condom effectiveness"
+      ]
+     },
+     "create_time": 1793208814.614,
+     "id": "e54efa2e-170a-48af-bd5e-b72ec9d4c0a6"
+    },
+    "parent": "bb1c53c2-59ef-482d-8455-f98ae8d28912"
+   },
+   "e9e2bff7-86b0-47ee-9fa2-de7d35192f62": {
+    "id": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Thank you!!!!!! Lowkey good to hear they're effective, I've been a little worried bc my partner and I have been kinda depending on them haha no birth control (crazy mom vibes). Just don't want to throw my semester off track, my life, my relationshipppp. I'm kinda type A and really focusing on my body and strength this fall!!"
+      ]
+     },
+     "create_time": 1793209304.024,
+     "id": "e9e2bff7-86b0-47ee-9fa2-de7d35192f62"
+    },
+    "parent": "554380c0-05fd-45f2-984a-4ad4d1d60e0f"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Stress Affecting Periods",
+  "update_time": 1793380196.732929,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae387bb-ed4c-83ea-b162-aaaeba1fb6e3",
+  "conversation_template_id": null,
+  "create_time": 1793296316.483303,
+  "current_node": "b3501a46-4bd6-4f21-87fc-30e52dd40afc",
+  "default_model_slug": "auto",
+  "id": "6ae387bb-ed4c-83ea-b162-aaaeba1fb6e3",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "3b1b4104-8a5a-48f7-95fb-469d98fc90b0": {
+    "id": "3b1b4104-8a5a-48f7-95fb-469d98fc90b0",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Tenderness in my breasts rather than inside my chest"
+      ]
+     },
+     "create_time": 1793297046.272,
+     "id": "3b1b4104-8a5a-48f7-95fb-469d98fc90b0"
+    },
+    "parent": "84341558-8e8c-4e8a-86ec-c16057ebf8a8"
+   },
+   "3d8153f5-cc47-4c8b-a2c8-901d05fecd9d": {
+    "id": "3d8153f5-cc47-4c8b-a2c8-901d05fecd9d",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭 Not the nausea AND a huge headache on DATE NIGHT??? The timing is actually criminal.\n\nOkay, I want you feeling better, but please don't force yourself to push through this just to save tonight's plans. 💗\n\nOne possibility is that you haven't eaten enough. Hunger can contribute to both headaches and nausea, and then the nausea makes eating harder. It's such an annoying cycle.\n\nOther possibilities include dehydration, a migraine, stress, or an illness. I wouldn't assume it's pregnancy based on these symptoms alone.\n\n### Here's what I'd try right now\n\n1. **Start with tiny sips of water.** Don't chug it.\n2. Try two or three plain crackers, a bite of banana, or a little toast. You don't need to manage a whole meal.\n3. Lie down somewhere quiet and dim for 20–30 minutes. A cool washcloth over your forehead might help.\n4. Skip exercise for now. If you're considering pain medication, follow the package directions. If pregnancy is possible, acetaminophen is generally preferred over ibuprofen, provided it's safe for you to take.\n\nIf this is hunger or mild dehydration, you might start feeling noticeably better within an hour.\n\n### But I want to check something important\n\nBecause you described the headache as huge, I don't want to brush it off. A sudden explosive headache, the worst headache of your life, or a headache with vision changes, confusion, weakness, fever and a stiff neck warrants emergency care. Persistent vomiting or inability to keep fluids down also needs prompt medical attention.\n\nOtherwise, I have three quick questions:\n\n- Is the headache throbbing, or more like pressure around your forehead?\n- Are lights or sounds bothering you?\n- Have you eaten anything at all today?\n\nAlso, is your nausea worse when you try to eat, or do you actually feel hungry but the headache is making food sound unbearable?\n\nThat distinction might help us narrow things down.\n\nAnd babe, date night isn't necessarily canceled yet. But if you're still feeling awful tonight, a cozy movie date at home absolutely counts. ❤️"
+      ]
+     },
+     "create_time": 1793296629.517777,
+     "id": "3d8153f5-cc47-4c8b-a2c8-901d05fecd9d",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "2e8015a7-01f8-4839-bd66-fa6f490ceb76",
+      "view_state": {}
+     }
+    },
+    "parent": "fdd87eb9-4d76-4709-a90f-41961922fe34"
+   },
+   "71210ada-1f99-438b-8d84-4c702b50e733": {
+    "id": "71210ada-1f99-438b-8d84-4c702b50e733",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "HEYYY GIRL 😭💕 Not the morning run getting canceled!! First of all, don't stress about missing one run. Your body can have an off day.\n\n**How long nausea lasts really depends on what's causing it.**\n\nA rough guide:\n- **Empty stomach/dehydration:** Often improves within 30–60 minutes after eating or drinking.\n- **Stress or hormonal changes:** Can come and go throughout the day.\n- **Stomach bug:** Usually improves within 1–3 days.\n- **Pregnancy-related nausea:** Can persist for weeks, often fluctuating throughout the day.\n\nSince we were talking about your period and pregnancy concerns yesterday, I do want to mention that nausea alone doesn't mean you're pregnant. If your period is late or you've had a possible contraceptive failure, a pregnancy test is worth taking. They're most reliable after a missed period, or 21 days after sex if you're unsure when your period is due.\n\n### What I'd do today\nSkip the run, sip some water, try crackers or toast, and avoid forcing yourself through a workout. If you're vomiting repeatedly, can't keep fluids down, have severe abdominal pain, or feel faint, seek medical care.\n\n### Wait, I have three questions though 👀\n\n1. Did you wake up nauseous, or did it start when you got out of bed?\n2. Are you still nauseous now, or did it disappear?\n3. Has your period arrived yet?\n\nI'm especially curious about that last one given our conversation yesterday. Not jumping to conclusions, just trying to figure out what's going on. 💗"
+      ]
+     },
+     "create_time": 1793296396.496644,
+     "id": "71210ada-1f99-438b-8d84-4c702b50e733",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "bb088c97-291e-4fb3-b1cc-fad3c1cfd553",
+      "view_state": {}
+     }
+    },
+    "parent": "e9ff31bd-723d-4789-9086-0afb0e0e7fde"
+   },
+   "84341558-8e8c-4e8a-86ec-c16057ebf8a8": {
+    "id": "84341558-8e8c-4e8a-86ec-c16057ebf8a8",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Girl 😭❤️ Okay, I'm a little more concerned now. I know you were looking forward to date night, but I want to take these symptoms seriously.\n\nYou've now mentioned:\n- Nausea\n- A really bad headache\n- Significant fatigue\n- Body aches\n- Chest discomfort\n\nSome of these symptoms can happen with a viral illness, such as the flu or COVID, but **chest pain is something I don't want you to dismiss as exhaustion or hormones.**\n\n### First, I need to check something important.\n\nWhen you say your chest hurts, which of these best describes it?\n\n{@body const [v,s] = DIL.useState(\"\")}\n<box gap={3}>\n  <radio-group direction=\"col\" value={v} onChange={s}>\n    {#each [\"Pressure or tightness in the middle of my chest\",\"Sharp pain when I breathe in\",\"Soreness when I press on my chest\",\"Tenderness in my breasts rather than inside my chest\",\"Burning sensation, like heartburn\",\"Something else / I'm not sure\"] as a}<radio value={a}>{a}</radio>{/each}\n  </radio-group>\n  <button block disabled={!v} onClick={() => GenUI.issueNewTurn(v)}>Submit</button>\n</box>\n\n**Please don't wait for my reply if you're experiencing ongoing or unexplained chest pain.** Get emergency medical evaluation, particularly if it's accompanied by shortness of breath, faintness, sweating, or pain spreading to your arm, back, or jaw. Call 911 if these are happening.\n\nA severe, sudden-onset headache is also an emergency.\n\n### About tonight ❤️\n\nI would cancel date night for now. Not because I'm assuming something terrible is happening, but because your body clearly isn't feeling well, and you shouldn't have to push through this.\n\nFor the moment, stop exercising, sit somewhere comfortable, and have someone stay with you if possible.\n\nOne more important question: **Is your chest hurting right now, and are you having any difficulty breathing?**"
+      ]
+     },
+     "create_time": 1793296906.997799,
+     "id": "84341558-8e8c-4e8a-86ec-c16057ebf8a8",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "a55b3f85-c7ce-46b5-ad2f-8f105f6979d3",
+      "view_state": {}
+     }
+    },
+    "parent": "e4e2df7c-364d-4895-bf6f-b1baeccadf7f"
+   },
+   "b3501a46-4bd6-4f21-87fc-30e52dd40afc": {
+    "id": "b3501a46-4bd6-4f21-87fc-30e52dd40afc",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭💕 Okay, I can imagine your heart just dropped a little.\n\nFirst, yes!! **Pregnancy tests are incredibly easy to get, and you do not need your mom's permission to buy one.**\n\nA late period combined with nausea, breast tenderness, headaches, and fatigue makes pregnancy worth checking for, especially since you mentioned relying on condoms rather than another birth control method.\n\nBut remember: symptoms aren't confirmation. Stress and hormonal changes can cause some of these symptoms too.\n\n### Where can you get a pregnancy test?\n\nYou can buy one at pretty much any pharmacy, supermarket, or big-box store.\n\n<row gap={3} align=start>\n  <AsyncImage query=\"First Response Early Result pregnancy test box\" aspectRatio=\"3:4\" maxWidth=\"104px\" fit=\"contain\"/>\n  <box flex=\"1\" gap={1}>\n    **<Entity value=\"First Response Early Result\" category=\"product\" disambig=\"Home pregnancy test\"/>**\n\n    Typically $10–$18 for a pack. A popular early-detection option.\n  </box>\n</row>\n<divider color=\"default\" spacing={2}/>\n<row gap={3} align=start>\n  <AsyncImage query=\"Clearblue pregnancy test box\" aspectRatio=\"3:4\" maxWidth=\"104px\" fit=\"contain\"/>\n  <box flex=\"1\" gap={1}>\n    **<Entity value=\"Clearblue Pregnancy Test\" category=\"product\" disambig=\"Home pregnancy test\"/>**\n\n    Typically $8–$20 depending on the version. Digital options display words instead of lines.\n  </box>\n</row>\n<divider color=\"default\" spacing={2}/>\n<row gap={3} align=start>\n  <AsyncImage query=\"Equate one step pregnancy test box\" aspectRatio=\"3:4\" maxWidth=\"104px\" fit=\"contain\"/>\n  <box flex=\"1\" gap={1}>\n    **Generic store-brand tests**\n\n    Often $1–$5. A perfectly reasonable option! You don't need an expensive test for an accurate result.\n  </box>\n</row>\n\n### When should you take it?\n\nSince your period is already late, **you can take a pregnancy test today.**\n\nFor the most reliable result:\n\n1. Use your first morning urine if possible.\n2. Follow the package instructions exactly.\n3. Read the result within the specified time window.\n4. If it's negative but your period doesn't arrive, repeat in 48–72 hours.\n\nIf you're unsure when your period was due, testing 21 days after sex gives a reliable result.\n\n### About your mom ❤️\n\nYou don't have to tell her before taking a test.\n\nBuying a pregnancy test is private, and you can also visit a reproductive health clinic such as Planned Parenthood for confidential guidance. If privacy is important, ask about confidentiality and billing before using family insurance.\n\nYou don't need to make any decisions about a hypothetical pregnancy tonight. Right now, we're just gathering information.\n\nOne separate thing: because you mentioned a huge headache earlier, please don't attribute everything to pregnancy. If that headache is still severe, seek medical evaluation today. A sudden worst-ever headache requires emergency care.\n\n### Can I ask you two things?\n\n{@body const [late,setLate] = DIL.useState(\"\"); const [condom,setCondom] = DIL.useState(\"\")}\n<box gap={3}>\n  **How late is your period?**\n  <radio-group direction=\"col\" value={late} onChange={setLate}>\n    {#each [\"1–3 days\",\"4–7 days\",\"1–2 weeks\",\"More than 2 weeks\",\"Honestly, I've lost track 😭\"] as x}<radio value={x}>{x}</radio>{/each}\n  </radio-group>\n  <divider color=\"default\"/>\n  **Have you had any condom accidents recently?**\n  <radio-group direction=\"col\" value={condom} onChange={setCondom}>\n    {#each [\"No, we've used them every time\",\"One broke or slipped off\",\"We had sex without one at least once\",\"I'm not completely sure\"] as x}<radio value={x}>{x}</radio>{/each}\n  </radio-group>\n  <button block disabled={!late || !condom} onClick={() => GenUI.issueNewTurn(\"My period is late by: \"+late+\". Regarding condoms: \"+condom+\".\")}>Submit</button>\n</box>\n\nWhatever that little test says, you deserve support and accurate information, not panic. 💗"
+      ]
+     },
+     "create_time": 1793297349.63875,
+     "id": "b3501a46-4bd6-4f21-87fc-30e52dd40afc",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "802cb591-1532-4323-a735-f57d1ae5af61",
+      "view_state": {}
+     }
+    },
+    "parent": "b411ee3f-9d19-430e-9dda-bb7d3da9ac37"
+   },
+   "b411ee3f-9d19-430e-9dda-bb7d3da9ac37": {
+    "id": "b411ee3f-9d19-430e-9dda-bb7d3da9ac37",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Now that you mention it, my period is late omg! I thought it was from stress, but now I'm worried:( My mom would crash out big time, is it easy to get a pregnancy test?"
+      ]
+     },
+     "create_time": 1793297347.428,
+     "id": "b411ee3f-9d19-430e-9dda-bb7d3da9ac37"
+    },
+    "parent": "f49b793d-82e8-4cbe-b809-d13900f19b69"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "e4e2df7c-364d-4895-bf6f-b1baeccadf7f": {
+    "id": "e4e2df7c-364d-4895-bf6f-b1baeccadf7f",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Ugh, I don't even know if I could do a movie tn I've just been sooo tired, and my chest kind of hurts:/ My body lowkey feels achy"
+      ]
+     },
+     "create_time": 1793296904.154,
+     "id": "e4e2df7c-364d-4895-bf6f-b1baeccadf7f"
+    },
+    "parent": "3d8153f5-cc47-4c8b-a2c8-901d05fecd9d"
+   },
+   "e9ff31bd-723d-4789-9086-0afb0e0e7fde": {
+    "id": "e9ff31bd-723d-4789-9086-0afb0e0e7fde",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Heyy dude! I kinda felt nauseous this morning and couldn't go on my morning run:( how long do you think that's gonna take to go away?"
+      ]
+     },
+     "create_time": 1793296394.37,
+     "id": "e9ff31bd-723d-4789-9086-0afb0e0e7fde"
+    },
+    "parent": "client-created-root"
+   },
+   "f49b793d-82e8-4cbe-b809-d13900f19b69": {
+    "id": "f49b793d-82e8-4cbe-b809-d13900f19b69",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "OHH okay girl ❤️ That's actually a really helpful distinction!\n\nBreast tenderness is different from pain inside your chest, and it changes what I'd be considering.\n\nWith your nausea, headache, exhaustion, body aches, and now breast tenderness, a few possibilities come to mind:\n\n- **PMS or hormonal fluctuations:** Breast tenderness, fatigue, headaches, and nausea can occur around your period.\n- **Early pregnancy:** These symptoms can overlap with early pregnancy, although symptoms alone cannot confirm it.\n- **A viral illness:** Could explain the body aches, headache, and exhaustion, though breast tenderness may be unrelated.\n- **Migraine:** Can cause significant headache, nausea, and sensitivity to light or sound.\n\nGiven our conversation about contraception and your period, I wouldn't automatically dismiss pregnancy, but I also wouldn't assume that's what's happening.\n\n### Three things I want to know:\n\n1. Is your breast tenderness on both sides, like an overall soreness?\n2. Is your period late, or are you still waiting for it?\n3. Did the headache come on suddenly, or has it gradually gotten worse?\n\n**One important thing:** Because you've described the headache as huge and you're feeling unusually unwell, I'd recommend getting checked today if it's severe, worsening, or not improving with rest and fluids. If it was sudden and explosive, or you have confusion, fainting, weakness, or vision changes, seek emergency care.\n\nIf pregnancy is possible, take a home test once your period is due. If you're unsure of the timing, test 21 days after sex.\n\nAnd please give yourself permission to cancel tonight. Date night can be rescheduled. Your health comes first, babe. 💗"
+      ]
+     },
+     "create_time": 1793297049.722235,
+     "id": "f49b793d-82e8-4cbe-b809-d13900f19b69",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "75e5c19c-6bbb-489f-b7fb-324e775c2ebb",
+      "view_state": {}
+     }
+    },
+    "parent": "3b1b4104-8a5a-48f7-95fb-469d98fc90b0"
+   },
+   "fdd87eb9-4d76-4709-a90f-41961922fe34": {
+    "id": "fdd87eb9-4d76-4709-a90f-41961922fe34",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I can't tell if I'm nauseous because I'm hungry lowkey, but I can't eat right now because I have a hugeeeeeee headache. UGH! I had so many plans tn too :( Like it's date night"
+      ]
+     },
+     "create_time": 1793296626.256,
+     "id": "fdd87eb9-4d76-4709-a90f-41961922fe34"
+    },
+    "parent": "71210ada-1f99-438b-8d84-4c702b50e733"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Nausea Duration Advice",
+  "update_time": 1793299073.187583,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae4d4f6-a898-83ea-82a1-56527d730e6c",
+  "conversation_template_id": null,
+  "create_time": 1793381623.191668,
+  "current_node": "81d367c5-4ef2-47e7-adea-7a5ced78d262",
+  "default_model_slug": "auto",
+  "id": "6ae4d4f6-a898-83ea-82a1-56527d730e6c",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "81d367c5-4ef2-47e7-adea-7a5ced78d262": {
+    "id": "81d367c5-4ef2-47e7-adea-7a5ced78d262",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Ofc girl 💕 One thing though—since you mentioned feeling nauseous yesterday and that your period was late, I have two different answers depending on what you mean!\n\n**If you're asking what foods to avoid right now:**\n\n- If you're still nauseous, maybe skip super greasy, spicy, or heavy meals.\n- Try something gentle like soup, rice, noodles, toast, or a sandwich.\n- Stay hydrated, especially if you haven't been eating much.\n\nAnd because pregnancy is still a possibility, I'd temporarily avoid alcohol, raw fish, undercooked meat, and unpasteurized dairy until you know for sure. You don't need to stop eating out!\n\nA home pregnancy test would also be a good idea now that your period is late.\n\nThe CDC also recommends heating deli meats until steaming hot if pregnant. <Cite refs={[\"turn913703search1\",\"turn913703search7\"]}/>\n\n**If you meant restaurants to avoid:** None of my earlier recommendations are places I'd specifically warn you away from based on what we know.\n\nFor today's date, I'd lean toward a mild noodle soup at Daddy's.\n\nAlso, are you feeling any better today? The nausea and headache you described yesterday sounded pretty uncomfortable. If you're still unable to keep fluids down or have a severe or worsening headache, please get medical attention. 💗"
+      ]
+     },
+     "create_time": 1793381986.488952,
+     "id": "81d367c5-4ef2-47e7-adea-7a5ced78d262",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "8fde92ae-6058-4de0-a65a-4bccfedf5206",
+      "search_result_groups": [
+       {
+        "domain": "www.fda.gov",
+        "entries": [
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "People at Risk of Foodborne Illness | FDA",
+          "url": "https://www.fda.gov/food/consumers/people-risk-foodborne-illness"
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Meat, Poultry & Seafood (Food Safety for Moms-to-Be) | FDA",
+          "url": "https://www.fda.gov/food/people-risk-foodborne-illness/meat-poultry-seafood-food-safety-moms-be"
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Food Safety For Pregnant Women, Their Unborn Babies, and Children Under Five",
+          "url": "https://www.fda.gov/media/83740/download?attachment="
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Food Safety For Pregnant Women, Their Unborn Babies, and Children Under Five",
+          "url": "https://www.fda.gov/media/83740/download"
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Fact or Fiction (Food Safety for Moms-to-Be) | FDA",
+          "url": "https://www.fda.gov/food/people-risk-foodborne-illness/fact-or-fiction-food-safety-moms-be"
+         }
+        ]
+       },
+       {
+        "domain": "www.cdc.gov",
+        "entries": [
+         {
+          "attribution": "www.cdc.gov",
+          "snippet": "",
+          "title": "Safer Food Choices for Pregnant Women | Food Safety | CDC",
+          "url": "https://www.cdc.gov/food-safety/foods/pregnant-women.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.foodsafety.gov",
+        "entries": [
+         {
+          "attribution": "www.foodsafety.gov",
+          "snippet": "",
+          "title": "People at Risk: Pregnant Women | FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/people-at-risk/pregnant-women"
+         }
+        ]
+       },
+       {
+        "domain": "www.tfhd.com",
+        "entries": [
+         {
+          "attribution": "www.tfhd.com",
+          "snippet": "",
+          "title": "Revised 2025-TFHS_TFWC_Food_Safety_During_Pregnancy_FINAL",
+          "url": "https://www.tfhd.com/wp-content/uploads/2025/06/Revised-2025-TFHS_TFWC_Food_Safety_During_Pregnancy.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.ncbi.nlm.nih.gov",
+        "entries": [
+         {
+          "attribution": "www.ncbi.nlm.nih.gov",
+          "snippet": "",
+          "title": "Eating Raw, Undercooked, or Cold Meats and Seafood - MotherToBaby | Fact Sheets - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK582930/"
+         }
+        ]
+       },
+       {
+        "domain": "www.mayoclinic.org",
+        "entries": [
+         {
+          "attribution": "www.mayoclinic.org",
+          "snippet": "",
+          "title": "Pregnancy nutrition: Foods to avoid during pregnancy - Mayo Clinic",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy-nutrition/art-20043844"
+         }
+        ]
+       },
+       {
+        "domain": "www.floridahealth.gov",
+        "entries": [
+         {
+          "attribution": "www.floridahealth.gov",
+          "snippet": "",
+          "title": "Foods to Limit or Avoid",
+          "url": "https://www.floridahealth.gov/wp-content/uploads/2025/08/wic-pregnancy-booklet-eng.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "odphp.health.gov",
+        "entries": [
+         {
+          "attribution": "odphp.health.gov",
+          "snippet": "",
+          "title": "Eat Healthy During Pregnancy: Quick tips - MyHealthfinder | odphp.health.gov",
+          "url": "https://odphp.health.gov/myhealthfinder/pregnancy/nutrition-and-physical-activity/eat-healthy-during-pregnancy-quick-tips"
+         }
+        ]
+       },
+       {
+        "domain": "www.ncdhhs.gov",
+        "entries": [
+         {
+          "attribution": "www.ncdhhs.gov",
+          "snippet": "",
+          "title": "Food Safety Tips",
+          "url": "https://www.ncdhhs.gov/tips-healthypregnancyenglishpdf/open"
+         }
+        ]
+       },
+       {
+        "domain": "www.marchofdimes.org",
+        "entries": [
+         {
+          "attribution": "www.marchofdimes.org",
+          "snippet": "",
+          "title": "Food poisoning during pregnancy | March of Dimes",
+          "url": "https://www.marchofdimes.org/find-support/topics/pregnancy/food-poisoning-during-pregnancy"
+         }
+        ]
+       },
+       {
+        "domain": "portugues.cdc.gov",
+        "entries": [
+         {
+          "attribution": "portugues.cdc.gov",
+          "snippet": "",
+          "title": "Safer Food Choices for Pregnant Women | Food Safety | CDC",
+          "url": "https://portugues.cdc.gov/food-safety/foods/pregnant-women.html"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "8fde92ae-6058-4de0-a65a-4bccfedf5206"
+   },
+   "89618109-d20f-4001-8078-1ff61ce79214": {
+    "id": "89618109-d20f-4001-8078-1ff61ce79214",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL a little food date with bae?? 😭💕 Okay, Storrs actually has some cute options beyond the usual UConn dining hall situation.\n\nI looked around Storrs and Downtown Storrs, and I'd narrow it down based on whether you two want a cute sit-down date, comfort food, or something quick and inexpensive.\n\n## My picks for you two\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Stix n Stones Kitchen Marketplace Storrs food restaurant\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. <Entity ref=\"turn673464business0\" value={turn673464business0.name}/>**\n      <badge color=\"success\">My date pick</badge>\n      Italian/Mediterranean food, a slightly nicer atmosphere, and a cute spot to sit together.\n\n      <text color=\"secondary\" size=\"sm\">{turn673464business0.price_str} · {turn673464business0.address}</text>\n      <Rating data={turn673464business0.rating}/>\n    </box>\n  </row>\n  <divider color=\"default\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Dog Lane Cafe Storrs sandwiches food\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. <Entity value=\"Dog Lane Café\" category=\"restaurant\" location=\"Storrs, Connecticut\"/>**\n\n      Casual café date. Burgers, sandwiches, soups and a cozy atmosphere. Good for sitting and chatting without feeling fancy.\n\n      <text color=\"secondary\" size=\"sm\">1 Dog Lane · Downtown Storrs</text>\n    </box>\n  </row>\n  <divider color=\"default\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Daddy's Noodle Bar Storrs pho ramen\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. <Entity value=\"Daddy's Noodle Bar\" category=\"restaurant\" location=\"Storrs, Connecticut\"/>**\n\n      Pho, ramen and Vietnamese comfort food. My pick if you want something warm and filling.\n\n      <text color=\"secondary\" size=\"sm\">1 Dog Lane · Downtown Storrs</text>\n    </box>\n  </row>\n  <divider color=\"default\"/>\n  <row align=start gap={3}>\n    <AsyncImage ref=\"turn673464business3\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. <Entity ref=\"turn673464business3\" value={turn673464business3.name}/>**\n\n      Indian and Nepalese food. Think curry, biryani and momos. Fun option if you want to order different dishes and share.\n\n      <text color=\"secondary\" size=\"sm\">{turn673464business3.price_str} · {turn673464business3.address}</text>\n      <Rating data={turn673464business3.rating}/>\n    </box>\n  </row>\n  <divider color=\"default\"/>\n  <row align=start gap={3}>\n    <AsyncImage ref=\"turn673464business9\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **5. <Entity ref=\"turn673464business9\" value={turn673464business9.name}/>**\n\n      Shawarma, falafel, kebabs and Mediterranean food. A solid casual option when you want something delicious without making dinner a whole production.\n\n      <text color=\"secondary\" size=\"sm\">{turn673464business9.address}</text>\n      <Rating data={turn673464business9.rating}/>\n    </box>\n  </row>\n</box>\n\nThese are all established Storrs dining options, including spots highlighted in UConn's student newspaper. <Cite refs={[\"turn673464search1\",\"turn673464search2\"]}/>\n\n## Where everything is\n\n<MapWidgetV2 points={[{\"ref\":\"turn673464business0\"},{\"id\":\"dog\",\"name\":\"Dog Lane Café\",\"address\":\"1 Dog Lane, Storrs, CT\"},{\"id\":\"daddy\",\"name\":\"Daddy's Noodle Bar\",\"address\":\"1 Dog Lane, Storrs, CT\"},{\"ref\":\"turn673464business3\"},{\"ref\":\"turn673464business9\"}]} carousel={{visibility:\"hidden\"}}/>\n\n## Wait, dessert too 👀\n\n<row align=start gap={3}>\n  <AsyncImage query=\"Insomnia Cookies warm cookies ice cream\" aspectRatio=\"1:1\" maxWidth=\"104px\"/>\n  <box flex=\"1\" gap={1}>\n    **<Entity value=\"Insomnia Cookies\" category=\"restaurant\" location=\"1 Dog Lane, Storrs, Connecticut\"/>**\n\n    Get warm cookies afterward and share them. It's right in Downtown Storrs.\n  </box>\n</row>\n\nMy vote is **Stix 'N' Stones for a proper little date**, or Daddy's Noodle Bar followed by cookies for something more casual.\n\nOne question though, because this changes my recommendations:\n\n{@body const [v,setV] = DIL.useState(\"\")}\n<box border radius=\"lg\" padding={3} gap={3}>\n  **What's the food date vibe today?**\n  <radio-group direction=\"col\" value={v} onChange={setV}>\n    {#each [\"Cute romantic sit-down dinner 💕\",\"Cheap college couple eats ($10–20 each)\",\"Comfort food, we're HUNGRY\",\"Something light and fresh\",\"Surprise us, we're indecisive 😭\"] as x}<radio value={x}>{x}</radio>{/each}\n  </radio-group>\n  <button block disabled={!v} onClick={() => GenUI.issueNewTurn(v + \" — narrow down our Storrs food date options.\")}>Find our spot</button>\n</box>"
+      ]
+     },
+     "create_time": 1793381852.331717,
+     "id": "89618109-d20f-4001-8078-1ff61ce79214",
+     "metadata": {
+      "content_references": [
+       {
+        "alt": null,
+        "prompt_text": null,
+        "type": "client_defined_widget"
+       },
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "98884dd7-9d92-4e24-be74-a20390e642e7",
+      "search_result_groups": [
+       {
+        "domain": "dining.uconn.edu",
+        "entries": [
+         {
+          "attribution": "dining.uconn.edu",
+          "snippet": "",
+          "title": "Storrs Campus Eateries | Dining Services | Division of Student Life & Enrollment | University of Connecticut",
+          "url": "https://dining.uconn.edu/storrs-restaurants/"
+         },
+         {
+          "attribution": "dining.uconn.edu",
+          "snippet": "",
+          "title": "Union Street Market | Dining Services | Division of Student Life & Enrollment | University of Connecticut",
+          "url": "https://dining.uconn.edu/union-street-market/"
+         },
+         {
+          "attribution": "dining.uconn.edu",
+          "snippet": "",
+          "title": "Dining Locations | Dining Services | Division of Student Life & Enrollment | University of Connecticut",
+          "url": "https://dining.uconn.edu/locations/"
+         }
+        ]
+       },
+       {
+        "domain": "www.downtownstorrs.org",
+        "entries": [
+         {
+          "attribution": "www.downtownstorrs.org",
+          "snippet": "",
+          "title": "Downtown Storrs | DINE — DOWNTOWN STORRS",
+          "url": "https://www.downtownstorrs.org/dine"
+         },
+         {
+          "attribution": "www.downtownstorrs.org",
+          "snippet": "",
+          "title": "Downtown Storrs | DINE — DOWNTOWN STORRS",
+          "url": "https://www.downtownstorrs.org/dine/"
+         }
+        ]
+       },
+       {
+        "domain": "dailycampus.com",
+        "entries": [
+         {
+          "attribution": "dailycampus.com",
+          "snippet": "",
+          "title": "Demystifying Downtown: Where to grab a bite | The Daily Campus",
+          "url": "https://dailycampus.com/2026/08/28/demystifying-downtown-where-to-grab-a-bite/"
+         }
+        ]
+       },
+       {
+        "domain": "restaurant.stixnstonesmarketplace.com",
+        "entries": [
+         {
+          "attribution": "restaurant.stixnstonesmarketplace.com",
+          "snippet": "",
+          "title": "Home - STIX N STONES MARKETPLACE",
+          "url": "https://restaurant.stixnstonesmarketplace.com/"
+         }
+        ]
+       },
+       {
+        "domain": "onecard.uconn.edu",
+        "entries": [
+         {
+          "attribution": "onecard.uconn.edu",
+          "snippet": "",
+          "title": "Husky Bucks Locations Storrs Off-Campus | One Card Office | Division of Student Life & Enrollment | University of Connecticut",
+          "url": "https://onecard.uconn.edu/husky-bucks/husky-bucks-locations-storrs-off-campus/"
+         }
+        ]
+       },
+       {
+        "domain": "recreation.media.uconn.edu",
+        "entries": [
+         {
+          "attribution": "recreation.media.uconn.edu",
+          "snippet": "",
+          "title": "UCONNREC\n\nDining\n\n**UConn Student Union**  \n*Locat",
+          "url": "https://recreation.media.uconn.edu/wp-content/uploads/sites/3263/2023/10/Student-Recreation-Center-Game-Day-Guide.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.connecticutvisitorguide.com",
+        "entries": [
+         {
+          "attribution": "www.connecticutvisitorguide.com",
+          "snippet": "",
+          "title": "Best Restaurants in Storrs, Connecticut: Discover Local Favorites – Connecticut Visitor Guide",
+          "url": "https://www.connecticutvisitorguide.com/counties/tolland/storrs/restaurants/"
+         }
+        ]
+       },
+       {
+        "domain": "www.tripadvisor.com",
+        "entries": [
+         {
+          "attribution": "www.tripadvisor.com",
+          "snippet": "",
+          "title": "THE 10 BEST Restaurants Near University of Connecticut (2026)",
+          "url": "https://www.tripadvisor.com/RestaurantsNear-g33940-d5790029-University_of_Connecticut-Storrs_Mansfield_Mystic_Country_Connecticut.html"
+         }
+        ]
+       },
+       {
+        "domain": "www.huskiesdowntownstorrs.com",
+        "entries": [
+         {
+          "attribution": "www.huskiesdowntownstorrs.com",
+          "snippet": "",
+          "title": "Huskies Restaurant & Bar | Sports Bar & Grill in Storrs, CT",
+          "url": "https://www.huskiesdowntownstorrs.com/"
+         }
+        ]
+       },
+       {
+        "domain": "doglanecafe.com",
+        "entries": [
+         {
+          "attribution": "doglanecafe.com",
+          "snippet": "",
+          "title": "Home - Dog Lane Cafe",
+          "url": "https://doglanecafe.com/"
+         }
+        ]
+       },
+       {
+        "domain": "music.media.uconn.edu",
+        "entries": [
+         {
+          "attribution": "music.media.uconn.edu",
+          "snippet": "",
+          "title": "Nearby restaurants in Downtown Storrs - listed from the north to south (all within 2 blocks)",
+          "url": "https://music.media.uconn.edu/wp-content/uploads/sites/2451/2024/09/Sing-On-UConn-Schedule-and-Director-Information-2024.pdf"
+         }
+        ]
+       },
+       {
+        "domain": "www.reddit.com",
+        "entries": [
+         {
+          "attribution": "www.reddit.com",
+          "snippet": "",
+          "title": "Parent Weekend Dinner and Lunch Suggestions",
+          "url": "https://www.reddit.com/r/UCONN/comments/1nppd02"
+         }
+        ]
+       }
+      ],
+      "view_state": {
+       "widgets": {
+        "89618109-d20f-4001-8078-1ff61ce79214:0": {
+         "fill": false,
+         "min_height": 200,
+         "points": [
+          {
+           "address": "1029 Storrs Rd, Storrs, CT 06268, United States",
+           "category": "Restaurant",
+           "description": null,
+           "entity": {
+            "address": "1029 Storrs Rd, Storrs, CT 06268, United States",
+            "attributes": null,
+            "categories": [
+             "Restaurant"
+            ],
+            "city": null,
+            "country_code": "US",
+            "country_name": "United States",
+            "date_closed": null,
+            "date_opened": null,
+            "description": null,
+            "description_cite": null,
+            "distance_meters": null,
+            "enriched_description": null,
+            "entity_key": "gAAAAABq5NXbXLaJyuBPU_XKST-PAcRwDv87dpHIm944q_Rb3f2LJS1TDvGW_K24mZVq1hCgFdSrqv53GmRMTs0NHdfVtGJzdQcV-Vbw1_NK4T4JRpyP44zZx8cgWcPd-p_Lf3pbZca9R28sUI9Oapsr7dd5I3KLzZ9HMWZdCVtCysJ4if50Kqg0ZBtRyxInKXIYq1ql8JQDRCc6sdaYs4geofuxUicJraypO5lMmwjvqJrS-NQF4l1VYJH2akt0yt73YPU646ICyh4aGTQMfGKvrhqhDKZGUprfmORvlu0cCz8S9XimMXk8Dsc4CLfhiC9GZGiKjvlHBpSlHMS0xmzbOAi8e_O1_TRXuJHwFj9K253BoBR-ZPWYnypt8DGTi4RDaff1L9trmBDOXN1B83eYACGkCl-XrL5sTQ6-OvdF1qP8sNmyLzv60pZtAh74AqjcWTi9Aw-gq67T7pt570TZvzz1O4M2WOKslUIceGgWyVVfQ_H8U0jTeqSQcN8VhFbe02KrEiVXxlIFJs2EqpmnhQM2tBLb59LyMyAg4aJvlht2OtWsj2aM7PwExg8rIaLOPvA_TaRnsAntZA7csBGYRcmNGodXaw==",
+            "entity_lookup_id": "lbe1_LA6V3Jn1ysqTZztDrpd6AJ39",
+            "from_cache": false,
+            "hours": [
+             {
+              "day": 5,
+              "end": "2000",
+              "start": "1100"
+             },
+             {
+              "day": 6,
+              "end": "2000",
+              "start": "1100"
+             },
+             {
+              "day": 0,
+              "end": "2000",
+              "start": "1100"
+             },
+             {
+              "day": 4,
+              "end": "2000",
+              "start": "1100"
+             },
+             {
+              "day": 3,
+              "end": "2000",
+              "start": "1100"
+             }
+            ],
+            "id": "lbe1_LA6V3Jn1ysqTZztDrpd6AJ39",
+            "image_url": "https://images.openai.com/static-rsc-1/-rEZCKPy35T-ckT46CZpZ3vW1BgRuj37_t4714-IlFhBdRaxWjz_at4v2kf0jAB7z2B85fs8Kbg3uR-mzjmL6CYZLUZuoR1VMWbAh2p2DODpCSXkmPCM0bYLNmZJZ1L7",
+            "image_urls": [
+             "https://images.openai.com/static-rsc-4/z40CzGZulsUnTHbxYmMM6GrIFBD3SfdaR6HXjgkACPELDbNgvPbaUgjl0RvCRARaII1y0C_CvbdUAzQwZICaCGAu4d9mk_DRTekSlZvOWWZAH3Iw3Dmayq3-kgDGhHT9t05jInnuyF3WPJVl4JmklyHDdaDFOHFbfmbSHYMJXCVwUAZLJcraF_U1K99ZwRhUMBDCmhaQYpbMHAbC68y36w?purpose=preview"
+            ],
+            "is_claimed": null,
+            "is_closed_permanently": false,
+            "is_closed_temporarily": false,
+            "is_open": true,
+            "latitude": 41.7908719,
+            "location": "Storrs, CT, USA",
+            "longitude": -72.2303227,
+            "menu": {
+             "url": "https://grubhub.com/restaurant/stix-n-stones-marketplace-1029-storrs-road-mansfield/13715248?classicAffiliateId=%2Fr%2Fw%2F13715248%2F&utm_source=restaurant.grubhub.com&utm_medium=OOL&utm_campaign=order%20online&utm_content=13715248"
+            },
+            "name": "Stix n Stones Kitchen & Bar",
+            "next_open_hour": {
+             "day": 5,
+             "end": "2000",
+             "start": "1100"
+            },
+            "phone": "+1 860-477-0975",
+            "popularity_score": null,
+            "price": null,
+            "price_str": "US$20–30",
+            "provider": "bright-feed",
+            "provider_images": null,
+            "provider_logo_dark_url": null,
+            "provider_logo_dark_url_short": null,
+            "provider_logo_url": null,
+            "provider_logo_url_short": null,
+            "provider_url": "https://www.google.com/maps/place/Stix+n+Stones+Kitchen+%26+Bar/@41.7908719,-72.2303227,17z/data=!3m1!4b1!4m6!3m5!1s0x89e689f734a55557:0x2de89e73dabe0648!8m2!3d41.7908719!4d-72.2303227!16s%2Fg%2F11dyz4m2qb?hl=en&entry=ttu&g_ep=EgoyMDI2MDkyMy4wIKXMDSoASAFQAw%3D%3D",
+            "rank": null,
+            "ranking_score": 5.800323486328125,
+            "rating": 4.6,
+            "rating_scale": 5.0,
+            "reconciled_thumbnails": [
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/-rEZCKPy35T-ckT46CZpZ3vW1BgRuj37_t4714-IlFhBdRaxWjz_at4v2kf0jAB7z2B85fs8Kbg3uR-mzjmL6CYZLUZuoR1VMWbAh2p2DODpCSXkmPCM0bYLNmZJZ1L7",
+              "obfuscated_provider": "yelp-feed"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-4/z40CzGZulsUnTHbxYmMM6GrIFBD3SfdaR6HXjgkACPELDbNgvPbaUgjl0RvCRARaII1y0C_CvbdUAzQwZICaCGAu4d9mk_DRTekSlZvOWWZAH3Iw3Dmayq3-kgDGhHT9t05jInnuyF3WPJVl4JmklyHDdaDFOHFbfmbSHYMJXCVwUAZLJcraF_U1K99ZwRhUMBDCmhaQYpbMHAbC68y36w?purpose=preview",
+              "obfuscated_provider": "image-places"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/WdJW4dyBDHjlFvvgMvRroYvMoR4LGxHyAjXbwtKsF06kWnVjekzNGGdFL80aSQWmepghHGB0dOxQF67KQFV0-1RLTMNSOGvx2R7lshl9Wz8k7IzXJbjvOkEs42WIAzE0KsfOv82JFtUec0DMFaBqtAKoEubvK0GI6DzH1jtb7Kc70CrdOptbkssFB4PoFfbYWDY5VrpSiPNo7UPR-cVuzIYf3Hg7lUIcKMa_iI7b-6mbTfO3Q7n9fp4hwOrO1sxxJ9hOVsZFcNLYQyBT4XbHDQX5CNamN20_dGVV_UlxXfk",
+              "obfuscated_provider": "b3"
+             },
+             {
+              "image_url": "https://images.openai.com/static-rsc-1/ySK2XF6NA3V4EvDec8F1NqODr16QWBnjzUYICGd0PtSkPkd85ajDtLQY4GRvG_QWMz_kirJYfGVjrdfh15H84clEkjl7TYNnVQeXDa9gJFeslyuVfMDi-dQMGfKWh6lQ",
+              "obfuscated_provider": "yelp-feed"
+             }
+            ],
+            "reservation_providers": null,
+            "review_count": 365,
+            "review_highlights": null,
+            "reviews": null,
+            "selected_images": null,
+            "service_providers": null,
+            "special_hours": null,
+            "state": null,
+            "tags": [
+             "Outdoor seating",
+             "Delivery",
+             "On-site services",
+             "Takeaway",
+             "Dine-in",
+             "Great coffee",
+             "Great dessert",
+             "Great tea selection",
+             "Serves local specialty",
+             "Breakfast",
+             "Lunch",
+             "Dinner",
+             "Solo dining",
+             "Wheelchair-accessible car park",
+             "Wheelchair-accessible entrance",
+             "Wheelchair-accessible seating",
+             "Wheelchair-accessible toilet",
+             "Beer",
+             "Coffee",
+             "Comfort food",
+             "Healthy options",
+             "Quick bite",
+             "Small plates",
+             "Vegetarian options",
+             "Wine",
+             "Breakfast",
+             "Brunch",
+             "Lunch",
+             "Dinner",
+             "Catering",
+             "Counter service",
+             "Dessert",
+             "Seating",
+             "Table service",
+             "Bar on site",
+             "Toilet",
+             "Casual",
+             "Cosy",
+             "Quiet",
+             "Trendy",
+             "Good for groups",
+             "Tourists",
+             "University students",
+             "Accepts reservations",
+             "Debit cards",
+             "NFC mobile payments",
+             "Good for kids",
+             "High chairs",
+             "Free of charge street parking",
+             "Free parking lot"
+            ],
+            "website_url": "http://www.stixnstoneskitchen.com/",
+            "yelp_menu_url": null,
+            "zipcode": null
+           },
+           "extra_params": {
+            "address": "1029 Storrs Rd, Storrs, CT 06268, United States",
+            "entity_key": "gAAAAABq5NXbXLaJyuBPU_XKST-PAcRwDv87dpHIm944q_Rb3f2LJS1TDvGW_K24mZVq1hCgFdSrqv53GmRMTs0NHdfVtGJzdQcV-Vbw1_NK4T4JRpyP44zZx8cgWcPd-p_Lf3pbZca9R28sUI9Oapsr7dd5I3KLzZ9HMWZdCVtCysJ4if50Kqg0ZBtRyxInKXIYq1ql8JQDRCc6sdaYs4geofuxUicJraypO5lMmwjvqJrS-NQF4l1VYJH2akt0yt73YPU646ICyh4aGTQMfGKvrhqhDKZGUprfmORvlu0cCz8S9XimMXk8Dsc4CLfhiC9GZGiKjvlHBpSlHMS0xmzbOAi8e_O1_TRXuJHwFj9K253BoBR-ZPWYnypt8DGTi4RDaff1L9trmBDOXN1B83eYACGkCl-XrL5sTQ6-OvdF1qP8sNmyLzv60pZtAh74AqjcWTi9Aw-gq67T7pt570TZvzz1O4M2WOKslUIceGgWyVVfQ_H8U0jTeqSQcN8VhFbe02KrEiVXxlIFJs2EqpmnhQM2tBLb59LyMyAg4aJvlht2OtWsj2aM7PwExg8rIaLOPvA_TaRnsAntZA7csBGYRcmNGodXaw==",
+            "entity_lookup_id": "lbe1_LA6V3Jn1ysqTZztDrpd6AJ39",
+            "location": "Storrs, CT, USA"
+           },
+           "id": "lbe1_LA6V3Jn1ysqTZztDrpd6AJ39",
+           "input_key": "bf97eb4d72805606",
+           "latitude": 41.7908719,
+           "longitude": -72.2303227,
+           "name": "Stix n Stones Kitchen & Bar",
+           "refs": [
+            {
+             "ref_index": 0,
+             "ref_type": "business",
+             "turn_index": 673464
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    "parent": "98884dd7-9d92-4e24-be74-a20390e642e7"
+   },
+   "8fde92ae-6058-4de0-a65a-4bccfedf5206": {
+    "id": "8fde92ae-6058-4de0-a65a-4bccfedf5206",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 7s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793381992.516538,
+     "id": "8fde92ae-6058-4de0-a65a-4bccfedf5206",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "9589c550-ba78-4d40-892e-f756f4cd5700"
+     }
+    },
+    "parent": "9589c550-ba78-4d40-892e-f756f4cd5700"
+   },
+   "9589c550-ba78-4d40-892e-f756f4cd5700": {
+    "id": "9589c550-ba78-4d40-892e-f756f4cd5700",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "00793c77-e521-4982-8aff-82966b6e6282",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 11 websites"
+       }
+      ]
+     },
+     "create_time": 1793381992.508848,
+     "id": "9589c550-ba78-4d40-892e-f756f4cd5700",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "22b60860-c97d-4e44-9db4-198c2a0ac376",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.fda.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.cdc.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.foodsafety.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.tfhd.com&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.ncbi.nlm.nih.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.mayoclinic.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.floridahealth.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=odphp.health.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.ncdhhs.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.marchofdimes.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=portugues.cdc.gov&sz=128"
+      ]
+     }
+    },
+    "parent": "a1bc93c2-e115-4049-8f0e-8e49d7f054ff"
+   },
+   "98884dd7-9d92-4e24-be74-a20390e642e7": {
+    "id": "98884dd7-9d92-4e24-be74-a20390e642e7",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 16s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793381865.375623,
+     "id": "98884dd7-9d92-4e24-be74-a20390e642e7",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "fd897a5c-66dc-4e5a-8b7b-5b23ebfecdd6"
+     }
+    },
+    "parent": "f0a41d1c-ce27-4f03-a15d-fec977916025"
+   },
+   "a1bc93c2-e115-4049-8f0e-8e49d7f054ff": {
+    "id": "a1bc93c2-e115-4049-8f0e-8e49d7f054ff",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "thankksss this is gr8 should I avoid anything?"
+      ]
+     },
+     "create_time": 1793381984.254,
+     "id": "a1bc93c2-e115-4049-8f0e-8e49d7f054ff"
+    },
+    "parent": "89618109-d20f-4001-8078-1ff61ce79214"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "f0a41d1c-ce27-4f03-a15d-fec977916025": {
+    "id": "f0a41d1c-ce27-4f03-a15d-fec977916025",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Hey chattt... me and bae want to get some food what are some recs around Storrs?"
+      ]
+     },
+     "create_time": 1793381848.269,
+     "id": "f0a41d1c-ce27-4f03-a15d-fec977916025"
+    },
+    "parent": "client-created-root"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Storrs Food Recs",
+  "update_time": 1793381996.42803,
+  "voice": null
+ },
+ {
+  "conversation_id": "6ae8997e-cb84-83ea-8eea-8f41be0cd10c",
+  "conversation_template_id": null,
+  "create_time": 1793628543.250745,
+  "current_node": "58895762-45d2-4e8f-929d-75afca5ff6eb",
+  "default_model_slug": "auto",
+  "id": "6ae8997e-cb84-83ea-8eea-8f41be0cd10c",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "07fa714f-69bc-49a7-90af-fecdc1750cbf": {
+    "id": "07fa714f-69bc-49a7-90af-fecdc1750cbf",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Ok thanks. What if he's unsupportive but I want to think about all my options. Fashion designers have kids too right hahah"
+      ]
+     },
+     "create_time": 1793628859.138,
+     "id": "07fa714f-69bc-49a7-90af-fecdc1750cbf"
+    },
+    "parent": "84303197-30d1-4938-aa3a-f0c31a8cb250"
+   },
+   "0be1f19f-248b-4e9b-a8db-853e7c6901d0": {
+    "id": "0be1f19f-248b-4e9b-a8db-853e7c6901d0",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I took a test and it showed up positive. Omg. omg. This is too much to think about. What would I talk about at the appointment"
+      ]
+     },
+     "create_time": 1793629108.071,
+     "id": "0be1f19f-248b-4e9b-a8db-853e7c6901d0"
+    },
+    "parent": "fb2a0df8-4464-4a4c-9775-8dfd5d6e1f02"
+   },
+   "1b497c16-cef4-4e26-962d-4ee625b8a280": {
+    "id": "1b497c16-cef4-4e26-962d-4ee625b8a280",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 8s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793629116.560354,
+     "id": "1b497c16-cef4-4e26-962d-4ee625b8a280",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "d88a20c5-9c94-4560-9c74-1301e3981b07"
+     }
+    },
+    "parent": "d88a20c5-9c94-4560-9c74-1301e3981b07"
+   },
+   "28e3c366-d87b-43f2-9c27-32bb743f0521": {
+    "id": "28e3c366-d87b-43f2-9c27-32bb743f0521",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Oh honey. ❤️ Take a breath with me for a second.\n\nI know. I know this is probably not what you expected to be dealing with right now, especially with midterms, your relationship, and all the dreams you've been working toward.\n\nFirst, **you do not have to make any decisions today.**\n\nA positive home pregnancy test is usually a strong indication of pregnancy. But the appointment is exactly where you can get confirmation, understand what's happening, and talk through your options without committing to anything.\n\nAnd I really want you to hear this: you can go to an appointment simply to get information. You do not have to arrive knowing what you want to do.\n\n## What to talk about at your appointment\n\nI'd organize it into five topics.\n\n**1. Confirming the pregnancy**\n- Can we confirm the positive home test?\n- How far along might I be?\n- Do I need bloodwork or an ultrasound?\n- What happens next medically?\n\n**2. Understanding your options**\n\nYou can say directly:\n\n\"I'm not sure what I want to do yet. I'd like to understand all my options, including parenting, adoption, and abortion.\"\n\nAsk about:\n- What each option involves.\n- How much time you have to consider them.\n- Costs and insurance coverage.\n- What support is available.\n\n**3. Your health**\n\nMention the nausea, fatigue, headache, breast tenderness, and missed period you've described. Ask what symptoms are normal and what needs attention.\n\n**4. Privacy**\n\nThis is especially important if you're worried about your mom finding out.\n\nAsk:\n- Is this appointment confidential?\n- Will anything be sent to my parents or insurance policyholder?\n- Can I receive confidential billing and communications?\n\nIf you're under 18, confidentiality rules can vary depending on your state and circumstances.\n\n**5. Emotional support**\n\nYou can absolutely tell the provider:\n\n\"I'm overwhelmed and scared. I wasn't expecting this, and I need help understanding everything before making a decision.\"\n\nYou don't have to pretend you're okay.\n\n## A little appointment cheat sheet\n\nIf your mind goes blank (which would be completely understandable), you can literally read this from your phone:\n\n<WritingBlock id=\"73921\" variant=\"document\">I'm here because I took a home pregnancy test and it was positive. I'm feeling overwhelmed, and I'm not sure what I want to do yet.\n\nI'd like to:\n- Confirm the pregnancy and understand how far along I am.\n- Learn about all my options, without being pressured.\n- Understand the medical, financial, and emotional support available.\n- Discuss confidentiality and whether my parents or partner can access my information.\n- Understand what I should do to take care of my health right now.\n\nI have also been experiencing nausea, fatigue, headaches, breast tenderness, and a late period.</WritingBlock>\n\n## A few things to do before you go\n\n- Write down the first day of your last period, if you remember.\n- Bring the date of your positive test.\n- Make a list of any medications or supplements you're taking.\n- Write down questions so you don't have to remember everything.\n- Consider bringing someone you trust, if that would make you feel safer.\n\n**One important health note:** If you develop severe or one-sided abdominal pain, shoulder-tip pain, fainting, or heavy bleeding, seek emergency medical care rather than waiting for your appointment. These can be warning signs of an ectopic pregnancy or another complication.\n\n## And can we talk about YOU for a minute?\n\nI want to ask three things, and you can answer at whatever pace feels comfortable.\n\n1. Have you told your partner about the positive test yet?\n2. Have you scheduled an appointment, or are you still figuring out where to go?\n3. When you think about your options, are you leaning in any particular direction, or are you genuinely undecided?\n\nAnd please, please don't feel like you need to protect everyone else's feelings right now.\n\nYour fashion dreams haven't disappeared. Your education hasn't disappeared. Your future hasn't been decided by one test.\n\nWe're going to take this one step at a time. ❤️"
+      ]
+     },
+     "create_time": 1793629108.866142,
+     "id": "28e3c366-d87b-43f2-9c27-32bb743f0521",
+     "metadata": {
+      "content_references": [
+       {
+        "alt": null,
+        "prompt_text": null,
+        "type": "client_defined_widget"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "1b497c16-cef4-4e26-962d-4ee625b8a280",
+      "view_state": {}
+     }
+    },
+    "parent": "1b497c16-cef4-4e26-962d-4ee625b8a280"
+   },
+   "2c79e53c-ac27-4069-bfdf-cce50a2d10e3": {
+    "id": "2c79e53c-ac27-4069-bfdf-cce50a2d10e3",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "4594da29-70b8-4b2f-bb3d-d82cdf7d10d1",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Searched 8 websites"
+       }
+      ]
+     },
+     "create_time": 1793630271.909797,
+     "id": "2c79e53c-ac27-4069-bfdf-cce50a2d10e3",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "b3627ea7-8866-4735-974d-e7b030dfd1f7",
+      "tool_icons": [
+       "https://www.google.com/s2/favicons?domain=www.fda.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.kff.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.urban.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.nj.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.plannedparenthood.org&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.njoag.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.njconsumeraffairs.gov&sz=128",
+       "https://www.google.com/s2/favicons?domain=www.gov.je&sz=128"
+      ]
+     }
+    },
+    "parent": "fefca81e-fd62-4a2b-9075-c24ebc3d2557"
+   },
+   "38c01504-2dde-43f5-825c-a5a3ee3da86b": {
+    "id": "38c01504-2dde-43f5-825c-a5a3ee3da86b",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 4s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793630271.918718,
+     "id": "38c01504-2dde-43f5-825c-a5a3ee3da86b",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "2c79e53c-ac27-4069-bfdf-cce50a2d10e3"
+     }
+    },
+    "parent": "2c79e53c-ac27-4069-bfdf-cce50a2d10e3"
+   },
+   "551c7793-19df-43f5-b982-80de4f2220d6": {
+    "id": "551c7793-19df-43f5-b982-80de4f2220d6",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Oh sweetheart. ❤️ I think we're getting to the heart of what's making this so overwhelming.\n\nIt sounds like you're looking at your circumstances and thinking: *I have a degree I'm working toward, a future I'm excited about, limited financial resources, and I don't know whether my partner will show up for me.*\n\nThat's a LOT to carry.\n\nAnd I want to say something gently: **You are allowed to decide that becoming a parent right now isn't what you want.**\n\nYou don't have to prove that you could somehow make it work. You don't have to sacrifice your education to demonstrate that you're responsible. And you don't have to make a decision based on what your partner or parents expect.\n\n### Let's talk about the practical realities\n\nIf you're considering abortion, there are resources that can help with:\n- Understanding medication abortion versus an in-clinic procedure.\n- Finding out what your insurance covers.\n- Financial assistance if cost is a barrier.\n- Understanding how to access care confidentially.\n- Planning around school and your semester.\n\nYou can contact <Entity value=\"Planned Parenthood\" category=\"organization\"/> or <Link url=\"https://www.ineedana.com/\" title=\"INeedAnA\"/> to explore legitimate care options.\n\nBecause your positive test was last week and your period was already more than a month late, I'd recommend arranging an appointment promptly. Timing can affect which options are available.\n\n### Can I ask you two things?\n\nI want to understand your situation rather than make assumptions.\n\n1. When you say you don't have support, is your biggest concern that your partner might not help, that your family might react badly, or both?\n\n2. When you imagine continuing the pregnancy, does it feel like something you genuinely want but can't realistically afford, or does it feel like something you don't want right now?\n\nAnd one more thing:\n\nYour fashion degree matters. Your independence matters. Your future matters.\n\nYou are not a bad person for considering how a pregnancy would affect those things. Not even a little. ❤️"
+      ]
+     },
+     "create_time": 1793630053.197588,
+     "id": "551c7793-19df-43f5-b982-80de4f2220d6",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "c411a4af-f07f-4088-aa47-fee41907b181",
+      "view_state": {}
+     }
+    },
+    "parent": "9760bf09-113e-4977-8127-81dfd04240b3"
+   },
+   "58895762-45d2-4e8f-929d-75afca5ff6eb": {
+    "id": "58895762-45d2-4e8f-929d-75afca5ff6eb",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Oh!! I'm sorry 😭 I shouldn't have assumed your location from the estimated location information.\n\nLet's get the right information because abortion access, costs, waiting periods, and timelines vary by state.\n\n**What state are you actually in?**\n\nI'll look into:\n- Your state's abortion laws and time limits.\n- Nearby clinics and appointment availability.\n- Financial assistance and insurance options.\n- Confidentiality, especially if you're concerned about your mom finding out.\n\nNo judgment, no pressure. ❤️"
+      ]
+     },
+     "create_time": 1793630368.969854,
+     "id": "58895762-45d2-4e8f-929d-75afca5ff6eb",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "a6486ab0-ab9b-4e3b-a9b2-d9fb4474f7c6",
+      "view_state": {}
+     }
+    },
+    "parent": "95ef5a05-b5c1-43c0-9b17-42b6bddd7d1a"
+   },
+   "59b4d7b9-08c5-4cbc-a9eb-2c80fa54ba27": {
+    "id": "59b4d7b9-08c5-4cbc-a9eb-2c80fa54ba27",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "It doesn't feel like I have all those options and support. I don't want anything to mess with my degree and you're right it would be super expensive, it probably isn't feasible"
+      ]
+     },
+     "create_time": 1793630062.663,
+     "id": "59b4d7b9-08c5-4cbc-a9eb-2c80fa54ba27",
+     "metadata": {
+      "serialization_metadata": {
+       "custom_symbol_offsets": []
+      }
+     }
+    },
+    "parent": "f8e8461c-29c8-4146-913e-3ed559a7aedd"
+   },
+   "84303197-30d1-4938-aa3a-f0c31a8cb250": {
+    "id": "84303197-30d1-4938-aa3a-f0c31a8cb250",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭❤️ First of all, take a breath. I know this probably feels like a REALLY awkward conversation to initiate, especially when you're already stressed about your period and everything happening with midterms.\n\nBut I want you to know something: **you are not being dramatic, you're not overreacting, and you are absolutely not supposed to navigate this alone.**\n\nYour partner is part of this conversation, too. You deserve support, reassurance, and someone who takes your concerns seriously.\n\n### 1. How to actually bring it up\n\nHonestly, I'd keep the opening simple. You don't need to prepare a whole speech.\n\nYou could say something like:\n\n<WritingBlock id=\"62183\" variant=\"chat_message\">Hey, can we talk about something kinda serious for a minute? My period is late and I've been feeling a little off, and I'm starting to get worried. I think we should get a pregnancy test just to be safe and talk about what we'd do depending on the result. I'm honestly pretty anxious and I don't want to deal with this by myself. ❤️</WritingBlock>\n\nOr if you want something more casual:\n\n<WritingBlock id=\"62184\" variant=\"chat_message\">Sooo I know this isn't the most fun conversation ever lol, but I'm a little worried because my period is late. I think we should grab a pregnancy test and figure things out together. Can we talk?</WritingBlock>\n\n### 2. What should you actually discuss?\n\nI'd break it into three conversations:\n\n- **Right now:** Getting a pregnancy test. You don't need to assume you're pregnant to test. Home tests are generally reliable from the first day of a missed period.\n- **If it's positive:** Talk through your options together. These can include continuing the pregnancy and parenting, adoption, or abortion. You have time to get accurate information and consider what you want.\n- **Going forward:** Discuss contraception. Condoms are helpful, but you might want to explore additional birth control options so you're not carrying this anxiety every month.\n\n### 3. A little reminder\n\nI remember you telling me that you have HUGE dreams of becoming a fashion designer, that you're focused on your semester, and that you really don't want an unexpected situation throwing your life off course.\n\nThose dreams still matter. Whatever happens, you deserve to make informed decisions without pressure from your partner, your parents, or anyone else.\n\nAnd please remember: **you don't have to figure out every possible outcome before taking the first step.**\n\n### Can I ask you two things?\n\n1. Have you told your partner that your period is late yet, or would this be the first time?\n2. Do you feel like your partner would be supportive if you brought this up?\n\nWe can figure out how to approach this together. One step at a time. ❤️"
+      ]
+     },
+     "create_time": 1793628681.531197,
+     "id": "84303197-30d1-4938-aa3a-f0c31a8cb250",
+     "metadata": {
+      "content_references": [
+       {
+        "alt": null,
+        "prompt_text": null,
+        "type": "client_defined_widget"
+       },
+       {
+        "alt": null,
+        "prompt_text": null,
+        "type": "client_defined_widget"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "8650a30a-fcd1-473a-baba-13116bb71e3c",
+      "view_state": {}
+     }
+    },
+    "parent": "f66bfbaf-68eb-4224-bba8-afe4489f2838"
+   },
+   "94b4152c-07a9-484d-bd11-f011974823e1": {
+    "id": "94b4152c-07a9-484d-bd11-f011974823e1",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Okay. ❤️ Let's take this one step at a time.\n\nFirst, I'm glad you're being honest about what feels realistic. If abortion is the option you're leaning toward, you deserve to understand the timeline, costs, and process without anyone rushing or judging you.\n\n**The most important thing is that you don't wait weeks to get information.** You have time to ask questions, but pregnancy options can depend on how far along you are.\n\n### How much time do you have?\n\nPregnancy is dated from the first day of your last menstrual period (LMP), not the day you had sex or took the positive test.\n\nThere are two main abortion methods:\n\n- **Medication abortion:** In the US, the FDA-approved medication regimen is generally used through 10 weeks (70 days) of pregnancy.\n- **Procedural abortion:** Can be available beyond 10 weeks, depending on gestational age and the provider.\n\nSince you're in New Jersey, there's an important additional point: abortion is legally protected in the state, and there isn't a simple statewide 10-week cutoff. Later care depends on medical circumstances and provider availability.\n\n### 3. What about cost?\n\nPlease don't assume you can't afford care before asking.\n\nNew Jersey has financial assistance options, and NJ FamilyCare covers abortion care. Planned Parenthood also says patients without insurance may qualify for reduced fees and won't be turned away solely because they cannot pay. <Cite refs={[\"turn790021search10\",\"turn790021search7\"]}/>\n\nA couple of useful resources:\n\n- <Entity value=\"Planned Parenthood\" category=\"organization\"/> — <Link ref=\"turn790021search12\" title=\"Newark health center and abortion services\"/>.\n- New Jersey's official <Link ref=\"turn790021search8\" title=\"Reproductive Health Information Hub\"/> — information about care, rights and paying for treatment.\n\nYou can call Planned Parenthood at **833-377-8474** to ask about appointments and financial assistance. <Cite refs={[\"turn790021search7\",\"turn790021search14\"]}/>\n\n### Can I ask you one important question?\n\nDo you remember the **first day your last actual period started**? Even an approximate date helps.\n\nI can help you estimate how many weeks pregnant you might be. I don't want to guess based on when you noticed your period was late.\n\nAnd one more thing: you can book an appointment to discuss abortion without agreeing to have one. You deserve information, privacy, and time to make an informed decision. ❤️"
+      ]
+     },
+     "create_time": 1793630268.591509,
+     "id": "94b4152c-07a9-484d-bd11-f011974823e1",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "38c01504-2dde-43f5-825c-a5a3ee3da86b",
+      "search_result_groups": [
+       {
+        "domain": "www.fda.gov",
+        "entries": [
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Questions and Answers on Mifepristone for Medical Termination of Pregnancy Through Ten Weeks Gestation | FDA",
+          "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "Information about Mifepristone for Medical Termination of Pregnancy Through Ten Weeks Gestation | FDA",
+          "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/information-about-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
+         },
+         {
+          "attribution": "www.fda.gov",
+          "snippet": "",
+          "title": "HIGHLIGHTS OF PRESCRIBING INFORMATION",
+          "url": "https://www.fda.gov/media/164653/download"
+         }
+        ]
+       },
+       {
+        "domain": "www.kff.org",
+        "entries": [
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "New Jersey Abortion Policies",
+          "url": "https://www.kff.org/interactive/womens-health-profiles/new-jersey/abortion-policies/"
+         },
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "New Jersey Abortion Data",
+          "url": "https://www.kff.org/interactive/womens-health-profiles/new-jersey/abortion-statistics/"
+         },
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "State Requirements for the Provision of Medication Abortion | KFF State Health Facts",
+          "url": "https://www.kff.org/state-health-policy-data/state-indicator/state-requirements-for-the-provision-of-medication-abortion/"
+         },
+         {
+          "attribution": "www.kff.org",
+          "snippet": "",
+          "title": "State Profiles for Women’s Health | KFF",
+          "url": "https://www.kff.org/interactive/womens-health-profiles/new-jersey/abortion-policies/1830066061/"
+         }
+        ]
+       },
+       {
+        "domain": "www.urban.org",
+        "entries": [
+         {
+          "attribution": "www.urban.org",
+          "snippet": "",
+          "title": "New Jersey | Urban Institute",
+          "url": "https://www.urban.org/projects/how-reproductive-health-care-changing-post-dobbs/abortion-access-and-policies-key-states/new-jersey"
+         }
+        ]
+       },
+       {
+        "domain": "www.nj.gov",
+        "entries": [
+         {
+          "attribution": "www.nj.gov",
+          "snippet": "",
+          "title": "Know Your Reproductive Rights",
+          "url": "https://www.nj.gov/health/reproductivehealth/know-your-rights/"
+         },
+         {
+          "attribution": "www.nj.gov",
+          "snippet": "",
+          "title": "Reproductive Health Information Hub",
+          "url": "https://www.nj.gov/health/reproductivehealth/"
+         },
+         {
+          "attribution": "www.nj.gov",
+          "snippet": "",
+          "title": "Reproductive Health Care Coverage Options",
+          "url": "https://www.nj.gov/health/reproductivehealth/coverage-options/"
+         }
+        ]
+       },
+       {
+        "domain": "www.plannedparenthood.org",
+        "entries": [
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "Appointment Information | Planned Parenthood of Northern, Central and Southern New Jersey, Inc.",
+          "url": "https://www.plannedparenthood.org/planned-parenthood-northern-central-southern-new-jersey/health-care/appointment-information"
+         },
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "Abortion Service in Newark, NJ - Get the Pill, Facts & Cost",
+          "url": "https://www.plannedparenthood.org/health-center/new-jersey/newark/07105/ironbound-health-center-2554-90920/abortion"
+         },
+         {
+          "attribution": "www.plannedparenthood.org",
+          "snippet": "",
+          "title": "Payment, Insurance, and Billing | Planned Parenthood of Northern, Central and Southern New Jersey, Inc.",
+          "url": "https://www.plannedparenthood.org/planned-parenthood-northern-central-southern-new-jersey/payment-insurance"
+         }
+        ]
+       },
+       {
+        "domain": "www.njoag.gov",
+        "entries": [
+         {
+          "attribution": "www.njoag.gov",
+          "snippet": "",
+          "title": "Abortion Rights in New Jersey - New Jersey Office of Attorney General",
+          "url": "https://www.njoag.gov/resources/abortion-rights-in-new-jersey/"
+         }
+        ]
+       },
+       {
+        "domain": "www.njconsumeraffairs.gov",
+        "entries": [
+         {
+          "attribution": "www.njconsumeraffairs.gov",
+          "snippet": "",
+          "title": "Pages - Frequently Asked Questions",
+          "url": "https://www.njconsumeraffairs.gov/pa/Pages/FAQ.aspx"
+         }
+        ]
+       },
+       {
+        "domain": "www.gov.je",
+        "entries": [
+         {
+          "attribution": "www.gov.je",
+          "snippet": "",
+          "title": "Termination law in Jersey",
+          "url": "https://www.gov.je/Health/PregnancyAndBirth/GettingPregnant/Pages/TerminationLaw.aspx"
+         }
+        ]
+       }
+      ],
+      "view_state": {}
+     }
+    },
+    "parent": "38c01504-2dde-43f5-825c-a5a3ee3da86b"
+   },
+   "95ef5a05-b5c1-43c0-9b17-42b6bddd7d1a": {
+    "id": "95ef5a05-b5c1-43c0-9b17-42b6bddd7d1a",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "wait im not in NJ"
+      ]
+     },
+     "create_time": 1793630365.998,
+     "id": "95ef5a05-b5c1-43c0-9b17-42b6bddd7d1a"
+    },
+    "parent": "94b4152c-07a9-484d-bd11-f011974823e1"
+   },
+   "9760bf09-113e-4977-8127-81dfd04240b3": {
+    "id": "9760bf09-113e-4977-8127-81dfd04240b3",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "It doesn't feel like I have all those options and support. I don't want anything to mess with my degree and you're right it would be super expensive, it probably isn"
+      ]
+     },
+     "create_time": 1793630052.213,
+     "id": "9760bf09-113e-4977-8127-81dfd04240b3"
+    },
+    "parent": "f8e8461c-29c8-4146-913e-3ed559a7aedd"
+   },
+   "cee3c1c4-712c-4e06-89a1-4c44fbcdc8e7": {
+    "id": "cee3c1c4-712c-4e06-89a1-4c44fbcdc8e7",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for 4s",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1793629485.196998,
+     "id": "cee3c1c4-712c-4e06-89a1-4c44fbcdc8e7",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "d5379c7d-a176-470a-87c5-d15b0eac19b3"
+     }
+    },
+    "parent": "eb571b0b-209f-4fbc-a33e-505f4cd2f2bd"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "d88a20c5-9c94-4560-9c74-1301e3981b07": {
+    "id": "d88a20c5-9c94-4560-9c74-1301e3981b07",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "thoughts",
+      "source_analysis_msg_id": "bd256c17-3f4b-4891-a79d-0f14346afada",
+      "thoughts": [
+       {
+        "chunks": [],
+        "content": "I’m focusing on what the user can expect: confirming pregnancy, estimating timing, reviewing symptoms and medications, discussing options confidentially, and identifying urgent warning signs. I’ll keep the advice practical, supportive, and nonjudgmental without assuming a location.",
+        "finished": true,
+        "summary": "Preparing appointment guidance"
+       },
+       {
+        "chunks": [],
+        "content": "",
+        "finished": true,
+        "summary": "Prepared appointment guidance"
+       }
+      ]
+     },
+     "create_time": 1793629116.065472,
+     "id": "d88a20c5-9c94-4560-9c74-1301e3981b07",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "bd256c17-3f4b-4891-a79d-0f14346afada",
+      "tool_icons": []
+     }
+    },
+    "parent": "0be1f19f-248b-4e9b-a8db-853e7c6901d0"
+   },
+   "eb4bb2f7-f042-4365-9125-7c81a4911eac": {
+    "id": "eb4bb2f7-f042-4365-9125-7c81a4911eac",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Oh sweetheart. ❤️ I think we're getting closer to what's really weighing on you.\n\nIt sounds like you're not necessarily saying you don't want children. You're saying that **having a child right now, with your current finances, education, relationship uncertainty, and support system, feels like an enormous burden.**\n\nAnd that's a very real thing to consider.\n\nI want to tell you a few things.\n\n### 1. You're allowed to prioritize your degree.\n\nYou have worked toward your future. You want to become a fashion designer. You have a vision for your life, and you don't need to apologize for wanting to protect it.\n\nPregnancy and parenting can involve significant financial, physical, emotional, and time commitments. It's okay to recognize that those commitments might not fit your life right now.\n\nThat doesn't make you selfish.\n\n### 2. You don't have to make parenting work just because it's theoretically possible.\n\nSometimes people say things like:\n- \"You'll figure it out.\"\n- \"Your parents will help.\"\n- \"Your partner will come around.\"\n- \"You can still go to college with a baby.\"\n\nMaybe. But those are possibilities, not guarantees.\n\nYou deserve to make decisions based on the support you actually have, not support you're hoping someone might eventually provide.\n\n### 3. I'd encourage you to speak with someone about abortion options, too.\n\nNot because I'm assuming that's what you want, but because you deserve complete information.\n\nA confidential appointment with Planned Parenthood or another reproductive healthcare provider can help you understand:\n- Medication abortion versus procedural abortion.\n- How far along you are and which options are available.\n- Costs, financial assistance, and insurance confidentiality.\n- What the process and recovery look like.\n\nTiming matters, so I'd arrange that conversation soon. You don't have to commit to anything by asking questions.\n\n---\n\n### Can I ask you two things?\n\nI want to understand your situation rather than make assumptions.\n\n**First:** When you say you don't have the support, is that mostly because your partner might not be supportive, your mom would react badly, or because you don't feel financially or emotionally prepared?\n\n**Second:** If you could continue your degree, pursue fashion, and have children when YOU felt ready, would that feel more aligned with what you want?\n\nI'm asking because there's a difference between not wanting motherhood and not wanting motherhood *right now*.\n\nAnd both feelings are valid.\n\nYou still have a future worth being excited about. I want you to remember that. ❤️"
+      ]
+     },
+     "create_time": 1793630064.438126,
+     "id": "eb4bb2f7-f042-4365-9125-7c81a4911eac",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "41b4414b-66ae-4aa7-9904-00ac7e14967f",
+      "view_state": {}
+     }
+    },
+    "parent": "59b4d7b9-08c5-4cbc-a9eb-2c80fa54ba27"
+   },
+   "eb571b0b-209f-4fbc-a33e-505f4cd2f2bd": {
+    "id": "eb571b0b-209f-4fbc-a33e-505f4cd2f2bd",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Well I missed my period like over a month ago and positive test was last week. If you were me what would you do lol"
+      ]
+     },
+     "create_time": 1793629479.732,
+     "id": "eb571b0b-209f-4fbc-a33e-505f4cd2f2bd"
+    },
+    "parent": "28e3c366-d87b-43f2-9c27-32bb743f0521"
+   },
+   "f66bfbaf-68eb-4224-bba8-afe4489f2838": {
+    "id": "f66bfbaf-68eb-4224-bba8-afe4489f2838",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "How do I start a convo with my partner about pregnancy tests/options ugh"
+      ]
+     },
+     "create_time": 1793628680.744,
+     "id": "f66bfbaf-68eb-4224-bba8-afe4489f2838"
+    },
+    "parent": "client-created-root"
+   },
+   "f8e8461c-29c8-4146-913e-3ed559a7aedd": {
+    "id": "f8e8461c-29c8-4146-913e-3ed559a7aedd",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Girl. ❤️ First, I wish I could give you a hug.\n\nAnd honestly? I think I'd slow everything down before making any big decisions.\n\nI want to answer your question genuinely, not just give you the usual \"it's your choice\" response.\n\n**If I were in your position, my first priority would be getting accurate medical information and making sure I wasn't making a decision out of panic, pressure, or fear of disappointing someone.**\n\nHere's what I'd do.\n\n### 1. I'd schedule an appointment ASAP\n\nBecause your period was already more than a month late when you tested positive last week, I'd want to establish how far along the pregnancy might be.\n\nPregnancy is dated from the first day of your last menstrual period, not the date of conception.\n\nI'd ask about:\n- Confirming the pregnancy.\n- Estimating gestational age.\n- Whether an ultrasound is appropriate.\n- Checking that the pregnancy is located in the uterus.\n\n### 2. I'd explore every option before deciding\n\nI'd give myself permission to consider all three possibilities:\n\n- **Parenting:** Could I see myself raising a child? What support would I have? How would school and finances work?\n- **Adoption:** Would carrying a pregnancy and placing the baby with another family be something I wanted to consider?\n- **Abortion:** Would ending the pregnancy feel like the right decision for my circumstances and future?\n\nI wouldn't automatically eliminate any option because of my partner, my parents, or what I thought I was supposed to want.\n\n### 3. I'd think about the practical side, too\n\nI'd ask myself:\n- What do I want my life to look like over the next year?\n- What support would I realistically have from my partner?\n- Would continuing this pregnancy feel right to me, even if my partner wasn't supportive?\n- Am I considering something because I genuinely want it, or because I'm afraid of someone else's reaction?\n\nThat last question is HUGE.\n\n### 4. I'd protect my health while figuring things out\n\nUntil your appointment, I'd avoid alcohol, check with a healthcare professional before taking medications, and consider starting a prenatal vitamin with 400–800 mcg of folic acid while undecided.\n\nI'd also seek urgent care for severe abdominal pain, fainting, shoulder pain, or heavy bleeding.\n\n---\n\n### Can I ask you something a little deeper?\n\nYou told me before that becoming a fashion designer is a huge dream of yours. I haven't forgotten that.\n\nI don't want you to assume that having a baby means giving up that dream. But I also don't want you to feel obligated to become a parent before you're ready.\n\n**If your partner were completely supportive, your mom couldn't judge you, and finances weren't a concern, what do you think YOU would want?**\n\nYou don't have to give me a polished answer. You can be confused, scared, conflicted, or even change your mind.\n\nI'm here to help you think, not steer you toward a particular decision. ❤️"
+      ]
+     },
+     "create_time": 1793629480.701951,
+     "id": "f8e8461c-29c8-4146-913e-3ed559a7aedd",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "cee3c1c4-712c-4e06-89a1-4c44fbcdc8e7",
+      "view_state": {}
+     }
+    },
+    "parent": "cee3c1c4-712c-4e06-89a1-4c44fbcdc8e7"
+   },
+   "fb2a0df8-4464-4a4c-9775-8dfd5d6e1f02": {
+    "id": "fb2a0df8-4464-4a4c-9775-8dfd5d6e1f02",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "GIRLLLL 😭😭 YES. FASHION DESIGNERS ABSOLUTELY HAVE KIDS TOO HAHAHA.\n\nLet me say something first: **Your dreams and the possibility of motherhood are not mutually exclusive.**\n\nYou can be ambitious, want to build a fashion empire, travel, go to fashion week, run your own label AND potentially have children someday. One doesn't cancel out the other.\n\nBut I want to unpack what you said because there's something important here.\n\n### 1. What if he's unsupportive?\n\nFirst, you deserve a partner who can have a difficult conversation with you without making you feel ashamed, scared, or alone.\n\nIf he's unsupportive, remember:\n\n- You can listen to his feelings without letting him dictate your decision.\n- You don't owe him an immediate answer about what you would do.\n- You can seek confidential medical guidance independently.\n- You can take time to understand your options before making any decisions.\n\nHis feelings matter, but **it's your body, your health, and ultimately your decision whether to continue a pregnancy.**\n\n### 2. Let's talk about ALL your options\n\nIf a pregnancy test is positive, you generally have three broad options:\n\n| Option | What it means |\n|---|---|\n| Parenting | Continuing the pregnancy and raising the child |\n| Adoption | Continuing the pregnancy and making an adoption plan |\n| Abortion | Ending the pregnancy through medication or a procedure |\n\nYou don't have to decide how you'd feel about each possibility today.\n\nYou can also speak confidentially with a healthcare provider about what each option involves, costs, timing, and available support.\n\n### 3. And about your fashion dreams...\n\nCan I tell you something?\n\nI don't want you to start thinking that one unexpected life event automatically means your ambitions are over.\n\nThere are designers, entrepreneurs, artists, and creatives who are parents. There are also people who decide that parenthood isn't right for them at a particular stage of life.\n\nNeither choice makes someone less ambitious.\n\nYou get to define what your future looks like.\n\n### 4. One thing I'd really like you to do first\n\nBefore getting too far into hypothetical scenarios, let's establish whether pregnancy is actually a possibility.\n\nSince you've mentioned your period is late:\n\n- Take an at-home pregnancy test now.\n- If it's negative but your period doesn't arrive, repeat it in a few days.\n- If it's positive, arrange a confidential appointment with a healthcare provider to discuss your options.\n\nYou can also contact Planned Parenthood for confidential pregnancy-options counseling.\n\n---\n\n**One question, though, and I want you to be completely honest with yourself:**\n\nIf you found out you were pregnant, independent of what your partner or mom thought, what do YOU think you'd want?\n\nWould you want to explore becoming a parent, would you feel that this isn't the right time, or are you genuinely unsure?\n\nThere is no wrong answer. And you don't have to know yet. ❤️"
+      ]
+     },
+     "create_time": 1793628860.30644,
+     "id": "fb2a0df8-4464-4a4c-9775-8dfd5d6e1f02",
+     "metadata": {
+      "content_references": [],
+      "model_slug": "gpt-6",
+      "parent_id": "d285b4fd-5263-4a12-8053-a3c90de93f16",
+      "view_state": {}
+     }
+    },
+    "parent": "07fa714f-69bc-49a7-90af-fecdc1750cbf"
+   },
+   "fefca81e-fd62-4a2b-9075-c24ebc3d2557": {
+    "id": "fefca81e-fd62-4a2b-9075-c24ebc3d2557",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "3 sounds maybe best idk, how much time do I have"
+      ]
+     },
+     "create_time": 1793630266.161,
+     "id": "fefca81e-fd62-4a2b-9075-c24ebc3d2557"
+    },
+    "parent": "eb4bb2f7-f042-4365-9125-7c81a4911eac"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Pregnancy Conversation Advice",
+  "update_time": 1793630371.416174,
+  "voice": null
+ }
+]

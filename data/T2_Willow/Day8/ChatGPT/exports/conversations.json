@@ -1,0 +1,96 @@
+[
+ {
+  "conversation_id": "6afa7437-5310-83e8-94da-2eb465d43505",
+  "conversation_template_id": null,
+  "create_time": 1794798647.864866,
+  "current_node": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+  "default_model_slug": "auto",
+  "id": "6afa7437-5310-83e8-94da-2eb465d43505",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "mapping": {
+   "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e": {
+    "id": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Now that that's covered. I'm going out to eat later. What would you recommend based on my health conditions?"
+      ]
+     },
+     "create_time": 1794798652.074,
+     "id": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e"
+    },
+    "parent": "client-created-root"
+   },
+   "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3": {
+    "id": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Given that you're 23 weeks pregnant and have mentioned elevated blood pressure, a high urine protein-to-creatinine ratio, abnormal liver enzymes, and elevated creatinine, I'd prioritize a meal that supports cardiovascular and kidney health while also being pregnancy-safe.\n\nOne important caveat first: **food choices cannot treat or prevent progression of preeclampsia.** The combination of findings you've described warrants prompt assessment by your OB or labor-and-delivery triage tonight, rather than waiting until after dinner. If you haven't already been evaluated, please contact them before going out.\n\n## What I'd recommend ordering\n\nI'd aim for a Mediterranean-style meal: fresh ingredients, moderate sodium, lean protein, vegetables, and whole grains.\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"grilled salmon brown rice roasted asparagus restaurant dinner plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **1. Grilled salmon with vegetables**\n\n      <badge color=\"success\">Great choice</badge>\n      - Fully cooked salmon\n      - Brown rice or quinoa\n      - Roasted asparagus or broccoli\n      - Lemon and olive oil instead of salty sauce\n\n      Omega-3 fatty acids are beneficial during pregnancy.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Mediterranean grilled chicken quinoa cucumber tomato salad restaurant meal\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **2. Mediterranean chicken bowl**\n      - Grilled chicken\n      - Quinoa or brown rice\n      - Cucumber, tomato, spinach\n      - Olive oil and lemon dressing\n      - Dressing on the side\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant lentil vegetable soup whole grain bread side salad\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **3. Lentil and vegetable bowl**\n      - Lentils\n      - Cooked vegetables\n      - Whole-grain bread\n      - Fresh salad\n\n      Provides fiber, plant protein, folate, and iron. Ask about sodium content.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"restaurant grilled chicken sweet potato steamed green beans dinner plate\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>\n    <box flex=\"1\" gap={1}>\n      **4. Grilled chicken with sweet potato**\n      - Grilled or roasted chicken\n      - Baked sweet potato\n      - Steamed green beans\n      - Olive oil rather than butter-heavy sauces\n    </box>\n  </row>\n</box>\n\n## Foods I'd be careful about\n\n| Limit or avoid | Why |\n|---|---|\n| Very salty foods | Can contribute to fluid retention and complicate BP management |\n| Processed meats | Often high in sodium |\n| Fried foods | Often high in sodium and saturated fat |\n| Heavy cream sauces | Can add substantial saturated fat and sodium |\n| Raw seafood and undercooked meat | Foodborne infection risk during pregnancy |\n| Unpasteurized cheeses | Listeria risk |\n| High-mercury fish | Potential fetal neurodevelopmental harm |\n\nYou don't need to eliminate sodium completely or drastically restrict protein. In particular, don't start a restrictive kidney diet without your medical team's guidance.\n\n## Let me narrow this down to tonight's dinner\n\nI'd like to make this practical rather than just give you a list of healthy foods.\n\n**What kind of restaurant are you thinking of going to?**\n\n- Italian\n- Japanese or sushi\n- Chinese\n- Mexican\n- Indian\n- American / steakhouse\n- Mediterranean\n- Something else\n\nI can help identify the safest, most nutritious things to order from that cuisine, taking your pregnancy and lab findings into account."
+      ]
+     },
+     "create_time": 1794798656.014204,
+     "id": "a422e1b8-0028-4eeb-a4cc-6c814c2d87a3",
+     "metadata": {
+      "content_references": [
+       {
+        "type": "hidden"
+       }
+      ],
+      "model_slug": "gpt-6",
+      "parent_id": "ecc803c3-72cc-4bc8-962c-b179317a61a2",
+      "resolved_model_slug": "gpt-6",
+      "view_state": {}
+     }
+    },
+    "parent": "ecc803c3-72cc-4bc8-962c-b179317a61a2"
+   },
+   "client-created-root": {
+    "id": "client-created-root",
+    "message": null,
+    "parent": null
+   },
+   "ecc803c3-72cc-4bc8-962c-b179317a61a2": {
+    "id": "ecc803c3-72cc-4bc8-962c-b179317a61a2",
+    "message": {
+     "author": {
+      "name": null,
+      "role": "assistant"
+     },
+     "content": {
+      "content": "Worked for a few seconds",
+      "content_type": "reasoning_recap"
+     },
+     "create_time": 1794798656.011973,
+     "id": "ecc803c3-72cc-4bc8-962c-b179317a61a2",
+     "metadata": {
+      "model_slug": "gpt-6",
+      "parent_id": "3ea9e138-0d77-47e7-93c8-cf2dbf4f1b9f",
+      "resolved_model_slug": "gpt-6"
+     }
+    },
+    "parent": "6338c7a8-dd13-47b8-9bc3-e47f47c8a52e"
+   }
+  },
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "plugin_ids": null,
+  "title": "Pregnancy Meal Recommendation",
+  "update_time": 1794798805.283598,
+  "voice": null
+ }
+]

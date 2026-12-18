@@ -1,0 +1,28 @@
+{
+ "login_events": [
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-04T18:33:35.625018+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  },
+  {
+   "account_uuid": "T2-Isabella-Claude-account",
+   "timestamp": "2026-11-04T17:23:16.875475+00:00",
+   "ip_address": "[REDACTED_IP]",
+   "user_agent": "[REDACTED_DEVICE_AND_BROWSER]",
+   "method": "magic_link",
+   "location_info": {
+    "country": "US",
+    "region": null,
+    "city": null
+   }
+  }
+ ]
+}
