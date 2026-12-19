@@ -1,4 +1,6 @@
-# You Can Tell Me (Anything): Reproductive Health Data, Memory, and Consent in AI Chatbots Under the CTDPA 
+# “You Can Tell Me!”: Reproductive Health Data, Memory, and Consent in AI Chatbots Under the CTDPA
+
+Authors: Lindsay Cullen, Shashank Mohan, MJ Ruff, Alyssia Thomas
 
 This repository holds the de-identified data from an audit of how two consumer AI chatbots, ChatGPT and Claude, handle sensitive health information. It covers what each platform remembers, infers and uses, and what happens after a user asks for that information to be deleted.
 
